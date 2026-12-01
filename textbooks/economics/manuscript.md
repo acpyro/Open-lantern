@@ -2202,6 +2202,20 @@ The relationship is not a causal claim that arbitrarily removing inventory alway
 
 For an educational service, a similar bottleneck may occur when instructors can teach more students than the assessment team can evaluate. Hiring another instructor may increase scheduled instruction without increasing the number of learners receiving timely feedback. A useful investigation would record arrivals, completed assessments, waiting times and the quality of feedback before choosing which resource to expand. The production model directs attention to the limiting operation, while the evidence determines whether that operation is actually the constraint.
 
+## 7.11 — Learning by doing and cumulative production
+
+A production function may change as an organization accumulates experience. Workers discover better sequences of tasks, managers learn which inputs are most reliable, and repeated use reveals opportunities to redesign equipment. Learning by doing refers to improvements associated with accumulated experience rather than simply the number of units produced during the current period. It is distinct from economies of scale, which describe how average cost responds to the scale of current production under specified technology.
+
+Consider a fictional workshop that records the labor hours needed to assemble a standardized device. Its first unit requires ten hours. Assume the labor requirement for the unit at cumulative production index N follows h(N) = 10N^b, where b = ln(0.8)/ln(2). This specification means that doubling cumulative production reduces the labor requirement of the unit at that index by twenty percent. Unit two requires eight hours, unit four requires 6.4 hours, and unit eight requires 5.12 hours. These are individual unit requirements, not cumulative average requirements. A different learning curve model could instead describe cumulative average labor hours; the two interpretations must not be mixed.
+
+At a wage of $25 per hour, direct labor cost for unit eight is $128. Unit sixteen requires 4.096 hours and costs $102.40 in direct labor. Neither figure includes materials, equipment, supervision or the cost of training. A forecast of total labor hours for the first sixteen units would require summing the individual requirements, rather than multiplying sixteen by the labor requirement of the final unit. The latter calculation understates the hours because earlier units require more time.
+
+Learning may be interrupted by staff turnover, product redesign or long gaps between production runs. It may also reach a practical lower bound imposed by physical processes or quality standards. Extrapolating a power function indefinitely would eventually predict implausibly small labor requirements. A more realistic model could include a positive minimum labor requirement, but its parameters would need evidence. The simple curve is useful for understanding how experience changes resource requirements within a limited range.
+
+A manager evaluating an observed productivity increase should distinguish learning from other possible causes. New machinery, changes in product complexity, selective assignment of experienced workers and improvements in input quality may occur at the same time. Comparing labor hours across repeated batches of comparable products helps, but it does not automatically identify a causal learning effect. Record defects and rework as well as assembly time: a faster process that generates more unusable products may not improve economically meaningful productivity.
+
+Learning also creates an intertemporal investment question. A firm might accept higher costs during initial production if experience is expected to lower later costs. That decision depends on expected future demand, the persistence of knowledge, financing costs and whether competitors can acquire similar knowledge. The mere existence of a learning curve does not establish that expansion is worthwhile. The benefits must be compared with the opportunity cost of resources committed today.
+
 ## Worked-data table
 
 | Workers | Total product | Marginal product | Average product |
@@ -2274,6 +2288,24 @@ A stable system has 36 kits in process and throughput of 24 per hour. Find avera
 
 **Answer:** 36/24 = 1.5 hours.
 
+### 14. Learning rate
+
+What is the modeled labor requirement at cumulative unit 32?
+
+**Answer:** 10 × 0.8^5 = 3.2768 hours.
+
+### 15. Direct labor cost
+
+At $25 per hour, what is direct labor cost for unit four?
+
+**Answer:** 6.4 × 25 = $160.
+
+### 16. Measurement
+
+Why is sixteen times the labor requirement of unit sixteen not total labor for the first sixteen units?
+
+**Answer:** Earlier units have higher modeled requirements; total labor is the sum of individual requirements.
+
 ## Glossary
 
 - **Production function:** Maximum attainable output given specified inputs and technology.
@@ -2288,7 +2320,7 @@ A stable system has 36 kits in process and throughput of 24 per hour. Find avera
 - [OpenStax, Principles of Economics 3e — related chapter](https://openstax.org/books/principles-economics-3e/pages/7-introduction-to-production-costs-and-industry-structure)
 - [CORE Econ, The Economy 2.0: Microeconomics](https://books.core-econ.org/the-economy/microeconomics/index.html)
 
-Exposition word count (whitespace): 2726; assessment and glossary: 305.
+Exposition word count (whitespace): 3209; assessment and glossary: 379.
 
 
 # Chapter 8 — Costs, revenue and profit
@@ -2399,6 +2431,20 @@ A manager might also consider overtime or outsourcing. Suppose outsourcing 100 m
 
 The same reasoning applies to an educational institution deciding whether to offer an additional workshop. An empty classroom does not make the workshop free: instructors, materials and administrative effort may still have alternative uses. Conversely, an allocated share of a building's existing rent may not be avoidable if the workshop is canceled. A decision report should distinguish monetary payments, forgone contributions, avoidable commitments and unchanged allocations. It should also specify whether the decision affects future demand, contractual obligations or the institution's mission. A positive incremental profit is a useful result, not a complete evaluation of every possible consequence.
 
+## 8.11 — Joint production and the limits of allocated costs
+
+Some production processes yield more than one saleable output from a common input. A sawmill may produce boards and wood residues, while a food processor may produce several grades of a product from the same raw material. Costs incurred before outputs become separately identifiable are called joint costs. Assigning those costs to individual products may be necessary for accounting or reporting, but an allocation is not automatically a measure of the incremental economic cost of producing one more unit of a particular output.
+
+Consider a fictional processor that incurs $900 in joint costs for a batch yielding sixty units of product A and forty units of product B. At the separation point, A can be sold for $15 per unit and B for $10 per unit. Total revenue from immediate sale is $900 + $400 = $1,300. Suppose there are no other costs associated with immediate sale. Batch profit is $400. Allocating joint costs according to physical quantities assigns $540 to A and $360 to B, producing reported product margins of $360 and $40. Allocating costs according to relative sales values instead assigns approximately $623.08 to A and $276.92 to B. Reported margins become approximately $276.92 and $123.08. Total profit remains $400 under either allocation.
+
+Now suppose B can be processed further at an additional batch cost of $180, raising its sale price to $16 per unit without changing its quantity or affecting A. Additional revenue is forty times six dollars, or $240. Further processing therefore increases batch profit by $60, provided the additional cost includes all relevant resource sacrifices. The $900 joint cost is unchanged between the immediate-sale and further-processing alternatives and does not belong in their incremental comparison. A manager who rejects further processing because B appears unprofitable after an arbitrary allocation could forgo a beneficial opportunity.
+
+The analysis changes if further processing occupies equipment that could be rented to another business for $90 during the same period. The forgone rental income is an opportunity cost. The incremental economic gain becomes $240 minus $180 minus $90, or negative $30. Under these assumptions, renting the equipment and selling B immediately is preferable. The relevant cost depends on the alternatives available, not just on the invoices generated by the chosen activity.
+
+The initial decision to operate the joint process is different from the later decision to process B further. Before committing to the batch, the joint cost may be avoidable and should be included in the comparison with not operating. After it has been irreversibly incurred, it is sunk for decisions that cannot change it. Analysts must identify the decision date and the feasible alternatives before classifying costs.
+
+Joint production also complicates the interpretation of product-level profitability. Discontinuing one output may not eliminate its allocated share of common costs, and disposal of the unwanted output may itself require resources. A decision to discontinue should therefore examine changes in total revenue, avoidable costs, disposal obligations and alternative uses of capacity. Accounting allocations can support reporting and internal coordination, but economic decisions require a separate analysis of consequences.
+
 ## Worked-data table
 
 | Output | Total cost | Average total cost | Marginal cost |
@@ -2468,6 +2514,24 @@ Calculate incremental profit when 100 units cost $20 and 50 cost $14, with reven
 
 **Answer:** 2,700 − 2,000 − 700 = $0.
 
+### 14. Joint profit
+
+Find batch profit before further processing.
+
+**Answer:** 1,300 − 900 = $400.
+
+### 15. Incremental processing
+
+If further processing costs $250 instead of $180, what is its incremental gain?
+
+**Answer:** 240 − 250 = −$10.
+
+### 16. Opportunity cost
+
+Why does a forgone $90 rental change the processing decision?
+
+**Answer:** It is a benefit sacrificed by using the equipment for processing; net incremental gain becomes −$30.
+
 ## Glossary
 
 - **Explicit cost:** Monetary payment or obligation.
@@ -2482,7 +2546,7 @@ Calculate incremental profit when 100 units cost $20 and 50 cost $14, with reven
 - [OpenStax, Principles of Economics 3e — related chapter](https://openstax.org/books/principles-economics-3e/pages/7-introduction-to-production-costs-and-industry-structure)
 - [CORE Econ, The Economy 2.0: Microeconomics](https://books.core-econ.org/the-economy/microeconomics/index.html)
 
-Exposition word count (whitespace): 2655; assessment and glossary: 283.
+Exposition word count (whitespace): 3161; assessment and glossary: 347.
 
 
 # Chapter 9 — Perfect competition
