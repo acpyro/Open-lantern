@@ -1,1 +1,96 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Open Lantern — free education for everyone"><title>Open Lantern | Knowledge lights the way</title><link rel="icon" href="/logo.svg" type="image/svg+xml"><style>*{box-sizing:border-box}body{margin:0;background:#f8f3e6;color:#14271f;font:17px/1.65 system-ui,sans-serif}header{background:#14271f;color:#f8f3e6;padding:18px max(20px,calc((100% - 1080px)/2));display:flex;align-items:center;gap:12px;flex-wrap:wrap}header img{width:48px;height:48px}header strong{font:bold 25px Georgia,serif}nav{display:flex;gap:16px;flex-wrap:wrap;margin-left:auto}nav a{color:#f8f3e6}main,footer{max-width:1120px;margin:auto;padding:24px}h1,h2,h3{font-family:Georgia,serif;line-height:1.15}h1{font-size:clamp(40px,7vw,76px);margin:16px 0}h2{font-size:32px}.hero{padding:36px 0;max-width:750px}.eyebrow{font-size:12px;font-weight:bold;letter-spacing:.15em;text-transform:uppercase}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px}.card{background:#fffdf6;padding:22px;border:1px solid #d7d2c4;border-radius:14px}input,button{font:inherit;border-radius:8px;padding:10px 14px;border:1px solid #6c7a71}input{width:min(100%,400px);background:white}button{background:#14271f;color:white;cursor:pointer}a{color:#28563d}button:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #a36a20;outline-offset:4px}section{margin:32px 0;scroll-margin-top:20px}details{margin-top:14px}small{display:block;color:#48594d}footer{border-top:1px solid #d7d2c4}.skip{position:absolute;left:-9999px}.skip:focus{left:10px;top:10px;background:white;padding:10px;z-index:2}</style></head><body><a class="skip" href="#main">Skip to content</a><header><img src="/logo.svg" alt=""><strong>Open Lantern</strong><nav aria-label="Main"><a href="/library.html">Library</a><a href="/college.html">College</a><a href="/economics.html">Economics</a><a href="/open-books.html">Open textbooks</a><a href="/study.html">Study room</a><a href="/labs.html">Labs</a><a href="/editorial.html">Editorial</a><a href="#workshop">Workshop</a><a href="#resources">Resources</a></nav></header><main id="main"><section class="hero"><p class="eyebrow">Project Round Table · Foundation candidate</p><h1>Knowledge lights the way.</h1><p>Free education for every learner. Explore introductory lessons, practice skills, and discover trusted resources. No account required.</p><a href="/library.html">Explore the library →</a><p><a href="/open-books.html">Read established free textbooks</a> · <a href="/study.html">Open your study room</a> · <a href="/labs.html">Try interactive laboratories</a></p><p><a href="/library.html#foundations-cs-draft-1">Read Foundations of Computer Science — six full draft chapters</a></p></section><section id="library"><h2>Start learning</h2><p>Four bundled quickstart examples (separate from the live catalog). AI-assisted drafts, not independently reviewed.</p><label for="search">Search the sample library</label><br><input id="search" type="search" placeholder="Try binary or economics"><p id="count" aria-live="polite"></p><div id="lessons" class="grid"></div></section><section id="workshop"><h2>Practice workshop</h2><div class="card"><h3>Binary converter</h3><label for="decimal">Whole number, 0 to 1,000,000</label><br><input id="decimal" inputmode="numeric" value="13"><button id="convert">Convert</button><p id="result" aria-live="polite">13 = 1101 in binary.</p></div></section><section id="resources"><h2>Explore established learning resources</h2><div class="grid"><div class="card"><h3>OpenStax</h3><p>Academic textbooks</p><a href="https://openstax.org/">Visit OpenStax</a></div><div class="card"><h3>MIT OpenCourseWare</h3><p>University course materials</p><a href="https://ocw.mit.edu/">Visit MIT OCW</a></div><div class="card"><h3>Project Gutenberg</h3><p>Digitized literary works</p><a href="https://www.gutenberg.org/">Visit Project Gutenberg</a></div></div></section><section><h2>Our commitment</h2><p>Education first. This preview is a small independent foundation, not a completed library. A live database, original draft manuscripts and editorial tools are available in this preview. Student cloud accounts, full accessibility audits, independent educator review and Merlin tutoring are not yet integrated.</p></section></main><footer>Open Lantern · Knowledge lights the way · Student learning preview 0.6</footer><script>const lessons=[{"title":"What computers do","subject":"Computer science","text":"A programmable computer represents data and performs operations specified by instructions. Input brings data into a system, processing transforms it, output communicates results, and storage preserves information. A phone taking a photo receives light through a sensor, processes the signal, displays the image, and saves it to storage. Embedded systems may run fixed programs; general-purpose computers can run many different applications.","question":"In the photo example, which stage preserves the image?","answer":"Storage preserves the image so it can be retrieved later."},{"title":"Binary numbers","subject":"Computer science","text":"Binary uses two digits, 0 and 1. Each position has a value that is a power of two. For example, 1011 in binary equals 8 + 0 + 2 + 1 = 11 in decimal. To convert a nonnegative integer to binary, repeatedly divide by two, record each remainder, then read the remainders in reverse order. Binary is useful in digital electronics because two distinguishable states can represent a bit.","question":"Convert 1101 from binary to decimal.","answer":"8 + 4 + 0 + 1 = 13."},{"title":"Fractions and percentages","subject":"Mathematics","text":"A fraction a/b represents a divided by b, where b is nonzero. Equivalent fractions have the same value. To add fractions with different denominators, first express them with a common denominator. A percentage represents parts per hundred: 15% = 15/100 = 0.15. A $40 item discounted by 15% costs 40 × (1 − 0.15) = $34, before taxes.","question":"What is 25% of 80?","answer":"0.25 × 80 = 20."},{"title":"Scarcity and opportunity cost","subject":"Economics","text":"Scarcity means resources are limited relative to wants. Opportunity cost is the value of the best alternative you give up when choosing an option. If you can spend an hour studying or earn $15 working, choosing to study gives up the wages if working was the next-best alternative. Economic models simplify reality to help explain choices; their assumptions matter.","question":"Does opportunity cost always involve money?","answer":"No. It may involve time, enjoyment, or other benefits of the next-best alternative."}];const q=document.querySelector('#search'), grid=document.querySelector('#lessons');function node(tag,text){const el=document.createElement(tag);el.textContent=text;return el}function render(){const term=q.value.trim().toLowerCase();const visible=lessons.filter(l=>Object.values(l).join(' ').toLowerCase().includes(term));grid.replaceChildren();document.querySelector('#count').textContent=visible.length+' lessons';for(const l of visible){const a=document.createElement('article');a.className='card';const d=document.createElement('details');d.append(node('summary','Check your answer'),node('p',l.answer));a.append(node('small',l.subject),node('h3',l.title),node('p',l.text),node('strong',l.question),d);grid.append(a)}}q.addEventListener('input',render);render();function convert(){const s=document.querySelector('#decimal').value.trim();const n=Number(s);document.querySelector('#result').textContent=/^\d+$/.test(s)&&Number.isSafeInteger(n)&&n<=1000000?n+' = '+n.toString(2)+' in binary.':'Enter a whole number between 0 and 1,000,000.'}document.querySelector('#convert').addEventListener('click',convert);</script></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Open Lantern is an independent study aid. Browse open textbooks, organize your study, and explore ways colleges and libraries can help develop the collection.">
+  <title>Open Lantern | An independent study library</title>
+  <link rel="icon" href="/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/presentation.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="/" aria-current="page"><img src="/logo.svg" alt="" width="46" height="46">Open Lantern</a>
+      <nav aria-label="Main navigation">
+        <a href="/open-books.html">Open textbooks</a>
+        <a href="/study.html">Study room</a>
+        <a class="partner-link" href="#partners">For colleges &amp; libraries</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="intro">
+      <div class="wrap hero-inner">
+        <div>
+          <p class="eyebrow">An independent study library</p>
+          <h1 id="intro">A place to study, <em>and a place to start.</em></h1>
+          <p class="intro">Find open textbooks and practical study tools to use alongside your classes or on your own.</p>
+          <div class="actions">
+            <a class="button primary" href="/open-books.html">Browse open textbooks</a>
+            <a class="button secondary" href="#partners">Explore collaboration</a>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="art-frame"><img src="/logo.svg" alt="" width="220" height="220"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap tools" aria-labelledby="tools-title">
+      <h2 id="tools-title">Find what you need to study</h2>
+      <div class="cards">
+        <article>
+          <h3>Open textbooks</h3>
+          <p>Search by subject, title, or publisher, then read at the original source.</p>
+          <a href="/open-books.html">Browse the collection</a>
+        </article>
+        <article>
+          <h3>Study room</h3>
+          <p>Plan your study time and practice with flashcards. Your planner and flashcards are saved in this browser.</p>
+          <a href="/study.html">Open the study room</a>
+        </article>
+        <article>
+          <h3>Economics labs</h3>
+          <p>Adjust supply and demand or compare tradeoffs with interactive models.</p>
+          <a href="/labs.html">Try the economics labs</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="partners" id="partners" aria-labelledby="partners-title">
+      <div class="wrap partners-inner">
+        <div>
+          <p class="eyebrow">For colleges &amp; libraries</p>
+          <h2 id="partners-title">Help shape the library.</h2>
+          <p>Open Lantern is a supplemental study aid for students and independent learners. Colleges and libraries continue to provide the instruction, guidance, and academic services students rely on.</p>
+          <p>Open Lantern does not award degrees or academic credit.</p>
+        </div>
+        <div class="partner-details">
+          <h3>Where your input could help</h3>
+          <ul>
+            <li><strong>Recommend a resource.</strong> Point us to open textbooks and collections you already share with students.</li>
+            <li><strong>Advise on access and reuse.</strong> Help us identify the right editions, accessible formats, and attribution.</li>
+            <li><strong>Review study materials.</strong> Tell us where explanations or practice questions could serve learners better.</li>
+          </ul>
+          <a href="/open-books.html">Review the current textbook collection</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap site-footer">
+    <a class="brand" href="/"><img src="/logo.svg" alt="" width="36" height="36">Open Lantern</a>
+    <details>
+      <summary>Development resources</summary>
+      <ul>
+        <li><a href="/library.html">Reading room and draft materials</a></li>
+        <li><a href="/college.html">College Foundations drafts</a></li>
+        <li><a href="/economics.html">Economics manuscript</a></li>
+        <li><a href="/workshop.html">Sample lessons and binary workshop</a></li>
+        <li><a href="/editorial.html">Editorial workflow</a></li>
+      </ul>
+    </details>
+  </footer>
+</body>
+</html>
