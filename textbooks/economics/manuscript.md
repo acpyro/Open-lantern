@@ -1504,6 +1504,20 @@ A demand estimate should specify the population and time period. A price respons
 
 Finally, the policy objective matters. An institution may wish to maximize learning, reduce barriers or recover part of its costs. An elasticity estimate is useful for predicting participation and revenue, but it cannot by itself determine which objective should take precedence. The analyst should communicate the likely consequences of different pricing policies and clearly identify unresolved uncertainties.
 
+## 5.10 — Elasticity, tax changes and nonlinear demand
+
+The local incidence formula introduced earlier is useful for small changes, but a tax that substantially alters the equilibrium can move buyers and sellers into regions with different elasticities. Consider a market with inverse demand P = 100 − Q and inverse supply P = Q²/100, where Q is measured in units per week. The initial equilibrium satisfies Q² + 100Q − 10,000 = 0. The positive root is approximately 61.80, giving a price of $38.20. A tax of $20 per unit requires the buyer price to exceed the seller price by twenty dollars. The new equation is Q² + 100Q − 8,000 = 0, giving Q approximately 52.47. Buyers pay approximately $47.53, while sellers receive approximately $27.53. The buyer price rises by $9.33 and the seller price falls by $10.67. These amounts sum to the tax, apart from rounding.
+
+The demand derivative with respect to price is −1. The supply derivative with respect to price is 50/Q at positive quantities. At the original equilibrium, the magnitude of demand elasticity is approximately 0.618 and supply elasticity is approximately 0.5. The local buyer incidence share is therefore approximately 0.447. Multiplying by twenty predicts a buyer price increase of about $8.94, which is close to but not identical to the exact increase. The difference is not a contradiction: the local formula uses derivatives at the original equilibrium, whereas the exact calculation allows the marginal slopes and price-to-quantity ratios to change.
+
+The loss of surplus in this example cannot be computed exactly using the familiar triangle formula because the supply curve is curved. Under the assumptions of no externalities and competitive exchange, the lost surplus is the integral of 100 − Q − Q²/100 between the taxed and untaxed quantities. Its antiderivative is 100Q − Q²/2 − Q³/300. Evaluating this expression at the two quantities gives approximately $94.7. A triangle approximation using half the tax times the quantity reduction gives approximately $93.3. The approximation is reasonably close here, but its accuracy depends on curvature and the size of the change.
+
+Tax revenue, by contrast, is simply twenty times the taxed quantity, approximately $1,049.39. The revenue is not the same as deadweight loss. It represents a transfer to the government before administrative costs and the consequences of spending are considered. If the government uses the funds to provide valuable services, a complete welfare analysis must consider those benefits separately. If the taxed activity imposes an external cost, the reduction in transactions may itself generate a social benefit. The competitive benchmark used here does not incorporate that effect.
+
+A practical analyst should distinguish the incidence on the marginal transaction from the burden experienced by particular households. A consumer who stops buying because of the tax does not pay the tax on a purchase, but may lose the benefit of consuming the product. A seller that exits may lose opportunities not represented by the change in the price of continuing transactions. A distributional study should therefore consider participation, expenditure, producer income and the alternatives available to affected groups, rather than simply assigning the entire burden according to the legal obligation to remit the tax.
+
+The same caution applies to subsidies. A subsidy creates a wedge in the opposite direction, and the relative responsiveness of buyers and sellers helps determine how the benefit is distributed. A subsidy intended to make training affordable may partly increase the price received by providers when capacity is limited. If the subsidy is restricted to eligible students, the market may no longer be adequately represented by a single demand curve facing one common effective price. The analyst must distinguish eligible and ineligible buyers and specify whether providers can charge different prices. Elasticity is a tool for analyzing these institutional arrangements, not a substitute for describing them.
+
 ## Worked-data table
 
 | Price | Quantity | Revenue | Point elasticity |
@@ -1554,6 +1568,24 @@ Finally, the policy objective matters. An institution may wish to maximize learn
 
 **Answer:** Other determinants of demand or supply may have changed concurrently.
 
+### 11. Nonlinear incidence
+
+Why does the local incidence formula differ from the exact result for a large tax?
+
+**Answer:** The slopes and elasticities change as equilibrium moves.
+
+### 12. Tax revenue
+
+Calculate revenue if a $20 tax reduces quantity to 52.47.
+
+**Answer:** Approximately $1,049.40.
+
+### 13. Welfare geometry
+
+Why is the triangle formula only approximate in this example?
+
+**Answer:** Inverse supply is nonlinear. Exact lost surplus is the integral of the marginal surplus over the lost trades.
+
 ## Glossary
 
 - **Elasticity:** A ratio of proportional changes.
@@ -1568,7 +1600,7 @@ Finally, the policy objective matters. An institution may wish to maximize learn
 - [OpenStax, Principles of Economics 3e — related chapter](https://openstax.org/books/principles-economics-3e/pages/5-introduction-to-elasticity)
 - [CORE Econ, The Economy 2.0: Microeconomics](https://books.core-econ.org/the-economy/microeconomics/index.html)
 
-Exposition word count (whitespace): 2322; assessment and glossary: 236.
+Exposition word count (whitespace): 2946; assessment and glossary: 308.
 
 
 # Chapter 6 — Consumer choice and behavior
@@ -1665,6 +1697,22 @@ A discounted transit pass could alter this choice by reducing the cost of requir
 
 This example shows why consumer choice models must describe realistic feasible sets. A mathematically correct optimization performed over the wrong set can produce a recommendation that a person cannot implement. Consumer theory is most useful when the analyst makes assumptions explicit, incorporates relevant constraints and tests predictions against observations.
 
+## 6.10 — Time constraints and the shadow value of flexibility
+
+Consumer choice models often begin with a monetary budget, but many important decisions involve several constraints simultaneously. A student may have sufficient money to pay for a course yet lack the time required to attend. A worker may have enough free time to prepare meals but lack access to suitable kitchen facilities. A feasible bundle must satisfy all relevant restrictions, not merely the one that is easiest to measure.
+
+Consider a fictional learner choosing hours of supervised practice, x, and hours of independent study, y. Each supervised hour costs $12, while each independent hour requires $3 of materials and other expenses. The learner has a weekly study budget of $72 and ten hours available. The feasible set is defined by 12x + 3y ≤ 72, x + y ≤ 10, and nonnegative quantities. Assume divisible hours and preferences represented by U = xy. Without the time constraint, the monetary-budget optimum spends half the money on each activity, choosing x = 3 and y = 12. This bundle requires fifteen hours and is infeasible.
+
+Without the monetary constraint, the time-only optimum is x = y = 5. Its expenditure is $75, which exceeds the budget. Neither individual constraint can be ignored. Their intersection satisfies 4x + y = 24 and x + y = 10. Subtracting gives 3x = 14, so x = 14/3 and y = 16/3. The resulting utility is 224/9, approximately 24.89. To verify that this is the optimum, consider the upper boundary of the feasible set. For x between zero and 14/3, the time constraint is tighter and utility along that boundary is x(10 − x), which rises throughout this interval. For x between 14/3 and six, the monetary constraint is tighter and utility is x(24 − 4x), which falls throughout this interval. Thus the intersection is the maximum.
+
+The result illustrates a corner in the feasible boundary even though both goods are consumed in positive quantities. The usual single-budget tangency rule does not characterize this solution. The learner would like to relax both restrictions. In a differentiable optimization model, the shadow value of a constraint measures the marginal improvement in the objective attainable by relaxing its limit, holding the other constraints fixed. For this example, let the money budget be B and available time be T. Near the stated solution, both constraints bind, giving x = (B − 3T)/9 and y = (12T − B)/9. Differentiating their product with respect to B at B = 72 and T = 10 gives (y − x)/9 = 2/27. Differentiating with respect to T gives (4x − y)/3 = 40/9. More explicitly, dx/dT = −1/3 and dy/dT = 4/3, so dU/dT = −y/3 + 4x/3.
+
+These values are expressed in the units of the selected utility representation, not directly in dollars or measured happiness. Their ratio, however, describes a local tradeoff between the two resource limits for this representation: an additional hour has the same first-order utility effect as approximately sixty additional dollars of budget at the initial optimum. That figure is not a wage estimate and should not be applied to large changes. If the budget increases sufficiently, the monetary constraint becomes slack and its shadow value falls to zero. The local tradeoff then changes.
+
+Suppose the institution offers a $6 materials grant, increasing the effective budget to $78 without changing available time. The time-only optimum of five hours of each activity costs $75 and is now feasible. Utility rises to 25, and the remaining three dollars need not be spent. A different intervention might provide more flexible scheduling, increasing available time while keeping the budget fixed. These policies relax different constraints, and their effectiveness depends on which restriction is binding for the learner. A student with very limited income may benefit substantially from a grant, whereas a student with adequate income but rigid work hours may benefit more from asynchronous access.
+
+In applied work, the relevant feasible set may also include minimum sleep, transportation requirements, caregiving responsibilities and course prerequisites. Such constraints should not be treated as freely adjustable preferences when they are genuine obligations. An educational policy that increases the number of nominally available courses does not necessarily increase the number a student can actually attend. Consumer theory becomes more informative when it represents the practical conditions under which choices are made.
+
 ## Worked-data table
 
 | Bundle | Notebooks | Passes | Utility |
@@ -1715,6 +1763,24 @@ This example shows why consumer choice models must describe realistic feasible s
 
 **Answer:** It may violate minimum consumption, integer, time or other constraints.
 
+### 11. Feasibility
+
+Why is the monetary-only optimum (3,12) infeasible?
+
+**Answer:** It requires 15 hours when only 10 are available.
+
+### 12. Binding constraints
+
+Find the intersection of 4x + y = 24 and x + y = 10.
+
+**Answer:** x = 14/3 and y = 16/3.
+
+### 13. Grant
+
+Why is the time-only optimum feasible with a $78 budget?
+
+**Answer:** Five hours of each activity cost $75, below the new budget.
+
 ## Glossary
 
 - **Ordinal utility:** A numerical representation of a preference ranking.
@@ -1729,7 +1795,7 @@ This example shows why consumer choice models must describe realistic feasible s
 - [OpenStax, Principles of Economics 3e — related chapter](https://openstax.org/books/principles-economics-3e/pages/6-introduction-to-consumer-choices)
 - [CORE Econ, The Economy 2.0: Microeconomics](https://books.core-econ.org/the-economy/microeconomics/index.html)
 
-Exposition word count (whitespace): 2336; assessment and glossary: 238.
+Exposition word count (whitespace): 3052; assessment and glossary: 304.
 
 
 # Chapter 7 — Production and productivity
