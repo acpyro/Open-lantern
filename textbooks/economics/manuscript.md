@@ -2188,6 +2188,20 @@ Quality differences complicate the analysis. Instructors may spend more time wit
 
 A useful operational study would define the outputs, record hours of each input, examine utilization, compare quality measures and test specific changes. Production theory supplies the conceptual structure, but determining how well a particular organization works requires evidence rather than merely drawing a theoretical curve.
 
+## 7.10 — Bottlenecks, throughput and work in process
+
+A production function can describe a system containing several consecutive operations rather than a single machine. Consider a fictional workshop that prepares educational kits. Cutting can process 48 kits per hour, assembly can process 30, and inspection can process 40. Assume every kit passes through all three operations, there are no defects, and each operation can run simultaneously. Sustainable throughput cannot exceed the smallest of the three capacities, which is 30 kits per hour. Increasing cutting capacity to 60 does not increase this upper bound. Increasing assembly capacity to 36 raises it to 36, while increasing assembly capacity to 45 makes inspection the new bottleneck at 40.
+
+The distinction between local utilization and system throughput matters. If cutting operates at 48 kits per hour while assembly completes 30, unfinished inventory accumulates at 18 kits per hour between the operations, assuming sufficient storage. After four hours, the accumulation is 72 kits. A manager who rewards cutting exclusively for producing more units may inadvertently increase storage requirements without improving deliveries. A coordinated release schedule can limit this accumulation by feeding the line at a rate consistent with downstream capacity.
+
+Capacity is not identical to actual output. Equipment interruptions, variation in processing times, missing inputs and quality failures may reduce realized throughput. A line with nominal capacity of 30 kits per hour that operates for six productive hours during an eight-hour shift can complete at most 180 kits during those productive hours under the stated assumptions. Its average output over the entire shift is 22.5 kits per hour. Reporting only the productive-hour rate would obscure the effect of downtime; reporting only the shift average would obscure the rate achievable while operating. Both measures are useful if their denominators are explicit.
+
+A related accounting relationship connects average inventory, throughput and time spent in a stable system. Little's law states that average work in process equals average throughput multiplied by average flow time, provided the averages refer to the same system boundary and the system satisfies the conditions for stable long-run averages. If a workshop completes 24 kits per hour and an average of 36 kits are inside the defined production system, average flow time is 36 divided by 24, or 1.5 hours. This does not imply every kit takes exactly 1.5 hours. Some may pass quickly while others wait for inspection or rework.
+
+The relationship is not a causal claim that arbitrarily removing inventory always reduces processing time without affecting throughput. A small buffer can protect a downstream operation from temporary interruptions upstream. Excessive inventory can occupy space and hide defects, but insufficient inventory may leave the bottleneck idle. An intervention should therefore measure throughput, waiting time, defects and resource use together. The objective is not necessarily to maximize the utilization of every input; it is to improve the performance of the production system given its constraints and the value of its output.
+
+For an educational service, a similar bottleneck may occur when instructors can teach more students than the assessment team can evaluate. Hiring another instructor may increase scheduled instruction without increasing the number of learners receiving timely feedback. A useful investigation would record arrivals, completed assessments, waiting times and the quality of feedback before choosing which resource to expand. The production model directs attention to the limiting operation, while the evidence determines whether that operation is actually the constraint.
+
 ## Worked-data table
 
 | Workers | Total product | Marginal product | Average product |
@@ -2242,6 +2256,24 @@ A useful operational study would define the outputs, record hours of each input,
 
 **Answer:** It ignores quality, mastery, accessibility and other outcomes.
 
+### 11. Bottleneck
+
+Find throughput capacity with stages of 48, 30 and 40 kits per hour.
+
+**Answer:** 30 kits per hour.
+
+### 12. Inventory accumulation
+
+If cutting produces 48 and assembly processes 30 per hour for four hours, how much inventory accumulates?
+
+**Answer:** (48 − 30) × 4 = 72 kits.
+
+### 13. Flow time
+
+A stable system has 36 kits in process and throughput of 24 per hour. Find average flow time.
+
+**Answer:** 36/24 = 1.5 hours.
+
 ## Glossary
 
 - **Production function:** Maximum attainable output given specified inputs and technology.
@@ -2256,7 +2288,7 @@ A useful operational study would define the outputs, record hours of each input,
 - [OpenStax, Principles of Economics 3e — related chapter](https://openstax.org/books/principles-economics-3e/pages/7-introduction-to-production-costs-and-industry-structure)
 - [CORE Econ, The Economy 2.0: Microeconomics](https://books.core-econ.org/the-economy/microeconomics/index.html)
 
-Exposition word count (whitespace): 2169; assessment and glossary: 233.
+Exposition word count (whitespace): 2726; assessment and glossary: 305.
 
 
 # Chapter 8 — Costs, revenue and profit
@@ -2353,6 +2385,20 @@ The room might nevertheless have an opportunity cost. If the center could rent i
 
 This example distinguishes accounting allocation, avoidable cost, opportunity cost and organizational objectives. The most useful analysis states what decision is being considered, which costs change with that decision, how uncertain revenue is, and whether important nonfinancial benefits or harms are omitted.
 
+## 8.10 — Relevant costs, capacity and special orders
+
+A cost report prepared for financial reporting may allocate overhead to products using a rule such as labor hours or machine hours. Such allocations can help describe the full cost of operating an organization, but they do not necessarily identify the costs that change when a particular decision is made. A special order, temporary shutdown or change in product mix requires comparing the future consequences of feasible alternatives. A relevant cost is a cost that differs between those alternatives. The distinction is particularly important when an organization has unused capacity.
+
+Consider a fictional printing workshop with monthly capacity of 1,000 manuals. It normally sells 800 manuals at $25 each. Variable production cost is $14 per manual and monthly fixed operating cost is $6,000. A customer offers to buy 150 additional manuals for $18 each, with no effect on regular sales and no additional fixed cost. The incremental revenue is 150 × 18 = $2,700. Incremental variable cost is 150 × 14 = $2,100. Accepting the order increases operating profit by $600 under the assumptions. The existing fixed cost is unchanged, so allocating part of it to the special order does not alter the incremental comparison.
+
+Before the order, operating profit is 800(25 − 14) − 6,000 = $2,800. After accepting, operating profit is $3,400. The order price is below the initial average total cost of $21.50 per manual, calculated as (800 × 14 + 6,000)/800. Rejecting solely because the price falls below that average would sacrifice a positive contribution. This conclusion is limited to the stated short-run situation; a business cannot generally sustain prices below the costs necessary to maintain its operations indefinitely.
+
+Now suppose regular demand rises to 950 manuals and the same special order is offered. Only 50 units of unused capacity remain. If accepting the entire order requires displacing 100 regular sales, the forgone contribution is 100 × (25 − 14) = $1,100. The special order still contributes $600 before displacement, but its net effect is now a loss of $500. If the customer accepts a partial order of 50 units, that alternative contributes $200 without displacement. If the order is indivisible, rejection is preferable to acceptance under these assumptions. The opportunity cost of capacity changes with the available alternatives.
+
+A manager might also consider overtime or outsourcing. Suppose outsourcing 100 manuals costs $20 each, with equivalent quality and delivery, and the workshop produces the remaining 50 at $14. Incremental cost is 100(20) + 50(14) = $2,700, exactly equal to special-order revenue. This alternative preserves regular sales but adds no operating profit. If coordination costs or quality risks are material, the actual comparison may be less favorable. The calculation illustrates why an alternative should be evaluated as a complete arrangement rather than by its headline unit price.
+
+The same reasoning applies to an educational institution deciding whether to offer an additional workshop. An empty classroom does not make the workshop free: instructors, materials and administrative effort may still have alternative uses. Conversely, an allocated share of a building's existing rent may not be avoidable if the workshop is canceled. A decision report should distinguish monetary payments, forgone contributions, avoidable commitments and unchanged allocations. It should also specify whether the decision affects future demand, contractual obligations or the institution's mission. A positive incremental profit is a useful result, not a complete evaluation of every possible consequence.
+
 ## Worked-data table
 
 | Output | Total cost | Average total cost | Marginal cost |
@@ -2404,6 +2450,24 @@ This example distinguishes accounting allocation, avoidable cost, opportunity co
 
 **Answer:** Scope concerns joint products; scale concerns increasing the amount of production.
 
+### 11. Incremental contribution
+
+Calculate the contribution of 150 manuals priced at $18 with variable cost $14.
+
+**Answer:** 150(18 − 14) = $600.
+
+### 12. Displacement
+
+Find net contribution if 100 regular sales with $11 contribution each are displaced.
+
+**Answer:** 600 − 1,100 = −$500.
+
+### 13. Outsourcing
+
+Calculate incremental profit when 100 units cost $20 and 50 cost $14, with revenue $2,700.
+
+**Answer:** 2,700 − 2,000 − 700 = $0.
+
 ## Glossary
 
 - **Explicit cost:** Monetary payment or obligation.
@@ -2418,7 +2482,7 @@ This example distinguishes accounting allocation, avoidable cost, opportunity co
 - [OpenStax, Principles of Economics 3e — related chapter](https://openstax.org/books/principles-economics-3e/pages/7-introduction-to-production-costs-and-industry-structure)
 - [CORE Econ, The Economy 2.0: Microeconomics](https://books.core-econ.org/the-economy/microeconomics/index.html)
 
-Exposition word count (whitespace): 2097; assessment and glossary: 218.
+Exposition word count (whitespace): 2655; assessment and glossary: 283.
 
 
 # Chapter 9 — Perfect competition
