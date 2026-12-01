@@ -2242,6 +2242,26 @@ This example assumes that each technique can be implemented immediately. In prac
 
 Discrete technique choice helps explain why observed input proportions sometimes remain unchanged as wages rise gradually. A firm may continue using the same method until a relative-price threshold is crossed or a replacement becomes feasible. The resulting demand for inputs may change in steps rather than smoothly. This is consistent with purposeful cost minimization and does not require the assumption that managers ignore prices.
 
+## 7.14 — Measuring multifactor productivity and separating input growth from efficiency
+
+An increase in output per worker does not necessarily establish that a production process has become more efficient. Workers may have access to more equipment, better materials or more hours of machine operation. A measure that uses labor alone attributes all output growth relative to labor to labor productivity, regardless of its origin. Multifactor productivity attempts to compare output with a combination of measured inputs. Its interpretation depends on the production model, the quality of the data and the assumptions used to aggregate resources that have different physical units.
+
+Consider a fictional workshop that produces standardized replacement parts. In the first year it produces 1,000 acceptable parts using 400 labor hours and 100 machine hours. In the second year it produces 1,320 parts using 440 labor hours and 144 machine hours. Labor productivity increases from 2.5 to 3 parts per hour, a twenty percent increase. Machine productivity, by contrast, falls from ten to approximately 9.17 parts per machine hour. Neither partial measure alone establishes whether the workshop has improved its combined use of inputs. More capital services per worker could explain part of the increase in labor productivity.
+
+For a simplified illustration, suppose the production relationship is Q = A L^0.6 K^0.4, where L denotes labor hours, K denotes machine hours and A is a productivity parameter. The exponents are assumptions for this example rather than estimates. If A remains unchanged, the ratio of second-year to first-year output predicted by input growth is (440/400)^0.6 × (144/100)^0.4. This is approximately 1.2251. Actual output rises by a factor of 1.32. The implied productivity ratio is therefore 1.32 divided by the predicted input-growth factor, or approximately 1.077. Under this model, measured productivity increases by about eight percent rather than the twenty percent indicated by labor productivity alone.
+
+A useful way to express the same decomposition is in logarithms. Taking natural logarithms of the production relationship gives ln Q = ln A + 0.6 ln L + 0.4 ln K. Subtracting the initial observation from the later observation produces a growth accounting equation. The change in log output equals the change in log productivity plus the weighted changes in log inputs. This equality is exact for the specified functional form. Ordinary percentage changes can approximate log changes for small movements, but the approximation becomes less accurate for larger changes. Students should distinguish the exact multiplicative calculation from the convenient additive approximation.
+
+The residual labeled productivity is not a direct observation of technological progress. If the second year's workers have more training, but labor is measured only in hours, the residual may include improvements in labor quality. If the workshop purchases better raw materials and those materials are omitted from the model, the residual may reflect that change. Changes in capacity utilization, weather, scheduling, measurement practices and the mix of products can also influence the residual. A researcher who calls the entire residual innovation would be making a stronger claim than the data support.
+
+The boundary of the production process matters as well. Suppose a workshop stops manufacturing a component internally and buys it from an outside supplier. Its recorded labor hours may fall even if the same amount of work is now performed elsewhere. If output is measured as gross finished units and purchased components are omitted from the input measure, apparent productivity can rise without an improvement in the efficiency of the combined production chain. A comparison using value added or a broader input measure may be more informative, depending on the question. The analyst must avoid comparing a narrow measure for one organization with a broad measure for another.
+
+Consider an educational service that introduces automated scheduling. Its staff may spend fewer hours arranging appointments, allowing more sessions to take place. Counting completed sessions per staff hour is a reasonable starting point, but it does not reveal whether sessions are equally useful to students. If appointment length falls or difficult cases are excluded, the measured increase may overstate the improvement in educational service. Conversely, if the same number of sessions produces better learning outcomes, an unadjusted count may miss a genuine improvement. Measurement should reflect the service objective without claiming that every valuable outcome can be expressed in one index.
+
+A practical investigation would first define a consistent output unit and record labor, equipment services, purchased inputs and relevant quality indicators. It would then compare periods with similar operating conditions or explicitly account for changes in conditions. Where possible, the analyst would examine the introduction of a new process against a credible comparison group rather than assuming that every change following the introduction was caused by it. A productivity calculation is descriptive unless the research design supports a causal interpretation.
+
+Finally, productivity growth and profitability are distinct. An organization can use fewer inputs per unit yet experience lower profit if output prices fall or if the cost of an essential input rises. It can also increase profit without improving physical productivity, for example when demand raises the price it receives. Production theory identifies the technological relationship between inputs and outputs. Cost and revenue analysis adds the prices and opportunity costs needed to evaluate financial decisions. Keeping these concepts separate prepares us for the next chapter.
+
 ## Worked-data table
 
 | Workers | Total product | Marginal product | Average product |
@@ -2253,6 +2273,10 @@ Discrete technique choice helps explain why observed input proportions sometimes
 | 4 | 68 | 17 | 17.00 |
 | 5 | 80 | 12 | 16.00 |
 | 6 | 87 | 7 | 14.50 |
+
+## Chapter summary
+
+Production theory distinguishes feasible output, marginal and average products, input substitution, returns to scale and productivity. Operational constraints, learning, quality and indivisible resources affect feasible production. Partial productivity measures and multifactor productivity answer different questions; neither alone establishes causality or profitability.
 
 ## Assessment and solutions
 
@@ -2368,6 +2392,24 @@ What maximum extra rental premium makes B no more expensive than A at the origin
 
 **Answer:** $360 − $318 = $42.
 
+### 23. Labor productivity
+
+Find second-year labor productivity in section 7.14.
+
+**Answer:** 1,320/440 = 3 parts per labor hour.
+
+### 24. Input growth
+
+Why can labor productivity rise even with unchanged technology?
+
+**Answer:** Capital services per worker may increase, raising output per labor hour.
+
+### 25. Productivity residual
+
+Why is an estimated productivity residual not necessarily technological progress?
+
+**Answer:** Omitted inputs, quality changes, utilization and measurement errors may also affect it.
+
 ## Glossary
 
 - **Production function:** Maximum attainable output given specified inputs and technology.
@@ -2382,7 +2424,7 @@ What maximum extra rental premium makes B no more expensive than A at the origin
 - [OpenStax, Principles of Economics 3e — related chapter](https://openstax.org/books/principles-economics-3e/pages/7-introduction-to-production-costs-and-industry-structure)
 - [CORE Econ, The Economy 2.0: Microeconomics](https://books.core-econ.org/the-economy/microeconomics/index.html)
 
-Exposition word count (whitespace): 4179; assessment and glossary: 510.
+Exposition word count (whitespace): 5042; assessment and glossary: 575.
 
 
 # Chapter 8 — Costs, revenue and profit
@@ -2539,6 +2581,26 @@ The gross value of the option before its fee is $60: it improves profit by $100 
 
 Expected profit also differs from financial feasibility. The large room exposes the provider to a $300 loss in the low-demand state, which may be unacceptable if cash reserves are limited. A nonprofit provider might instead value access for additional learners and accept lower expected profit, provided funding covers the difference. An analyst should report state-specific outcomes alongside expected values so that the decision maker can evaluate both financial risk and the organization's broader objectives.
 
+## 8.14 — Cost behavior over a relevant range and the economics of step costs
+
+A fixed cost is fixed with respect to a specified output decision over a specified period. It is not necessarily constant at every possible scale of operation. A business may be able to serve additional customers without renting another facility until it reaches a capacity threshold. Crossing that threshold can require a substantial increase in expenditure. Such a cost is often described as a step cost. A model that assumes a single fixed cost for all quantities may conceal the economic consequences of crossing the threshold.
+
+Consider a fictional training organization selling identical workshop places for $50 each. It can accommodate up to sixty participants in one room, rented for $600 for the day. A second room adds sixty places and requires another $600 rental payment. Materials and other avoidable expenses cost $20 per participant. Assume instructors are included in the room rental, participants receive equivalent service in either room, and both rooms are available if needed. If the organization can cancel both rooms without penalty before deciding whether to operate, the cost of producing zero places is zero. For positive quantities through sixty, total cost is 600 + 20Q. For quantities above sixty through 120, total cost is 1,200 + 20Q.
+
+The contribution per participant before room rental is thirty dollars. Within the first capacity range, profit equals 30Q − 600. Break-even occurs at twenty participants. At sixty participants, profit is $1,200. Serving a sixty-first participant requires the second room, so profit at sixty-one is 30(61) − 1,200 = $630. Profit falls by $570 despite the additional sale. The discrete incremental cost of moving from sixty to sixty-one is $620, including the additional rental and materials. This is much larger than the twenty-dollar incremental cost of moving from fifty-nine to sixty.
+
+At eighty participants, profit is $1,200, equal to the profit from serving sixty. At eighty-one, profit is $1,230, which exceeds the single-room maximum. If demand is seventy participants and the organization can turn away excess demand without other consequences, serving sixty in one room yields more immediate profit than serving all seventy in two rooms. If demand is ninety, serving all ninety in two rooms yields $1,500, exceeding the single-room alternative. These comparisons depend on the ability to limit sales and on the absence of reputational, contractual or other costs from refusing service.
+
+A graph of profit against output has two upward-sloping segments separated by a downward jump at the capacity threshold. With whole participants, the relevant graph consists of discrete points. The first segment ends at (60, 1200); the second begins at (61, 630). The second segment reaches (80, 1200) and ends at (120, 2400). Connecting the two segments as though profit were smooth would obscure the discontinuity. A derivative calculated within either segment cannot identify the best overall output because it does not account for the discrete room decision.
+
+The distinction between average and incremental cost is equally important. At sixty participants, average cost is (600 + 1,200)/60 = $30. At sixty-one, average cost is (1,200 + 1,220)/61, approximately $39.67. The extra participant does not individually consume $620 of materials. Rather, serving that participant under the assumed arrangement triggers a capacity commitment that also creates space for additional customers. Assigning the entire incremental cost to one customer can be useful for evaluating the threshold decision, but it is not a description of the resources physically consumed by that individual.
+
+Timing can change the analysis. If the second room has already been rented and its payment is nonrefundable, the additional rental is sunk for the later decision about whether to admit a participant. Provided space remains available and there are no other relevant costs, accepting another customer at fifty dollars creates thirty dollars of additional contribution. The same rental payment was relevant before the booking commitment and irrelevant to the later marginal admission decision. The decision date determines which alternatives remain feasible and which costs can still be avoided.
+
+Managers can use the example to design a booking policy. Advance reservations might reveal whether demand is likely to exceed the threshold at which the second room becomes worthwhile. A flexible rental contract might allow the organization to postpone its commitment, but the flexibility may carry a fee. A waitlist could reveal unmet demand without requiring immediate expansion. Each arrangement changes either the information available at the decision date or the cost of changing capacity. Its value should be compared with its price rather than assumed to be free.
+
+This model also clarifies why break-even analysis should identify its relevant output range. The equation for the second room has a formal zero-profit solution at forty participants, but forty lies outside the range in which two rooms are required. It is not the relevant break-even threshold for choosing expansion. The appropriate comparison is between feasible alternatives: the maximum profit available with one room and the profit attainable with two rooms. A complete cost analysis checks the domain of each formula, the timing of commitments and the possibility of alternative uses of scarce capacity.
+
 ## Worked-data table
 
 | Output | Total cost | Average total cost | Marginal cost |
@@ -2547,6 +2609,10 @@ Expected profit also differs from financial feasibility. The large room exposes 
 | 10 | 320 | 32.00 | 30 |
 | 15 | 495 | 33.00 | 40 |
 | 20 | 720 | 36.00 | 50 |
+
+## Chapter summary
+
+Economic profit subtracts explicit and implicit opportunity costs from revenue. Fixed, variable, average and marginal costs depend on the relevant decision and period. Contribution analysis, joint production, discounting, uncertainty and capacity steps require comparing feasible alternatives rather than relying mechanically on a single average cost or marginal condition.
 
 ## Assessment and solutions
 
@@ -2662,6 +2728,24 @@ What is the maximum option fee at the original probabilities?
 
 **Answer:** 0.6($100) = $60.
 
+### 23. Step cost
+
+Calculate incremental cost of moving from sixty to sixty-one participants.
+
+**Answer:** $600 additional rental + $20 materials = $620.
+
+### 24. Expansion threshold
+
+What minimum whole-number attendance makes two rooms strictly more profitable than sixty participants in one room?
+
+**Answer:** 81 participants: 30(81) − 1,200 = $1,230, above $1,200.
+
+### 25. Sunk rental
+
+If the second room is already rented and nonrefundable, what contribution does another $50 sale generate with $20 avoidable cost?
+
+**Answer:** $30, assuming spare capacity and no other relevant costs.
+
 ## Glossary
 
 - **Explicit cost:** Monetary payment or obligation.
@@ -2676,7 +2760,7 @@ What is the maximum option fee at the original probabilities?
 - [OpenStax, Principles of Economics 3e — related chapter](https://openstax.org/books/principles-economics-3e/pages/7-introduction-to-production-costs-and-industry-structure)
 - [CORE Econ, The Economy 2.0: Microeconomics](https://books.core-econ.org/the-economy/microeconomics/index.html)
 
-Exposition word count (whitespace): 4236; assessment and glossary: 448.
+Exposition word count (whitespace): 5070; assessment and glossary: 529.
 
 
 # Chapter 9 — Perfect competition
