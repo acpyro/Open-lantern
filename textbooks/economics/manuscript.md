@@ -1518,6 +1518,24 @@ A practical analyst should distinguish the incidence on the marginal transaction
 
 The same caution applies to subsidies. A subsidy creates a wedge in the opposite direction, and the relative responsiveness of buyers and sellers helps determine how the benefit is distributed. A subsidy intended to make training affordable may partly increase the price received by providers when capacity is limited. If the subsidy is restricted to eligible students, the market may no longer be adequately represented by a single demand curve facing one common effective price. The analyst must distinguish eligible and ineligible buyers and specify whether providers can charge different prices. Elasticity is a tool for analyzing these institutional arrangements, not a substitute for describing them.
 
+## 5.11 — Elasticity of a constant-elasticity demand function
+
+A linear demand curve is not the only useful representation of consumer responsiveness. Consider a fictional subscription service with demand Q = 400/P² for positive prices in a range where the model is appropriate. Doubling price divides quantity by four. The derivative is −800/P³, and multiplying by P/Q gives −2 at every positive price. This is an example of a constant-elasticity demand function. More generally Q = AP^e, with A positive, has point elasticity e. Taking logarithms gives ln Q = ln A + e ln P. This relationship is particularly useful when estimating demand because the coefficient on log price can be interpreted as elasticity under the model's assumptions.
+
+The distinction between a constant point elasticity and an ordinary percentage prediction matters for large changes. Starting at P = 10, quantity is four hundred divided by one hundred, or four. At P = 12, quantity is approximately 2.778. Quantity falls about 30.56 percent, not forty percent. Multiplying the twenty percent price change by −2 gives a first-order approximation, not an exact prediction. The exact ratio is (12/10)^−2. In logarithms, the relationship is exact: ln(Qnew/Qold) = −2 ln(12/10). A student should choose the appropriate calculation based on the magnitude of the change and the functional form being assumed.
+
+This demand specification also illustrates the danger of extrapolation. As price approaches zero, predicted quantity becomes arbitrarily large. A real subscription service has a finite population of potential users, and even a free service can face time constraints and limited interest. The formula may fit a restricted range without being credible outside it. Likewise, at very high prices, predicted demand approaches zero but never reaches it. For a small population buying indivisible subscriptions, that implication is not literally realistic. Models should be evaluated within the domain supported by evidence, not treated as universal descriptions merely because their mathematics is convenient.
+
+## 5.12 — Elasticity estimates and confounding
+
+Imagine a retailer observing weekly sales and prices over a year. A simple regression of log sales on log price may produce a positive coefficient even when consumers generally purchase less at higher prices, holding other determinants fixed. This can happen if managers increase prices during weeks when demand is unusually strong. The price is then partly a response to demand conditions rather than an independent cause of changes in purchases. The estimated coefficient combines multiple influences.
+
+A credible research design seeks price variation that is independent of unobserved demand shifts, or explicitly models the joint determination of prices and quantities. For example, a randomly assigned discount among otherwise comparable eligible customers can help isolate a price response, provided that assignment is genuinely random, customers cannot easily transfer offers, and the analysis accounts for the population exposed to the experiment. Such a study should respect privacy, applicable rules and fair treatment. Its result may describe the response to a temporary discount rather than a permanent price change.
+
+Suppose two randomly assigned groups each contain 1,000 potential customers. At a price of $20, 200 customers purchase a pass; at $18, 240 purchase. The midpoint quantity change is 40/220 and the midpoint price change is −2/19, giving an estimated arc elasticity of approximately −1.727. Sampling uncertainty remains even with random assignment. If the groups had different numbers of eligible customers, comparing raw purchase counts would be misleading; the appropriate comparison would use purchase rates or a model accounting for exposure. The analyst must also distinguish a purchase probability from the quantity purchased by each buyer. A discount might induce new customers to enter, existing customers to buy more, or both.
+
+An estimate is not a permanent property of the product. It describes a population, price interval, period and institutional setting. A college considering a permanent reduction in course-material prices should not automatically apply an estimate obtained during a one-day promotional event. Students may postpone purchases until a discount becomes available, and a temporary promotion can shift the timing of sales rather than increase total consumption over the semester. Measuring purchases over an appropriate follow-up period helps distinguish these possibilities.
+
 ## Worked-data table
 
 | Price | Quantity | Revenue | Point elasticity |
@@ -1586,6 +1604,30 @@ Why is the triangle formula only approximate in this example?
 
 **Answer:** Inverse supply is nonlinear. Exact lost surplus is the integral of the marginal surplus over the lost trades.
 
+### 14. Constant elasticity
+
+Find point elasticity for Q = 900/P³.
+
+**Answer:** −3.
+
+### 15. Exact change
+
+For Q = 400/P², what fraction of initial demand remains when price doubles?
+
+**Answer:** One quarter.
+
+### 16. Experimental demand
+
+Why compare purchase rates when experimental groups differ in size?
+
+**Answer:** Raw counts confound group size with purchasing behavior.
+
+### 17. Confounding
+
+Why might high prices and high sales occur together?
+
+**Answer:** A positive demand shock can increase both, even with downward-sloping demand.
+
 ## Glossary
 
 - **Elasticity:** A ratio of proportional changes.
@@ -1600,7 +1642,7 @@ Why is the triangle formula only approximate in this example?
 - [OpenStax, Principles of Economics 3e — related chapter](https://openstax.org/books/principles-economics-3e/pages/5-introduction-to-elasticity)
 - [CORE Econ, The Economy 2.0: Microeconomics](https://books.core-econ.org/the-economy/microeconomics/index.html)
 
-Exposition word count (whitespace): 2946; assessment and glossary: 308.
+Exposition word count (whitespace): 3611; assessment and glossary: 380.
 
 
 # Chapter 6 — Consumer choice and behavior
@@ -1713,6 +1755,26 @@ Suppose the institution offers a $6 materials grant, increasing the effective bu
 
 In applied work, the relevant feasible set may also include minimum sleep, transportation requirements, caregiving responsibilities and course prerequisites. Such constraints should not be treated as freely adjustable preferences when they are genuine obligations. An educational policy that increases the number of nominally available courses does not necessarily increase the number a student can actually attend. Consumer theory becomes more informative when it represents the practical conditions under which choices are made.
 
+## 6.11 — Intertemporal choice and the price of future consumption
+
+Consumer choice extends beyond purchases made today. A household deciding whether to save part of its earnings trades present consumption for future consumption. A simple two-period model makes that tradeoff explicit. Let current income be Y1, future income Y2, current consumption C1, future consumption C2, and the interest rate r. If borrowing and lending are available at the same rate, with no default or other constraints, the present-value budget is C1 + C2/(1+r) = Y1 + Y2/(1+r). All quantities are measured in comparable real purchasing-power units if r is a real interest rate.
+
+Suppose current income is $1,000, future income is $1,100, and the real interest rate is ten percent. Present-value resources equal $2,000. A household that consumes $800 now saves $200, which becomes $220 next period, allowing future consumption of $1,320. A household that consumes $1,200 now borrows $200 and repays $220 next period, leaving $880 for future consumption. Both bundles satisfy the same present-value constraint. The slope of the budget line with current consumption on the horizontal axis is −1.1: an additional dollar of current consumption sacrifices $1.10 of future consumption.
+
+Assume utility is ln C1 + ln C2, with both consumptions positive. At an interior optimum, the ratio of marginal utilities is C2/C1 = 1.1. Combining this condition with the budget gives C1 = $1,000 and C2 = $1,100. The household neither borrows nor saves in this particular example. If current income instead falls to $800 while future income rises to $1,320, present-value resources remain $2,000. The unconstrained optimal bundle remains the same, but implementing it now requires borrowing $200. A prohibition on borrowing would make that bundle infeasible. The household would choose C1 = $800 and C2 = $1,320 under the specified preferences.
+
+This example explains why access to credit can affect consumption even when two households have identical lifetime resources. A household facing a borrowing constraint cannot necessarily move future income into the present. Actual borrowing rates may exceed saving rates, creating a kink in the budget line at the no-borrowing, no-saving bundle. Income uncertainty, repayment risk, fees and minimum consumption requirements also matter. A model assuming unlimited borrowing at a common interest rate should not be interpreted as financial advice or as a description of every household's opportunities.
+
+## 6.12 — Revealed preference and the limits of observed choices
+
+Economists often cannot directly observe a consumer's preference ranking. Revealed preference analysis asks what can be inferred from choices made under known constraints. If a consumer chooses bundle A when bundle B is also affordable, then under stable preferences and utility-maximizing choice, A is revealed at least as preferred as B. The inference depends on knowing that B was genuinely available. Observing a person purchase a low-cost product does not establish that the person prefers it to an unaffordable alternative.
+
+Consider two goods, books and meals. In the first observation, prices are $10 per book and $5 per meal, and the consumer has $40. The consumer chooses A = (2,4), which costs $40. Bundle B = (1,5) would cost $35 and is strictly affordable. In a second observation, prices are $5 per book and $10 per meal, and income is $55. The consumer chooses B, which costs $55. Bundle A would cost $50 and is strictly affordable. Under stable, locally nonsatiated preferences and exact optimization, these observations cannot both be explained by a single consistent preference ranking. In the first observation, A must be strictly preferred to B because B lies inside the budget and a nearby improvement on B is feasible. The second observation implies the reverse.
+
+This apparent contradiction is a diagnostic, not a license to dismiss the consumer as irrational. The meals may differ in quality, the consumer's needs may have changed, or the researcher may have omitted a coupon, travel cost or time constraint. A person could also have made a mistake or used a decision rule rather than optimizing exactly. The economic model specifies which assumptions jointly generate the prediction; the data alone do not identify which assumption failed.
+
+Revealed preference also has an important policy limitation. Choices reveal rankings over available alternatives under particular constraints, not necessarily informed preferences over every possible arrangement. A student who repeatedly selects a free but inconvenient resource may be responding to financial scarcity. A survey asking about desired features can provide complementary information, although stated preferences can differ from actual behavior. Combining observed choices with careful evidence about constraints helps researchers avoid interpreting limited opportunities as a lack of interest.
+
 ## Worked-data table
 
 | Bundle | Notebooks | Passes | Utility |
@@ -1781,6 +1843,30 @@ Why is the time-only optimum feasible with a $78 budget?
 
 **Answer:** Five hours of each activity cost $75, below the new budget.
 
+### 14. Present value
+
+Find present value of $1,210 received in two periods at ten percent per period.
+
+**Answer:** $1,210/1.1² = $1,000.
+
+### 15. Saving
+
+In the two-period example, what future consumption follows current consumption of $900?
+
+**Answer:** $1,100 + 1.1($100) = $1,210.
+
+### 16. Borrowing constraint
+
+Why might equal present-value incomes yield different consumption bundles?
+
+**Answer:** Borrowing restrictions can prevent households from shifting future resources into the present.
+
+### 17. Revealed preference
+
+Does buying A establish preference over an unavailable B?
+
+**Answer:** No; the inference requires B to have been feasible.
+
 ## Glossary
 
 - **Ordinal utility:** A numerical representation of a preference ranking.
@@ -1795,7 +1881,7 @@ Why is the time-only optimum feasible with a $78 budget?
 - [OpenStax, Principles of Economics 3e — related chapter](https://openstax.org/books/principles-economics-3e/pages/6-introduction-to-consumer-choices)
 - [CORE Econ, The Economy 2.0: Microeconomics](https://books.core-econ.org/the-economy/microeconomics/index.html)
 
-Exposition word count (whitespace): 3052; assessment and glossary: 304.
+Exposition word count (whitespace): 3788; assessment and glossary: 388.
 
 
 # Chapter 7 — Production and productivity
