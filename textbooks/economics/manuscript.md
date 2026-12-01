@@ -1098,3 +1098,803 @@ A voucher program increases demand while a supplier expansion increases supply. 
 - [CORE Econ, The Economy 2.0: Microeconomics](https://books.core-econ.org/the-economy/microeconomics/index.html)
 
 Exposition word count (whitespace): 4096; assessment and glossary: 512.
+
+
+# Chapter 5 — Elasticity and applications
+
+Draft — expansion required toward 5,000 exposition words; academic review pending.
+
+## 5.1 — Measuring responsiveness
+
+A change in price does not have the same significance in every market. A ten-dollar increase in the price of a refrigerator may barely affect a household's purchasing decision, whereas the same increase in the price of a bus ticket may cause a traveler to choose a different route. Economists use elasticity to compare responsiveness without allowing the units in which variables are measured to determine the answer.
+
+Price elasticity of demand is the percentage change in quantity demanded divided by the percentage change in price, with other determinants of demand held constant. The signed measure is normally negative for a downward-sloping demand curve. Many introductory applications use its absolute magnitude. A magnitude greater than one is elastic, a magnitude below one is inelastic, and a magnitude equal to one is unit elastic. These labels describe a particular range or point on a demand curve, not necessarily the entire product market.
+
+Consider two fictional services. A ten percent price increase reduces demand for Service A by twenty percent and demand for Service B by two percent, with the other determinants of demand unchanged. Their elasticity magnitudes are two and 0.2. This comparison is more meaningful than comparing the number of customers lost if the two services have substantially different starting customer bases.
+
+A slope and an elasticity are not interchangeable. The slope of a demand schedule depends on the units used for price and quantity. Changing the price unit from dollars to cents changes the numerical slope without changing the underlying behavior. Elasticity is dimensionless. On a straight-line demand curve with a fixed slope, elasticity generally varies along the curve because the ratio of price to quantity varies.
+
+## 5.2 — Arc elasticity and the midpoint convention
+
+Suppose a tutoring service charges $25 per session and sells 120 sessions per week. At $30, it sells 90 sessions. Computing percentage changes relative to the initial values gives a price increase of twenty percent and a quantity decrease of twenty-five percent. Their ratio is −1.25. Reversing the direction produces a price decrease of approximately 16.67 percent and a quantity increase of 33.33 percent, producing −2. The difference arises from changing the percentage denominators, not from different underlying observations.
+
+The midpoint method resolves this directional inconsistency. Divide the change in each variable by the average of the two observed values. The price change is 5/27.5, approximately 18.18 percent, and the quantity change is −30/105, approximately −28.57 percent. The elasticity is approximately −1.5714. Reversing direction changes the signs of both percentage changes but leaves their ratio unchanged.
+
+The formula is useful when two observations are available. It describes average responsiveness over that interval rather than the exact local sensitivity at a single price. If there is no price change, the denominator is zero and the usual calculation is undefined. If both observations have zero quantity, the quantity midpoint is also zero. These are mathematical limitations, not reasons to insert an arbitrary elasticity value.
+
+In empirical applications, a midpoint calculation is not necessarily a causal estimate. If the service raised its price during a school holiday, changing student availability could independently reduce attendance. The calculation describes the two observations, but interpreting it as price elasticity requires an argument that the comparison isolates movements along an unchanged demand relationship.
+
+## 5.3 — Point elasticity and straight-line demand
+
+When a differentiable demand function is available, point elasticity is the derivative of quantity with respect to price multiplied by price divided by quantity. For Q = 240 − 4P, the derivative is −4. At P = 20, Q = 160 and elasticity is −4(20/160) = −0.5. At P = 30, Q = 120 and elasticity is −1. At P = 40, Q = 80 and elasticity is −2.
+
+The demand line has the same slope everywhere, yet it passes through inelastic, unit-elastic and elastic regions. Near the quantity intercept, price is small relative to quantity and the elasticity magnitude approaches zero. Near the price intercept, quantity is small relative to price and the magnitude grows without bound as quantity approaches zero from above. At exactly zero quantity, the formula involving division by quantity is not defined.
+
+A perfectly inelastic demand curve is vertical over the range being modeled. Quantity does not change in response to price there. A perfectly elastic demand curve is horizontal: the model represents buyers as willing to purchase at one price but unwilling to purchase at a higher price, subject to the stated assumptions. Both are limiting idealizations. Real behavior may approximate one of them over a limited interval without following that pattern at every imaginable price.
+
+Point elasticity should not be applied mechanically to a large price change. If a market has thresholds, discrete purchasing decisions or a nonlinear demand curve, the responsiveness at the starting price may not describe the entire interval. For large changes, calculate the predicted quantities from the model and compare them directly.
+
+## 5.4 — Revenue and pricing
+
+Total revenue is price multiplied by quantity sold. Along a fixed demand curve, an increase in price increases revenue per unit while potentially reducing the number of units sold. Elasticity helps determine which effect dominates. With elastic demand, a small price increase reduces total revenue. With inelastic demand, a small price increase raises total revenue. At unit elasticity, an infinitesimal price change has zero first-order effect on revenue.
+
+Using Q = 240 − 4P, revenue is R(P) = 240P − 4P². At prices of $20, $30 and $40, revenue equals $3,200, $3,600 and $3,200. The revenue function is a downward-opening quadratic with its maximum at P = 30, where elasticity is −1. This result concerns revenue, not profit. A firm must also consider production and distribution costs. If serving customers is costly, maximizing revenue can yield a different price from maximizing profit.
+
+Suppose variable cost is $10 per unit and fixed cost is $500. Profit as a function of price is (P − 10)(240 − 4P) − 500. Expanding gives −4P² + 280P − 2,900. Its vertex is P = 35, where Q = 100 and profit is $2,000. At the revenue-maximizing price of $30, quantity is 120 and profit is $1,900. The higher-profit price sells fewer units. This is a simplified single-price example without strategic competition; it does not describe every firm.
+
+The relationship between elasticity and revenue is conditional on demand remaining fixed. A successful advertising campaign might increase willingness to pay at the same time as the firm changes its price. Comparing revenue before and after the campaign cannot establish the pure price effect without additional information.
+
+## 5.5 — What determines demand elasticity?
+
+The availability of substitutes is a major influence. A household may have several grocery stores selling similar products, making demand at any particular store sensitive to its prices. Demand for a broad product category may be less sensitive because switching among brands does not eliminate the need for the category. Defining the market matters. Elasticity for one bakery's bread is not automatically elasticity for bread throughout an entire city.
+
+Time to adjust also matters. A worker whose commuting arrangements are fixed may have limited short-run responses to a fuel price increase. Over a longer period the worker might relocate, change vehicles, share rides or find another job. Longer-run demand can therefore be more elastic, although the exact response depends on available alternatives, financial resources and local infrastructure.
+
+The share of the buyer's budget devoted to a purchase can affect responsiveness. A modest percentage increase in the price of an inexpensive item may have little effect on total household spending. The same percentage increase in rent can be consequential. Necessity, insurance coverage, habit, contractual commitments and uncertainty also shape decisions. These influences are not universal laws. A product that seems essential can still have elastic demand if close substitutes exist.
+
+Distinguish a constrained response from an unconcerned response. A household may continue buying an important medicine despite a price increase because it lacks alternatives. Low measured elasticity does not mean the household is unaffected by the cost. Distributional effects and access are important even when purchased quantity changes little.
+
+## 5.6 — Income and cross-price elasticity
+
+Income elasticity of demand compares the percentage change in quantity demanded with the percentage change in income, holding prices and other determinants fixed. For a normal good, the elasticity is positive. For an inferior good, it is negative over the relevant income range. These are technical classifications, not judgments about product quality or the people who purchase it.
+
+If income rises from $2,000 to $2,400 per month while demand for a service rises from four to five purchases, the midpoint income change is 400/2,200, or 18.18 percent. The quantity change is 1/4.5, or 22.22 percent. Income elasticity is approximately 1.222. A positive magnitude greater than one means quantity grows more than proportionally over that interval. The classification may change at different incomes or for different households.
+
+Cross-price elasticity measures the responsiveness of demand for one product to a change in the price of another. If an increase in the price of coffee leads to an increase in demand for tea, their cross-price relationship is positive, consistent with substitution. If a higher price for printers reduces demand for printer cartridges, the relationship is negative, consistent with complementarity. These descriptions depend on the relevant products and circumstances.
+
+Suppose the price of bus service rises ten percent and demand for a competing shuttle rises six percent, all else equal. The shuttle's cross-price elasticity with respect to the bus price is 0.6. This value does not imply that demand for bus service responds by the same magnitude to shuttle prices. Cross-price relationships need not be numerically symmetric.
+
+## 5.7 — Supply elasticity and capacity
+
+Price elasticity of supply is the percentage change in quantity supplied divided by the percentage change in the product's price, holding the relevant supply determinants fixed. A rising supply curve generally has positive elasticity. Producers with unused equipment, readily available inputs and flexible schedules may be able to expand production quickly. Producers facing capacity limits, long construction periods or biological growth cycles may be unable to respond as quickly.
+
+Consider a workshop supplying 100 desks at $80 and 130 desks at $100. The midpoint percentage quantity change is 30/115, approximately 26.09 percent. The price change is 20/90, approximately 22.22 percent. Supply elasticity is approximately 1.174. This calculation assumes the same production conditions across observations. If equipment was upgraded between observations, the quantity change may partly reflect a shift in supply.
+
+For a linear supply curve through the origin, Q = bP with b positive, point elasticity equals bP/(bP) = 1 whenever P and Q are positive. A linear supply curve with a positive price intercept instead has Q = b(P − c) for prices above c. Its point elasticity is P/(P − c), which exceeds one when c is positive. The difference again illustrates why slope alone cannot determine elasticity.
+
+Storage can affect supply response. A producer with existing inventories may release additional units quickly when the price rises. A producer of a service that cannot be stored must rely on changes in schedules or capacity. An observed short-run response may therefore differ substantially from the response after new productive assets become available.
+
+## 5.8 — Taxes and economic incidence
+
+A per-unit tax introduces a wedge between the price buyers pay and the net price sellers receive. Who legally submits the tax is distinct from who bears its economic burden through changed prices and quantities. In the standard competitive model, the side of the market that is relatively less elastic near equilibrium generally bears a larger share of a small tax.
+
+Use demand Qd = 100 − 2Pb and supply Qs = 20 + 2Ps. Without a tax, the equilibrium is P = 20 and Q = 60. Introduce a tax of $6 per unit, so Pb = Ps + 6. Substitution yields 100 − 2(Ps + 6) = 20 + 2Ps. Solving gives Ps = 17, Pb = 23 and Q = 54. Buyers pay $3 more per unit and sellers receive $3 less, so the price wedge is shared equally in this linear example.
+
+Tax revenue equals 6 × 54 = $324. In the simplified market without externalities, the reduction in trades produces a deadweight loss of ½ × 6 × (60 − 54) = $18. This triangle is valid for the linear curves and the specified efficient benchmark. Tax revenue itself is a transfer to government, not an automatic loss of total surplus. The welfare effects of spending the revenue and administrative costs require separate analysis.
+
+For a small tax near an initial competitive equilibrium, the approximate buyer share is Es/(Es + |Ed|), and the seller share is |Ed|/(Es + |Ed|), using positive supply elasticity and the absolute demand elasticity. These local formulas require regular differentiable curves and a well-defined initial equilibrium. They are not a general prediction for markets with imperfect competition, rationing or large structural changes.
+
+## 5.9 — Interpreting evidence in an applied market
+
+A college considers reducing the price of its optional evening workshops. Its records show that enrollment increased after a previous price reduction. An economist should first ask whether enrollment measures applications, paid reservations or actual attendance. These outcomes may differ if students cancel sessions or face transportation problems.
+
+Next, examine what changed alongside price. The college might have introduced better publicity, changed opening hours or improved teaching quality. Each factor can shift demand. The observed enrollment change is not automatically movement along the original demand curve. Randomized pricing experiments may help identify causal effects where appropriate and ethical; other designs require credible assumptions and attention to selection.
+
+A demand estimate should specify the population and time period. A price response among students already enrolled may not generalize to people outside the institution. An estimate obtained during examination season may not describe summer demand. Present confidence intervals or sensitivity analyses when the underlying research supports them rather than suggesting a precise estimate is certain.
+
+Finally, the policy objective matters. An institution may wish to maximize learning, reduce barriers or recover part of its costs. An elasticity estimate is useful for predicting participation and revenue, but it cannot by itself determine which objective should take precedence. The analyst should communicate the likely consequences of different pricing policies and clearly identify unresolved uncertainties.
+
+## Worked-data table
+
+| Price | Quantity | Revenue | Point elasticity |
+| --- | --- | --- | --- |
+| 20 | 160 | 3200 | −0.5 |
+| 30 | 120 | 3600 | −1 |
+| 40 | 80 | 3200 | −2 |
+
+## Assessment and solutions
+
+### 1. A price increases from 10 to 12 and quantity falls from 100 to 80. Calculate midpoint demand elasticity.
+
+**Answer:** (−20/90)/(2/11) = −1.222; elastic.
+
+### 2. For Q = 120 − 3P, calculate point elasticity at P = 20.
+
+**Answer:** Q = 60; −3 × 20/60 = −1.
+
+### 3. Does a constant demand slope imply constant elasticity?
+
+**Answer:** No; the price-to-quantity ratio usually varies.
+
+### 4. What happens to total revenue after a small price increase with inelastic demand?
+
+**Answer:** It increases along a fixed demand curve.
+
+### 5. Income rises 8% and quantity demanded falls 4%. Classify the good locally.
+
+**Answer:** Income elasticity −0.5; inferior over the relevant range.
+
+### 6. Price of X increases 5%, demand for Y increases 10%. Calculate cross elasticity.
+
+**Answer:** +2; consistent with substitutes, other factors fixed.
+
+### 7. Supply increases 12% following a 6% price rise. Find elasticity.
+
+**Answer:** 2.
+
+### 8. In the tax example, verify the buyer and seller prices.
+
+**Answer:** Pb = 23, Ps = 17, and Q = 54 from either curve.
+
+### 9. Who bears more of a small competitive tax when demand is relatively inelastic?
+
+**Answer:** Buyers generally bear more through higher prices.
+
+### 10. Why does a before-and-after price comparison not necessarily identify elasticity?
+
+**Answer:** Other determinants of demand or supply may have changed concurrently.
+
+## Glossary
+
+- **Elasticity:** A ratio of proportional changes.
+- **Arc elasticity:** Responsiveness measured between two observations.
+- **Point elasticity:** Local responsiveness at a particular point.
+- **Income elasticity:** Quantity-demand responsiveness to income.
+- **Cross-price elasticity:** Quantity-demand responsiveness to another good's price.
+- **Tax incidence:** Distribution of the economic burden of a tax.
+
+## Further reading
+
+- [OpenStax, Principles of Economics 3e — related chapter](https://openstax.org/books/principles-economics-3e/pages/5-introduction-to-elasticity)
+- [CORE Econ, The Economy 2.0: Microeconomics](https://books.core-econ.org/the-economy/microeconomics/index.html)
+
+Exposition word count (whitespace): 2322; assessment and glossary: 236.
+
+
+# Chapter 6 — Consumer choice and behavior
+
+Draft — expansion required toward 5,000 exposition words; academic review pending.
+
+## 6.1 — Preferences, resources and choice
+
+Consumer theory examines how people select among feasible alternatives. The term consumer includes a household allocating food expenditure, a student deciding how much time to devote to study, or a traveler comparing transportation plans. A decision depends on what the person values and what constraints limit available choices. Chapter 2 emphasized feasibility; this chapter introduces models of preference and choice within a feasible set.
+
+A bundle is a specified combination of goods or activities. A consumer may prefer bundle A to bundle B, prefer B to A, or regard them as equally desirable. Economists often assume completeness, meaning a person can compare any two bundles in the relevant set, and transitivity, meaning consistent rankings across comparisons. If A is preferred to B and B to C, transitivity requires A to be preferred to C. These assumptions simplify analysis but may not hold in every context, especially when alternatives are unfamiliar or complex.
+
+Utility is a numerical representation of preferences. In standard ordinal consumer theory, a higher utility number represents a preferred bundle, but the numerical difference does not necessarily measure a psychological quantity of happiness. If a utility function U ranks bundles, any strictly increasing transformation of U preserves the same ranking. For example, U and 3U + 7 describe the same ordinal preferences. One should not infer that a person with utility 20 is twice as happy as one with utility 10.
+
+Preferences may include concern for other people, environmental effects, fairness and security. Modeling a consumer as choosing a preferred feasible option does not require assuming that the person cares only about personal monetary gain. The important distinction is between the objective represented by the preference ranking and the constraints on pursuing it.
+
+## 6.2 — Total utility and marginal utility
+
+Consider a simple teaching example in which an individual assigns numerical benefit values to successive cups of tea. The first provides 18 units, the second 12, the third 6 and the fourth 2. Total utility after four cups is 38 units. Marginal utility is the additional utility associated with one more cup, holding other consumption fixed. The example exhibits diminishing marginal utility because each successive cup contributes less.
+
+Diminishing marginal utility is an assumption about a chosen utility representation and the circumstances of consumption. It is plausible for many familiar experiences: the first serving of food when hungry may provide much greater satisfaction than a later serving. But utility is ordinarily ordinal in modern choice theory. A nonlinear monotonic transformation may change numerical marginal utilities while preserving the same ranking of bundles. Therefore, diminishing marginal utility by itself should not be treated as a directly observed, representation-independent law.
+
+When two goods are divisible, a simple interior optimum with differentiable utility and positive prices satisfies equality of marginal utility per dollar across goods: MUx/Px = MUy/Py. If one additional dollar spent on X produces more marginal utility than a dollar spent on Y, a small reallocation toward X can improve the bundle, assuming the relevant quantities can be adjusted and marginal values apply locally.
+
+For discrete purchases, equality may not be achievable. Suppose a movie ticket costs $12 and a book costs $17. A household cannot purchase a tiny fraction of each simply to equate marginal utility per dollar. It must compare feasible integer bundles. A greedy rule that selects the next item with the highest utility per dollar can fail in discrete problems if those selections leave an unusable budget remainder. Enumerating feasible combinations or using appropriate integer optimization may be necessary.
+
+## 6.3 — Indifference curves and marginal rates of substitution
+
+An indifference curve is a set of bundles that a consumer ranks equally. Under preferences in which both goods are desirable, indifference curves slope downward over ordinary interior ranges: giving up some of one good requires obtaining more of the other to maintain the same ranking. Curves representing distinct utility levels cannot cross when they are defined by a consistent utility function.
+
+The marginal rate of substitution, or MRS, measures the amount of one good a consumer is locally willing to give up for an additional unit of another while maintaining the same utility. With X on the horizontal axis and Y on the vertical axis, the indifference curve slope is −MUx/MUy when the derivatives exist and MUy is nonzero. We use the positive magnitude MUx/MUy as the MRS for ordinary desirable goods.
+
+For U(x,y) = xy, the marginal utilities are y and x. The MRS is y/x. At (2,8), the consumer is locally willing to give up approximately four units of Y for one additional unit of X. At (4,4), the MRS is one. Both bundles have utility 16, illustrating how the willingness to substitute changes along an indifference curve. The word locally matters: a finite movement of one unit can involve a substantial change in MRS.
+
+Convex preferences express a tendency to prefer balanced combinations to extreme mixtures of equally desirable bundles. In the product utility example, the average of (2,8) and (8,2) is (5,5), with utility 25 rather than 16. Other preference patterns are possible. Perfect substitutes have linear indifference curves, while perfect complements have right-angle curves. Neither is adequately described by assuming that every optimum is a smooth tangency.
+
+## 6.4 — Combining preferences with a budget
+
+Let a student allocate $60 between notebooks at $5 each and access passes at $10 each. For divisible quantities, the budget equation is 5x + 10y = 60. The slope is −0.5, and the intercepts are x = 12 and y = 6. If the student's utility is U(x,y) = xy, the interior tangency condition is y/x = 5/10 = 0.5. Thus y = x/2. Substituting into the budget equation yields 10x = 60, so x = 6 and y = 3.
+
+This solution spends $30 on each good and produces utility 18. To verify the result without relying solely on the tangency condition, substitute y = 6 − 0.5x into U. Utility along the budget line is 6x − 0.5x², a downward-opening quadratic with its maximum at x = 6. The resulting bundle is feasible, and the endpoints yield zero utility. Here the tangency is genuinely a maximum.
+
+For U = x^a y^b, with positive exponents and positive income and prices, the standard interior solution allocates the fraction a/(a+b) of expenditure to X and b/(a+b) to Y. This particular result arises from the functional form; it is not a universal prediction that households divide income into fixed shares. Real expenditure categories may change their importance as income and prices change.
+
+A budget-constrained solution may lie at a corner. If U = 3x + y and the prices are Px = 5 and Py = 10, marginal utility per dollar is 0.6 for X and 0.1 for Y. With divisible goods and no other constraints, the consumer purchases only X. A tangency equation cannot solve this case because the MRS and price ratio are never equal. Compare feasible endpoints and any other relevant candidates.
+
+## 6.5 — Income and substitution effects
+
+A price change influences both relative prices and purchasing power. When the price of X falls, X becomes cheaper relative to other goods, creating a substitution effect. At the same time, the consumer can afford bundles that were previously too expensive, creating an income effect. Separating these effects helps explain why different goods exhibit different demand patterns.
+
+The Hicksian substitution effect compares the original choice with a hypothetical choice at new prices while maintaining the original utility level. Under standard assumptions, a fall in a good's price induces substitution toward that good or leaves compensated demand unchanged. The income effect compares this compensated choice with the actual choice at the new price and unchanged money income.
+
+Return to U = xy, income $60, and prices $5 and $10. Initially the consumer chooses x = 6, y = 3, with U = 18. If Px falls to $2.50, the new uncompensated choice is x = 12 and y = 3. To find the compensated bundle that maintains utility 18 at the new prices, use y/x = 0.25 and xy = 18. Then x²/4 = 18, so x = sqrt(72), approximately 8.485, and y ≈ 2.121. The compensated substitution effect increases x by approximately 2.485. The remaining increase of approximately 3.515 is the income effect for X. Their sum equals the total increase of six units.
+
+An inferior good has negative income responsiveness over the relevant range. For such a good, the income effect of a price decrease can oppose the substitution effect. In the unusual Giffen case, this opposing income effect is sufficiently strong that uncompensated quantity demanded rises when the good's price rises. The possibility does not invalidate the compensated law of demand; it illustrates the distinction between compensated and uncompensated behavior.
+
+## 6.6 — From individual choices to market demand
+
+A demand curve can be derived by solving the consumer's choice problem at different prices while holding income, preferences and other prices fixed. For U = xy with income I, the chosen quantity of X is I/(2Px). With income $60, demand is 30/Px. At Px = 5 the consumer purchases six units; at Px = 10 the consumer purchases three.
+
+To construct market demand, add individual quantities demanded at each common price. Suppose three consumers have the same preference function but incomes of $60, $80 and $100. Their demands for X are 30/P, 40/P and 50/P. Market demand is 120/P. If incomes or preferences differ, the aggregate relationship may not have such a simple form.
+
+An aggregate demand curve can change even if no individual's preferences change. Population growth, shifts in income distribution or changes in the number of eligible buyers can alter total demand. A model representing everyone with one average consumer may obscure such changes.
+
+Willingness to pay is constrained by ability to pay. Two students may place similar importance on educational resources but have very different budgets. Market demand records quantities people are willing and able to obtain at specified prices, not a complete measure of their needs. This distinction matters when using consumer surplus or demand to evaluate access to essential goods.
+
+## 6.7 — Choice under uncertainty
+
+Many consumer decisions involve outcomes that cannot be known in advance. A household may buy insurance, choose a warranty or reserve emergency savings because future expenses are uncertain. Expected utility theory models a decision maker as comparing the probability-weighted utility of possible outcomes under specified assumptions.
+
+Suppose a household has wealth of $1,000 and faces a 20 percent chance of losing $400. Without insurance, its expected wealth is 0.8(1,000) + 0.2(600) = $920. If the household has utility u(w) = sqrt(w), expected utility is approximately 0.8(31.623) + 0.2(24.495) = 30.197. The certainty equivalent is the amount of certain wealth providing that same utility, approximately $911.84.
+
+A household with this concave utility function is risk averse: it prefers certain wealth of $920 to the uncertain lottery with the same expected wealth. It may be willing to purchase full insurance for more than the expected monetary loss of $80, up to approximately $88.16 in this simplified example. This amount depends on the utility function, available wealth, perceived probabilities and insurance terms.
+
+Unlike ordinal utility under certainty, the expected utility representation of lotteries has more restrictive transformation rules: positive affine transformations preserve expected utility rankings. Do not freely apply nonlinear transformations inside an expected utility calculation. Probability misperception, ambiguous risks and institutional features can also cause actual decisions to differ from the simplified model.
+
+## 6.8 — Behavioral economics and bounded rationality
+
+Classical optimization models provide a disciplined baseline for analyzing choices, but people do not always have perfect information, unlimited attention or computational ability. Bounded rationality recognizes that decision makers face cognitive and informational constraints. A household may use a simple rule of thumb because evaluating every available alternative would be costly.
+
+Framing effects arise when different presentations of economically equivalent options influence decisions. A discount described as avoiding a surcharge may be perceived differently from an equivalent price reduction. Default effects occur when the option selected in the absence of an active decision changes participation. Defaults can be useful when they reduce administrative burden, but they may also exploit inattention if designed to benefit sellers at customers' expense.
+
+Present-biased behavior refers to patterns in which immediate rewards or costs receive disproportionate weight relative to future tradeoffs. A student may sincerely plan to begin studying tomorrow yet repeatedly postpone the task when tomorrow arrives. Commitment mechanisms, reminders and smaller intermediate goals can help some decision makers carry out their longer-term plans.
+
+These behavioral concepts are hypotheses about decision processes, not excuses to label every unexpected choice irrational. A student who does not buy a recommended textbook may have incomplete information, insufficient money, accessibility concerns or a better alternative. The appropriate explanation should be supported by evidence. Interventions should be evaluated for their consequences, transparency and respect for the decision maker's autonomy.
+
+## 6.9 — An applied household decision
+
+A fictional household allocates a $120 monthly discretionary budget between transportation and skills training. Transportation trips cost $6 and training sessions cost $12. If the household values both in the product form U(t,s) = ts, the model allocates $60 to each category, yielding ten trips and five sessions. But suppose the household needs at least twelve trips to reach work. The unconstrained tangency violates this additional requirement.
+
+Adding the constraint t ≥ 12 changes the feasible set. Along the full budget line, s = 10 − 0.5t. The unconstrained utility maximum occurs at t = 10. Over the remaining feasible interval from twelve to twenty trips, utility decreases as t rises. The constrained optimum is t = 12, s = 4. The additional transportation requirement reduces access to training even though the overall budget is unchanged.
+
+A discounted transit pass could alter this choice by reducing the cost of required trips. A training program offered remotely might reduce the need for transportation or provide greater scheduling flexibility. A financial subsidy might expand the budget. These interventions affect different constraints, and their relative effectiveness cannot be determined by assuming every household faces the same situation.
+
+This example shows why consumer choice models must describe realistic feasible sets. A mathematically correct optimization performed over the wrong set can produce a recommendation that a person cannot implement. Consumer theory is most useful when the analyst makes assumptions explicit, incorporates relevant constraints and tests predictions against observations.
+
+## Worked-data table
+
+| Bundle | Notebooks | Passes | Utility |
+| --- | --- | --- | --- |
+| Initial | 6 | 3 | 18 |
+| Compensated | 8.485 | 2.121 | 18 (approx.) |
+| New | 12 | 3 | 36 |
+
+## Assessment and solutions
+
+### 1. What does ordinal utility represent?
+
+**Answer:** A ranking of bundles, not necessarily measurable happiness differences.
+
+### 2. For U = xy, find the MRS at (3,9).
+
+**Answer:** 9/3 = 3.
+
+### 3. With income 80, Px = 4, Py = 8 and U = xy, find the optimum.
+
+**Answer:** x = 10, y = 5; equal expenditure on both.
+
+### 4. For U = 2x + y, Px = 2 and Py = 3, where is the optimum?
+
+**Answer:** All expenditure on X if divisible and no other constraints.
+
+### 5. What is a Hicksian substitution effect?
+
+**Answer:** The change in chosen quantities at new prices while maintaining initial utility.
+
+### 6. Can a normal good have a negative income effect when its price falls?
+
+**Answer:** Under ordinary demand definitions, no; the purchasing-power increase raises demand for a normal good.
+
+### 7. If two people demand 20/P and 40/P, find market demand.
+
+**Answer:** 60/P.
+
+### 8. Explain a possible default effect.
+
+**Answer:** An enrollment default may raise participation by reducing the need for an active choice.
+
+### 9. A lottery pays 100 or 400 with equal probabilities. Find expected money.
+
+**Answer:** 250.
+
+### 10. Why can an unconstrained tangency be infeasible?
+
+**Answer:** It may violate minimum consumption, integer, time or other constraints.
+
+## Glossary
+
+- **Ordinal utility:** A numerical representation of a preference ranking.
+- **Indifference curve:** Bundles with equal utility.
+- **MRS:** Local willingness to substitute one good for another.
+- **Income effect:** Response to changed purchasing power.
+- **Substitution effect:** Response to relative prices at compensated utility.
+- **Risk aversion:** Preference for certainty over a same-mean risky lottery under the relevant assumptions.
+
+## Further reading
+
+- [OpenStax, Principles of Economics 3e — related chapter](https://openstax.org/books/principles-economics-3e/pages/6-introduction-to-consumer-choices)
+- [CORE Econ, The Economy 2.0: Microeconomics](https://books.core-econ.org/the-economy/microeconomics/index.html)
+
+Exposition word count (whitespace): 2336; assessment and glossary: 238.
+
+
+# Chapter 7 — Production and productivity
+
+Draft — expansion required toward 5,000 exposition words; academic review pending.
+
+## 7.1 — From inputs to outputs
+
+Production transforms resources into goods and services. An educational organization combines instructors, learning materials, computer equipment, administrative systems and time to provide instruction. A factory combines workers, machinery, energy and intermediate components. In either case, output depends not only on the quantity of inputs but also on their organization and quality.
+
+A production function represents the maximum attainable output from specified input quantities under a given technology and set of operating conditions. In a simplified two-input model, Q = F(L,K), where L denotes labor and K denotes physical capital. The function is an abstraction. It may omit materials, land, energy or managerial effort if those factors are fixed or incorporated into the technology assumptions. The omitted factors are not literally unnecessary.
+
+Technology includes methods, knowledge and organizational practices that determine how inputs can be combined. Two factories with identical numbers of workers and machines may produce different quantities because one has better maintenance routines or a more effective layout. A measured difference in output does not automatically reveal which technological feature caused it.
+
+A production function describes possibilities rather than directly identifying actual output. Firms may operate below the production frontier because of equipment failures, low demand, worker absences, scheduling choices or quality-control requirements. Output measurement must also consider quality. Counting completed repairs without accounting for whether they were successful may reward speed at the expense of the service's purpose.
+
+## 7.2 — Short run, long run and fixed inputs
+
+The short run is a period in which at least one productive input is fixed with respect to the decision being analyzed. In a factory, building space and installed machinery may be fixed for the next month, while labor hours and materials can change. In another industry, the relevant short run could last only a day. The terms describe adjustment possibilities rather than a uniform calendar duration.
+
+The long run is a planning horizon in which all inputs in the model can be varied. A business can select a different factory size, adopt different equipment or reorganize its production methods. This does not imply that every adjustment is instantaneous or costless. Contracts, planning permissions, construction periods and financing conditions can all influence the feasible long-run options.
+
+Distinguish fixed input from fixed cost. A building may be physically fixed in size but its rental payment might be renegotiated under particular contractual conditions. A variable input can sometimes have a contractual payment that is fixed over a specified period. Production analysis studies technological possibilities, while cost analysis examines the prices and obligations associated with input choices.
+
+Consider a library with one room and ten available computers. An additional instructor might help learners use the computers more effectively, but there is a limit to how many learners can practice simultaneously. In the short run, the room and computers constrain the output of the program. Over a longer horizon, purchasing additional equipment or arranging alternative practice spaces may change the production possibilities.
+
+## 7.3 — Total, average and marginal product
+
+Total product is the total output associated with a given input combination. Average product of labor is total output divided by labor input. Marginal product of labor is the additional output obtained from an incremental increase in labor, holding the other inputs fixed. For discrete labor units, calculate the change in output between consecutive levels. With a differentiable function, marginal product is the partial derivative with respect to labor.
+
+Suppose a workshop using fixed equipment can produce 0, 12, 30, 51, 68, 80 and 87 units with zero through six workers. The marginal products of the first six workers are 12, 18, 21, 17, 12 and 7. Marginal product initially rises, perhaps because workers can divide tasks more effectively. After the third worker it declines as fixed equipment becomes more crowded.
+
+Average product at three workers is 51/3 = 17 units per worker. At four workers it is 68/4 = 17. At five workers it is 80/5 = 16. When the marginal product of an additional worker exceeds the existing average, adding that worker increases average product. When it is below the existing average, it decreases average product. When it equals the average, adding the worker leaves average product unchanged.
+
+These relationships follow from arithmetic. If Q units are produced by L workers and an additional worker contributes m units, the new average is (Q+m)/(L+1). Comparing it with Q/L shows that the new average is larger precisely when m > Q/L. This same logic applies to many averages outside production, such as the effect of adding a test score to a student's existing average.
+
+## 7.4 — Diminishing marginal returns
+
+The law of diminishing marginal returns describes a situation in which successive additions of a variable input eventually yield smaller increases in output when other inputs and technology are held fixed. It does not require marginal product to decline from the first unit. In the workshop example, the first few workers help create specialization, and diminishing returns begin later.
+
+Diminishing marginal returns should not be confused with negative marginal returns. A declining positive marginal product means total output continues to rise at a decreasing rate. Negative marginal product means adding more of the variable input actually lowers total output. Congestion or interference can sometimes cause negative marginal product, although a firm that can leave excess inputs unused would not deliberately choose such a technically dominated arrangement.
+
+A common mistake is to apply diminishing returns while multiple inputs are expanding simultaneously. If a business doubles both its labor force and equipment, it has changed more than one input. The resulting output change concerns returns to scale, which is a different concept. Diminishing returns to labor with fixed capital can coexist with constant or increasing returns to scale when both labor and capital vary.
+
+In service production, measurement of marginal returns requires particular care. An additional teacher might increase learning quality even when the number of classes delivered does not change. If output is measured only as attendance, this contribution is overlooked. Analysts should choose an output measure appropriate to the question and acknowledge unmeasured dimensions.
+
+## 7.5 — Isoquants and technical substitution
+
+An isoquant represents combinations of inputs capable of producing the same output under a specified production function. It is analogous to an indifference curve in appearance but represents technological possibilities rather than consumer preferences. Higher isoquants correspond to larger output targets under ordinary monotonic production assumptions.
+
+For Q = sqrt(LK), an output target of ten implies LK = 100. Possible combinations include L = 5 and K = 20, L = 10 and K = 10, and L = 20 and K = 5. Each reaches the same target under the specified technology. The firm can substitute labor for capital, though the amount required changes along the isoquant.
+
+The marginal rate of technical substitution of labor for capital is MPL/MPK under differentiability and positive marginal products. For Q = sqrt(LK), the ratio equals K/L. At L = 5 and K = 20, the firm can locally reduce capital by approximately four units for each additional labor unit while keeping output constant. At L = 20 and K = 5, the corresponding ratio is one quarter. These are local tradeoffs; finite movements along a curved isoquant require recalculation.
+
+Not every production technology permits smooth substitution. A task requiring one worker and one specialized station per operating unit may follow Q = min(L,K). Increasing labor beyond available stations does not increase output. Conversely, technologies using either of two perfectly interchangeable inputs may have linear isoquants. Selecting a functional form should reflect the task rather than the convenience of the mathematics alone.
+
+## 7.6 — Cost-minimizing input choice
+
+A firm seeking a given output at minimum expenditure compares technological possibilities with input prices. With wage w and capital rental rate r, total input expenditure is wL + rK. An isocost line represents combinations with the same expenditure. Its slope, with L on the horizontal axis, is −w/r.
+
+For a differentiable interior solution, cost minimization under ordinary convex technology gives MPL/MPK = w/r. Equivalently, marginal output per dollar is equal across the two inputs. If an additional dollar spent on labor yields more output than a dollar spent on capital, a small reallocation can reduce the cost of maintaining the output target.
+
+Take Q = sqrt(LK), target Q = 12, wage w = $20 and rental rate r = $5 per input unit. The target implies LK = 144. The tangency condition is K/L = 4, so K = 4L. Thus 4L² = 144, giving L = 6 and K = 24. Expenditure is 20(6) + 5(24) = $240. The feasible equal-input bundle L = K = 12 costs $300, illustrating why relative input prices matter.
+
+If labor becomes cheaper relative to capital, the firm may choose a more labor-intensive method at the same target output. However, the effect on total labor demand also depends on whether output expands or contracts. A change in input prices can create both substitution effects within a fixed output target and scale effects through changes in desired production. These effects should be separated when interpreting employment outcomes.
+
+## 7.7 — Returns to scale and technology
+
+Returns to scale concern what happens when all modeled inputs are multiplied by the same positive factor. For an expansion factor t greater than one, constant returns to scale mean F(tL,tK) = tF(L,K). Increasing returns mean output grows more than proportionally, while decreasing returns mean output grows less than proportionally.
+
+A Cobb–Douglas production function has the form Q = A L^a K^b, where A is a positive productivity parameter and the exponents are commonly positive. Scaling both inputs by t gives A(tL)^a(tK)^b = t^(a+b)Q. The sum of exponents therefore determines returns to scale for this particular function. If a+b = 1, returns are constant. If the sum exceeds one, returns are increasing; if below one, decreasing.
+
+For Q = 3L^0.4 K^0.6, doubling both inputs doubles output. Yet marginal product of labor diminishes as L rises while K is held fixed because the labor exponent is below one. This example makes clear that returns to scale and diminishing marginal returns are distinct.
+
+Increasing returns may result from specialization, spreading certain organizational requirements across larger output or using equipment efficiently at greater scale. Decreasing returns may arise from management complexity or coordination difficulties when the modeled inputs expand. These are possible mechanisms, not automatic explanations. Estimating the shape of a production function requires data and credible treatment of unobserved influences.
+
+## 7.8 — Productivity and measurement
+
+Labor productivity is output per unit of labor input. If a workshop produces 480 acceptable units in 120 labor hours, labor productivity is four units per hour. If it produces 540 units in 120 hours after a reorganization, measured productivity rises to 4.5 units per hour, an increase of 12.5 percent. This does not establish that workers exerted 12.5 percent more effort. Equipment, materials, training, quality and coordination may have changed.
+
+Productivity can be measured using physical quantities when outputs are comparable. For businesses producing multiple goods, analysts may use real value added or other aggregate measures. Nominal revenue per worker can rise because prices increased, even if physical output and quality did not change. Adjusting monetary measures for relevant price changes helps separate inflation from changes in productive activity.
+
+Multifactor productivity attempts to measure the portion of output change not explained by measured changes in multiple inputs, given an accounting framework. Under a Cobb–Douglas model with constant returns, log output growth can be decomposed into log productivity growth plus weighted log input growth. The residual is not necessarily pure technological progress. It may also capture measurement error, utilization, omitted inputs and other influences.
+
+Suppose output grows approximately 8 percent while labor and capital grow approximately 4 and 6 percent, with assumed input weights of 0.6 and 0.4. An approximate growth-accounting residual is 8 − 0.6(4) − 0.4(6) = 3.2 percentage points. For larger changes, log growth rates or exact ratios are preferable to this simple percentage approximation. The estimate depends on the assumed production relationships and quality of the data.
+
+## 7.9 — Applying production theory to an educational service
+
+A tutoring center has four rooms, instructors and computers. Its goal is to help students master a defined set of skills. A naive production measure might count the number of people entering the center. A more informative measure could track completed instructional sessions and demonstrated learning gains, while preserving the distinction between them.
+
+Suppose adding a fifth instructor increases weekly completed sessions from 100 to 115, but adding a sixth increases sessions only to 120 because the available rooms are already near capacity. The fifth instructor's marginal product is fifteen sessions; the sixth's is five. If room scheduling improves, both marginal products might rise. The center should investigate whether the limitation is instructor availability, room access, computer capacity or student demand.
+
+Quality differences complicate the analysis. Instructors may spend more time with students who need additional support. This could lower the number of sessions completed while increasing the usefulness of the service. Counting only session volume risks interpreting an appropriate allocation of attention as lower productivity.
+
+A useful operational study would define the outputs, record hours of each input, examine utilization, compare quality measures and test specific changes. Production theory supplies the conceptual structure, but determining how well a particular organization works requires evidence rather than merely drawing a theoretical curve.
+
+## Worked-data table
+
+| Workers | Total product | Marginal product | Average product |
+| --- | --- | --- | --- |
+| 0 | 0 | — | — |
+| 1 | 12 | 12 | 12.00 |
+| 2 | 30 | 18 | 15.00 |
+| 3 | 51 | 21 | 17.00 |
+| 4 | 68 | 17 | 17.00 |
+| 5 | 80 | 12 | 16.00 |
+| 6 | 87 | 7 | 14.50 |
+
+## Assessment and solutions
+
+### 1. A workshop makes 80 units with five workers. Find average product.
+
+**Answer:** 16 units per worker.
+
+### 2. Output rises from 68 to 80 when a fifth worker joins. Find marginal product.
+
+**Answer:** 12 units.
+
+### 3. Does falling positive marginal product imply falling total product?
+
+**Answer:** No; total product still rises.
+
+### 4. For Q = sqrt(LK), give two bundles producing Q = 6.
+
+**Answer:** (6,6) and (3,12).
+
+### 5. For Q = sqrt(LK), target 8, w = 16, r = 4, find the cost-minimizing bundle.
+
+**Answer:** K = 4L, LK = 64, so L = 4 and K = 16; cost 128.
+
+### 6. Classify returns to scale for Q = L^0.3 K^0.4.
+
+**Answer:** Decreasing; exponent sum 0.7.
+
+### 7. Can constant returns to scale coexist with diminishing marginal labor returns?
+
+**Answer:** Yes; Cobb–Douglas with positive exponents summing to one and labor exponent below one.
+
+### 8. Output increases from 200 to 230 with unchanged labor hours. Find labor productivity growth.
+
+**Answer:** 15 percent.
+
+### 9. Why does revenue per hour not necessarily measure real productivity?
+
+**Answer:** Price changes can alter revenue without changing real output.
+
+### 10. What makes counting tutoring sessions an incomplete output measure?
+
+**Answer:** It ignores quality, mastery, accessibility and other outcomes.
+
+## Glossary
+
+- **Production function:** Maximum attainable output given specified inputs and technology.
+- **Marginal product:** Additional output from an incremental input change.
+- **Isoquant:** Input bundles producing an equal output level.
+- **Isocost:** Input bundles with equal expenditure.
+- **Returns to scale:** Output response to proportional changes in all modeled inputs.
+- **Labor productivity:** Output per unit of labor input.
+
+## Further reading
+
+- [OpenStax, Principles of Economics 3e — related chapter](https://openstax.org/books/principles-economics-3e/pages/7-introduction-to-production-costs-and-industry-structure)
+- [CORE Econ, The Economy 2.0: Microeconomics](https://books.core-econ.org/the-economy/microeconomics/index.html)
+
+Exposition word count (whitespace): 2169; assessment and glossary: 233.
+
+
+# Chapter 8 — Costs, revenue and profit
+
+Draft — expansion required toward 5,000 exposition words; academic review pending.
+
+## 8.1 — Accounting and economic costs
+
+A business evaluating its performance must identify both the resources it pays for and the opportunities it sacrifices. Accounting records provide important information about recognized revenues, expenses, assets and obligations. Economic analysis asks an additional question: what would the resources have earned or accomplished in their best feasible alternative uses?
+
+An explicit cost involves a monetary payment or obligation, such as wages, materials or rent. An implicit cost represents a forgone alternative that may not produce a direct payment. A business owner who operates from a personally owned building could forgo net rental income. An owner who devotes time to the business could forgo earnings in another job. Both can be relevant to economic profit.
+
+Suppose a fictional repair business earns $150,000 annually and incurs $105,000 in explicit expenses. Its simplified accounting profit is $45,000. The owner could earn $35,000 in the best available alternative employment, and the shop could be rented for $8,000 net annually. Assuming those alternatives can be combined and no costs have been double counted, implicit costs are $43,000, leaving economic profit of $2,000.
+
+Zero economic profit does not mean the owner earns nothing. It means the business covers explicit costs and the relevant opportunity costs, including the normal return necessary to keep the owner's resources in that activity. Accounting treatment is more detailed than this teaching example: depreciation, accruals, taxes and other items may change reported profit. The model illustrates the economic distinction rather than prescribing accounting practice.
+
+## 8.2 — Fixed, variable and total cost
+
+Total cost is the sum of fixed cost and variable cost in a standard short-run model. Fixed cost does not vary with output over the range and period being examined. Variable cost changes with output. A bakery may pay a fixed daily rental charge and use additional flour, packaging and labor as it makes more bread.
+
+The distinction depends on the decision and time horizon. A monthly subscription may be fixed for a day but avoidable next month. Labor may be variable when hours can be adjusted freely, but partly fixed when contractual staffing requirements apply. An expense should not be classified permanently as fixed merely because it appears regularly.
+
+Sunk cost is related but distinct. A fixed payment may be avoidable by choosing not to enter an activity, whereas a sunk payment cannot be recovered through present alternatives. Before signing a lease, its cost matters to whether a firm should open a shop. After committing to a nonrefundable lease, a short-run operating decision may depend primarily on avoidable operating costs and additional revenue.
+
+Consider a small producer with fixed cost of $120 and variable cost VC(Q) = 10Q + Q². Total cost is TC(Q) = 120 + 10Q + Q². At Q = 10, variable cost is $200 and total cost is $320. At Q = 20, variable cost is $600 and total cost is $720. Increasing output can spread fixed costs over more units while increasing marginal operating costs.
+
+## 8.3 — Average and marginal costs
+
+Average fixed cost is FC/Q, average variable cost is VC/Q, and average total cost is TC/Q for positive output. Consequently ATC = AFC + AVC. Marginal cost is the additional cost of producing an incremental unit. In a differentiable model, MC = dTC/dQ.
+
+Using TC = 120 + 10Q + Q², AFC = 120/Q, AVC = 10 + Q, ATC = 120/Q + 10 + Q and MC = 10 + 2Q. At Q = 10, AFC = 12, AVC = 20, ATC = 32 and MC = 30. Average total cost exceeds marginal cost at that output, so increasing output slightly lowers average total cost.
+
+The relationship follows from differentiation: d(ATC)/dQ = (MC − ATC)/Q. When marginal cost is below average total cost, the average declines locally. When marginal cost is above average total cost, the average rises. At a differentiable interior minimum of average cost, marginal cost equals average cost. This relationship is not a guarantee that every cost function has a U-shaped curve or that an interior crossing is necessarily a global minimum.
+
+For the example, the minimum of ATC occurs when −120/Q² + 1 = 0, so Q = sqrt(120), approximately 10.954. At this quantity, both ATC and MC equal approximately $31.909. Average variable cost in this particular model rises from its limiting value of ten as output increases; it does not have an interior U-shaped minimum. That is a legitimate cost specification.
+
+## 8.4 — How production determines costs
+
+Cost curves reflect both input prices and production possibilities. If labor is the only variable input and its wage per hour is constant at w, the cost of expanding output depends on marginal product. Locally, if an additional labor hour produces MPL units, an additional unit requires approximately 1/MPL labor hours. Marginal cost is therefore w/MPL when the production function is differentiable and locally invertible.
+
+Suppose labor costs $24 per hour. If marginal labor productivity is six units per hour, labor marginal cost is $4 per unit. If marginal productivity falls to three units per hour, marginal cost rises to $8 per unit. Diminishing marginal product of labor can therefore contribute to rising marginal cost under fixed input prices and fixed other inputs.
+
+Average variable cost is similarly related to average product when labor is the only variable input: AVC = w/APL. If other variable inputs are important, their expenditures must be included. Energy costs, materials, maintenance and overtime may change marginal cost even when labor productivity is unchanged.
+
+A rise in the rental price of a fixed machine might increase short-run fixed cost without changing marginal cost over the current operating range. An increase in wages generally changes variable and marginal costs when labor is variable. The precise effect depends on input substitution, contracts and production technology. Cost curves are conditional on these factors.
+
+## 8.5 — Revenue, marginal revenue and the objective
+
+Total revenue is the amount received from sales, equal to price times quantity for a single-price product. Average revenue equals total revenue divided by quantity and therefore equals the common selling price in that model. Marginal revenue is the additional revenue from an incremental increase in sales.
+
+A price-taking firm can sell additional units at the prevailing market price within the assumptions of perfect competition. Its marginal revenue equals that price. A firm facing a downward-sloping demand curve may need to reduce its selling price to sell additional output. If it charges the same price for all units, this reduction affects revenue on units it was already selling as well as revenue from new units.
+
+For inverse demand P = 100 − Q, total revenue is 100Q − Q² and marginal revenue is 100 − 2Q. At Q = 20, price is $80 and total revenue is $1,600, but marginal revenue is $60. The difference occurs because expanding sales requires lowering the price received on existing units.
+
+Economic profit is total revenue minus total economic cost. Maximizing profit generally requires comparing additional revenue and additional cost, but firms may also pursue market share, growth, quality, organizational missions or risk reduction. Profit maximization is an important modeling benchmark, not a claim that every organization has only one objective.
+
+## 8.6 — Profit maximization and verification
+
+For a differentiable interior optimum, a necessary first-order condition for profit maximization is MR = MC. This condition identifies stationary candidates rather than automatically proving a maximum. Profit may instead be maximized at zero output, a capacity limit or another boundary. If the profit function is not concave, there may be multiple stationary points.
+
+Use inverse demand P = 100 − Q and total cost TC = 120 + 10Q + Q². Profit is (100Q − Q²) − (120 + 10Q + Q²) = 90Q − 2Q² − 120. Marginal revenue is 100 − 2Q and marginal cost is 10 + 2Q. Setting them equal gives Q = 22.5. At that quantity, price is $77.50 and profit is $892.50.
+
+The second derivative of profit is −4, so profit is strictly concave and this interior stationary point is the maximum on the nonnegative feasible range where demand is valid. If output must be a whole number, compare adjacent feasible integers. At Q = 22 and Q = 23, profit is $892, equal in this symmetric quadratic example.
+
+The marginal condition alone is not sufficient if the decision involves a large setup cost. A positive-output candidate might generate less profit than remaining closed. Compare total profit at candidate quantities and the relevant no-operation alternative. Whether fixed cost must be paid when output is zero is crucial to that comparison.
+
+## 8.7 — Break-even and contribution margin
+
+Break-even occurs when total revenue equals total cost. In a constant-price, constant-unit-variable-cost model, profit is (P − v)Q − F, where v is variable cost per unit and F is fixed cost. The contribution margin P − v is the amount each sale contributes toward fixed costs and profit. If it is positive, break-even output is F/(P − v).
+
+Suppose a training provider charges $50 per seat, incurs $20 in variable costs per participant and pays $900 in event-specific fixed costs. The contribution margin is $30, and break-even output is 30 participants. With 45 participants, profit is 45(30) − 900 = $450. With 20 participants, profit is −$300.
+
+If the venue cannot hold more than 25 participants, break-even is infeasible at the specified price and cost structure. The provider must evaluate alternative pricing, cost reductions, additional funding or cancellation. A calculation that ignores capacity can produce a misleading plan.
+
+For nonlinear cost or changing price, there may be several break-even quantities or none. In the earlier example with price P = 100 − Q, profit is 90Q − 2Q² − 120. Solving profit equal to zero yields two positive roots, approximately 1.38 and 43.62. Profit is positive between them. Beyond the upper root, additional sales require a sufficiently low price and incur enough extra cost that profit becomes negative. The constant contribution-margin formula cannot be used for this nonlinear setting.
+
+## 8.8 — Long-run cost and scale
+
+In the long run, a firm can choose among different plant sizes and other input combinations. Long-run total cost gives the minimum expenditure needed for a specified output when all modeled inputs can vary. Long-run average cost is long-run total cost divided by output. It may be represented as the lower envelope of feasible short-run average cost curves when the assumptions about available plant sizes and optimization are satisfied.
+
+Economies of scale occur when long-run average cost falls as output expands. Diseconomies of scale occur when it rises. Constant average cost means long-run average cost does not change over the relevant interval. These are cost concepts. Returns to scale are technological concepts. Under constant input prices and cost minimization, the two are closely connected, but changes in input prices and other conditions can complicate their relationship.
+
+Minimum efficient scale is the smallest output reaching the minimum long-run average cost, or the beginning of the flat minimum region when it exists. If minimum efficient scale is small relative to market demand, many firms may be able to operate near minimum cost. If efficient production requires a very large fraction of market demand, fewer firms may be sustainable. This relationship is important for the study of market structure.
+
+Economies of scope arise when producing multiple products jointly is cheaper than producing them separately. A bookstore may share inventory systems and staff across several categories. Formally, joint production exhibits economies of scope when C(q1,q2) < C(q1,0) + C(0,q2). Shared resources may reduce expenditure, although coordination complexity can offset those advantages.
+
+## 8.9 — A practical cost decision
+
+A community learning program considers running an additional Saturday class. It already pays for a room under a nonrefundable annual arrangement. The additional class requires $180 for instructor time, $40 for materials and $20 for support. It expects 15 paid registrations at $20 each, yielding $300 in additional revenue.
+
+If the listed costs are complete and all are avoidable by not running the class, the incremental financial contribution is $300 − $240 = $60. Allocating a portion of the existing annual room cost to the class may be appropriate for full-cost reporting, but the allocation is not an additional resource payment caused by the decision if the room cost cannot be changed.
+
+The room might nevertheless have an opportunity cost. If the center could rent it to another organization for $100 net during the same period, holding the class forgoes that alternative. In this case the economic incremental cost includes $100, and the net economic contribution becomes −$40. The program may still decide to hold the class because of its educational mission, but it should acknowledge the sacrificed alternative.
+
+This example distinguishes accounting allocation, avoidable cost, opportunity cost and organizational objectives. The most useful analysis states what decision is being considered, which costs change with that decision, how uncertain revenue is, and whether important nonfinancial benefits or harms are omitted.
+
+## Worked-data table
+
+| Output | Total cost | Average total cost | Marginal cost |
+| --- | --- | --- | --- |
+| 5 | 195 | 39.00 | 20 |
+| 10 | 320 | 32.00 | 30 |
+| 15 | 495 | 33.00 | 40 |
+| 20 | 720 | 36.00 | 50 |
+
+## Assessment and solutions
+
+### 1. Revenue 90,000, explicit costs 60,000, implicit costs 25,000. Find economic profit.
+
+**Answer:** 5,000.
+
+### 2. For TC = 100 + 5Q + Q², find fixed cost and marginal cost.
+
+**Answer:** FC = 100; MC = 5 + 2Q.
+
+### 3. For that function at Q = 10, find ATC.
+
+**Answer:** (100 + 50 + 100)/10 = 25.
+
+### 4. If MC is below ATC, what happens to ATC locally?
+
+**Answer:** It falls.
+
+### 5. Labor costs 30 per hour and MPL = 5. Find labor-only MC.
+
+**Answer:** 6 per unit.
+
+### 6. For P = 80 − 2Q, calculate marginal revenue.
+
+**Answer:** MR = 80 − 4Q.
+
+### 7. With the preceding demand and TC = 20Q + 100, find continuous profit-maximizing Q.
+
+**Answer:** 80 − 4Q = 20 gives Q = 15; concave profit.
+
+### 8. Fixed cost 600, price 40, variable cost per unit 25. Break-even?
+
+**Answer:** 40 units.
+
+### 9. Can a sunk lease payment determine whether an additional class is worthwhile?
+
+**Answer:** Not by itself if the payment is unchanged across present alternatives.
+
+### 10. What is the difference between economies of scope and scale?
+
+**Answer:** Scope concerns joint products; scale concerns increasing the amount of production.
+
+## Glossary
+
+- **Explicit cost:** Monetary payment or obligation.
+- **Implicit cost:** Value of a forgone alternative use.
+- **Marginal cost:** Incremental cost of output.
+- **Marginal revenue:** Incremental revenue of output.
+- **Contribution margin:** Price minus constant variable cost per unit.
+- **Minimum efficient scale:** Smallest output reaching minimum long-run average cost.
+
+## Further reading
+
+- [OpenStax, Principles of Economics 3e — related chapter](https://openstax.org/books/principles-economics-3e/pages/7-introduction-to-production-costs-and-industry-structure)
+- [CORE Econ, The Economy 2.0: Microeconomics](https://books.core-econ.org/the-economy/microeconomics/index.html)
+
+Exposition word count (whitespace): 2097; assessment and glossary: 218.
+
+
+# Chapter 9 — Perfect competition
+
+Draft — expansion required toward 5,000 exposition words; academic review pending.
+
+## 9.1 — The competitive benchmark
+
+Perfect competition is a model of market organization in which individual buyers and sellers are price takers. A price-taking firm treats the market price as given rather than believing that changing its own output will substantially alter that price. The model is useful because it provides a benchmark for studying production, supply, entry, exit and the allocation of resources.
+
+The usual assumptions include many buyers and sellers, a homogeneous product, sufficient information for relevant choices, and relatively free entry and exit in the long run. These assumptions describe a theoretical structure, not an assertion that every real market satisfies them. Some agricultural commodity markets may approximate aspects of the benchmark, while differentiated products, search costs, geographical limits and buyer concentration can depart from it.
+
+The market demand curve can slope downward even though the demand curve facing an individual price-taking firm is horizontal at the prevailing price. The market price results from aggregate demand and supply. An individual firm is modeled as too small to alter that outcome materially through its own production choice. Confusing the firm's demand with market demand leads to incorrect pricing conclusions.
+
+Perfect competition does not mean that businesses never compete intensely or that they must be identical in every respect. The model concerns market power and the conditions under which firms accept a common price for a specified homogeneous output. Firms can have different costs, resource access or technologies, particularly during adjustment periods.
+
+## 9.2 — The firm's output decision
+
+A price-taking firm receives the market price P on each unit sold. Total revenue is PQ, and marginal revenue equals P. Its economic profit is PQ − TC(Q). For an interior differentiable optimum, P = MC(Q), provided the candidate is a maximum and improves on the relevant shutdown alternative.
+
+Consider a firm with total cost TC = 100 + 4Q + Q². Marginal cost is 4 + 2Q. At market price $24, the interior candidate satisfies 24 = 4 + 2Q, so Q = 10. Revenue is $240 and total cost is $240, giving zero economic profit. The firm produces because it earns enough to cover its modeled total costs.
+
+If price increases to $34, output becomes Q = 15. Revenue is $510, total cost is 100 + 60 + 225 = $385, and profit is $125. If price falls to $14, output becomes Q = 5. Revenue is $70, total cost is $145 and profit is −$75. A negative economic profit does not automatically mean that operating at this output is worse than temporarily producing nothing.
+
+The second derivative of profit is −2 in this example, so any positive stationary candidate is the unique unconstrained positive maximum. Real cost functions may involve nonconvexities, production limits or discrete output. In those cases, compare all feasible candidates and boundary options rather than applying P = MC without verification.
+
+## 9.3 — Shutdown versus exit
+
+Shutdown is a short-run decision to produce zero output while some commitments remain. Exit is a longer-run decision to leave an industry and avoid costs that become avoidable over that horizon. A firm can rationally operate at an economic loss in the short run if doing so covers its variable costs and contributes toward unavoidable fixed costs.
+
+The conventional shutdown rule assumes short-run fixed costs are unavoidable whether output is positive or zero, and variable costs are avoidable. Operating at quantity Q yields profit PQ − VC(Q) − FC. Shutting down yields −FC. Operating is preferable if PQ ≥ VC(Q), or P ≥ AVC(Q). The firm searches for a feasible quantity satisfying this condition and maximizing profit. If price is below minimum AVC, shutdown is preferable under these assumptions.
+
+For TC = 100 + 4Q + Q², AVC = 4 + Q. At P = 14, the optimal quantity is five. Variable cost is $45 and revenue is $70. The contribution toward fixed cost is $25, so the operating loss is $75 rather than the $100 loss from shutdown. Production minimizes loss among the available short-run choices.
+
+If P = 3, no positive quantity can cover average variable cost because AVC exceeds four at all positive quantities. The firm shuts down. If some nominal fixed costs can be avoided by closure, or if opening involves a separate setup payment, the shutdown condition must incorporate the actual avoidable costs. The textbook rule is conditional on the conventional cost structure.
+
+## 9.4 — The firm and industry supply curves
+
+Under standard competitive assumptions and convex variable costs, a firm's short-run supply curve is the portion of its marginal cost curve at or above the relevant shutdown threshold. It describes the quantity maximizing profit at each given market price. It is not the entire marginal cost curve because some quantities would generate a worse outcome than shutdown.
+
+For the example firm, the positive output rule is Q = (P − 4)/2 when P > 4. At P ≤ 4, output is zero. We can write Qs(P) = max(0,(P − 4)/2). Suppose an industry contains twenty identical firms and the number of active potential suppliers is fixed in the short run. Industry supply is the horizontal sum of firm supply quantities, so Qindustry = 20 max(0,(P − 4)/2).
+
+Let market demand be Qd = 440 − 10P over the relevant nonnegative range. For P > 4, industry supply equals 10P − 40. Equating supply and demand gives 440 − 10P = 10P − 40, so P = 24 and market output is 200. Each firm supplies ten units, consistent with the individual optimization described earlier.
+
+If the number of firms changes, industry supply can shift. A change in the market price with the number and cost conditions of firms held fixed instead produces a movement along short-run supply. These are distinct comparative statics. Entry, exit and cost shifts may occur simultaneously in actual markets.
+
+## 9.5 — Entry, exit and long-run equilibrium
+
+In the standard long-run competitive model with identical firms, free entry and exit, and constant input prices, positive economic profit attracts entry and negative economic profit encourages exit. Entry increases the number of suppliers, tending to reduce the market price if demand remains unchanged. Exit reduces supply, tending to raise price.
+
+For the example firm, average total cost is 100/Q + 4 + Q. Its minimum occurs at Q = 10, with ATC = $24. Marginal cost at that quantity also equals $24. If firms can enter with this technology and no additional barriers, a long-run equilibrium at P = $24 allows each firm to produce at minimum average total cost and earn zero economic profit.
+
+With market demand Qd = 440 − 10P, demand at $24 is 200. Twenty firms producing ten units each satisfy this demand. Now suppose demand expands to Qd = 540 − 10P. With twenty firms fixed in the short run, solving 540 − 10P = 10P − 40 gives P = 29, Qmarket = 250, and output per firm 12.5. Each firm earns positive economic profit of $56.25.
+
+If entry occurs until price returns to $24 under the constant-cost assumptions, market demand at that price becomes 300. Thirty firms producing ten units each can serve it. The short-run response involves higher price and more output per existing firm; the long-run response involves additional firms and restoration of minimum-cost production. Adjustment may be slow or incomplete when entry requires time, financing or permits.
+
+## 9.6 — Why long-run industry supply need not be horizontal
+
+The preceding entry example assumes that industry expansion does not change the input prices or cost opportunities facing individual firms. This is a constant-cost industry assumption. Under it, long-run supply can be horizontal over the range in which the same technology and input prices remain available.
+
+An increasing-cost industry arises when expansion raises relevant input costs or requires access to progressively less productive resources. A farming industry expanding onto less suitable land may face higher costs. A specialized industry that competes for a limited supply of skilled workers may bid up wages. In such cases, long-run equilibrium prices may rise as industry output expands.
+
+A decreasing-cost industry may experience lower firm costs as industry expansion improves specialized supplier networks, infrastructure or other external economies. Under appropriate assumptions, the long-run industry supply curve may slope downward. The precise outcome depends on how costs change and whether the external benefits are available to individual firms.
+
+Free entry does not guarantee identical earnings for every resource owner. Scarce land, unique skills or other fixed advantages can earn economic rents. If firms must pay competitive rental prices reflecting those advantages, the rent is counted as an economic cost to the firm. An analysis must distinguish returns to scarce resources from economic profits remaining after all opportunity costs are accounted for.
+
+## 9.7 — Efficiency and the assumptions behind welfare claims
+
+In the standard competitive model without externalities, with well-defined property rights and appropriate market completeness, the equilibrium can maximize total surplus for the modeled market. Demand represents marginal willingness to pay, and supply represents marginal opportunity cost. Trades for which willingness to pay exceeds marginal cost increase total surplus; trades beyond the efficient quantity reduce it.
+
+At a competitive interior equilibrium, market price equals marginal cost for price-taking firms and marginal willingness to pay for the marginal buyer. This aligns decentralized decisions with the marginal surplus criterion. Long-run entry under the additional assumptions discussed earlier can also move identical firms toward minimum average cost.
+
+These results are conditional. Pollution can create social costs not reflected in a producer's private marginal cost. Public goods may be difficult to finance through ordinary market transactions. Unequal information can prevent mutually beneficial exchanges. Market power can create a wedge between price and marginal cost. These departures motivate later chapters.
+
+Efficiency in the surplus sense does not imply that the resulting distribution is equitable. Willingness to pay depends on purchasing power. A market can allocate a scarce resource to those willing and able to pay most while leaving important needs unmet. Policy evaluation must address distribution and rights separately from the narrow efficiency benchmark.
+
+## 9.8 — An applied competitive market exercise
+
+Consider a fictional regional market for standardized storage containers. Twenty small suppliers face the cost function developed earlier, and buyers have the stated linear demand. The model predicts an initial price of $24 and output of 200 containers. A temporary increase in demand raises the price because existing firms can expand production only at rising marginal cost.
+
+An analyst studying an actual market should determine whether the product is truly standardized, whether customers can switch suppliers, whether transportation costs divide the market into local regions, and whether firms can obtain inputs on similar terms. Even a market with many suppliers may have limited competition in isolated locations.
+
+Data on entry, exit and cost changes can help distinguish short-run from long-run responses. If new suppliers do not enter despite sustained apparent profits, investigate financing constraints, regulatory requirements, capacity lead times, uncertainty, or incorrect measurement of opportunity costs. The observation does not automatically prove misconduct or refute every competitive mechanism.
+
+The competitive model is best understood as a benchmark against which evidence can be compared. It produces precise conditional predictions that help organize research. When those predictions fail, the next step is to examine which assumptions are inadequate and whether an alternative market structure offers a better explanation.
+
+## Worked-data table
+
+| Price | Firm output | Revenue | Profit |
+| --- | --- | --- | --- |
+| 14 | 5 | 70 | -75 |
+| 24 | 10 | 240 | 0 |
+| 34 | 15 | 510 | 125 |
+
+## Assessment and solutions
+
+### 1. Why is individual firm demand horizontal in the competitive model?
+
+**Answer:** The firm treats market price as given and cannot materially influence it through its own output.
+
+### 2. With TC = 100 + 4Q + Q² and P = 20, find Q and profit.
+
+**Answer:** Q = 8; revenue 160, cost 196, profit −36.
+
+### 3. Should that firm shut down in the standard short run?
+
+**Answer:** No; revenue 160 exceeds variable cost 96, contributing 64 toward fixed cost.
+
+### 4. Find the firm's output at P = 2.
+
+**Answer:** Zero, since price is below the minimum limiting AVC of 4.
+
+### 5. For 20 firms with Qs = (P−4)/2 at P > 4, find industry supply.
+
+**Answer:** 10P − 40 for P > 4; zero otherwise.
+
+### 6. With Qd = 440 − 10P, find competitive equilibrium.
+
+**Answer:** P = 24, Q = 200.
+
+### 7. Find minimum ATC for the example firm.
+
+**Answer:** At Q = 10, ATC = 24.
+
+### 8. Does zero economic profit mean the owner receives no income?
+
+**Answer:** No; opportunity costs and normal returns are already included.
+
+### 9. Why might long-run industry supply slope upward?
+
+**Answer:** Industry expansion may raise input costs or require less productive resources.
+
+### 10. What assumption fails when pollution costs are not included in private production costs?
+
+**Answer:** Private marginal cost does not equal social marginal opportunity cost.
+
+## Glossary
+
+- **Price taker:** Agent treating the market price as given.
+- **Shutdown:** Temporary zero-production decision.
+- **Exit:** Leaving an industry and avoiding longer-run commitments.
+- **Industry supply:** Sum of firms' quantities supplied at a given price.
+- **Economic rent:** Return exceeding the minimum necessary to keep a resource in its use.
+- **Constant-cost industry:** Industry whose expansion leaves relevant firm cost conditions unchanged.
+
+## Further reading
+
+- [OpenStax, Principles of Economics 3e — related chapter](https://openstax.org/books/principles-economics-3e/pages/8-introduction-to-perfect-competition)
+- [CORE Econ, The Economy 2.0: Microeconomics](https://books.core-econ.org/the-economy/microeconomics/index.html)
+
+Exposition word count (whitespace): 1825; assessment and glossary: 261.
