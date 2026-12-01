@@ -378,3 +378,255 @@ For the student meal-and-ride example, calculate the new budget line if income f
 - [CORE Econ, teaching guide for microeconomics](https://www.core-econ.org/te2-0-micro-guide/)
 
 Exposition word count (whitespace method): 6827; exercises, solutions and glossary: 1155. Hypothetical examples. Independent manuscript; not academically reviewed.
+
+
+# Chapter 2 — Budget Constraints and Production Possibilities
+
+Draft; instructor review pending. All numerical examples are illustrative.
+
+## 2.1 — The geometry of feasible choices
+
+A household considering how to allocate its weekly spending and a workshop deciding what to produce face different problems, but both can be described by sets of feasible choices. Chapter 1 introduced two examples of these sets. In this chapter we develop the mathematical tools needed to interpret their boundaries, compare alternative constraints and recognize when their assumptions fail. The purpose is not to memorize a particular diagram. It is to learn how to translate a practical limitation into a representation that can support decisions.
+
+A feasible set contains every combination satisfying the conditions specified in a model. Those conditions may include money, time, physical capacity, eligibility, legal requirements or technical limitations. If a student needs to attend a required laboratory session, a schedule that overlaps with the laboratory may be infeasible even if the student has enough total hours for all proposed activities. Feasibility therefore depends on the arrangement of resources as well as their quantity.
+
+A boundary separates feasible from infeasible combinations in the dimensions being considered. A budget line often describes bundles that spend exactly the available budget. A production frontier describes maximum feasible combinations of outputs. Neither boundary describes the decision maker's preferences. The distinction matters because an option can be feasible without being desirable, and an option can be desirable without being feasible. Economic models of choice usually require both information about feasible alternatives and some criterion for ranking them.
+
+Begin with a simple case and identify what changes when an assumption is relaxed. Suppose goods can be divided continuously, all prices are fixed, income is known, and the consumer can buy either good in any quantity they can afford. Those assumptions create a straight-line budget boundary. If goods must be bought in whole units, only certain points are available. If prices depend on quantities purchased, the boundary may bend or contain discontinuities. If income is uncertain, the consumer may have to choose plans before knowing which budget will ultimately apply. The familiar straight line is useful precisely because its simplicity provides a baseline against which more complicated problems can be understood.
+
+## 2.2 — Deriving the two-good budget line
+
+Let x represent the number of units of one good and y represent the number of units of another. Let pₓ and pᵧ denote their positive prices per unit, and let M denote the money available for these purchases. The budget set is the set of nonnegative combinations satisfying pₓx + pᵧy ≤ M. The boundary for full expenditure is pₓx + pᵧy = M. Solving this equation for y gives y = M/pᵧ − (pₓ/pᵧ)x. This equation has the familiar form of a straight line, with a vertical intercept of M/pᵧ and a slope of −pₓ/pᵧ.
+
+Suppose a student has $72 available for printing and campus meals. A meal costs $9 and a bundle of printing credits costs $3. Let x count meals and y count printing bundles. The constraint is 9x + 3y ≤ 72. On the boundary, y = 24 − 3x. If the student purchases no meals, the maximum number of printing bundles is 24. If no printing bundles are purchased, eight meals are affordable. The slope of −3 means that one additional meal on the fully spent budget requires giving up three printing bundles. It does not mean the student likes meals three times as much as printing or that all students would make that trade.
+
+A bundle with four meals and eight printing bundles costs 4 × 9 + 8 × 3 = $60, leaving $12. It lies inside the feasible set. A bundle with five meals and nine printing bundles costs $72 and lies on the boundary. A bundle with six meals and seven printing bundles costs $75 and is outside the feasible set. Each classification follows from the inequality rather than from estimating the appearance of a graph. If the graph is drawn accurately, the plotted points should agree with the arithmetic.
+
+The ratio of prices is a relative price. The price of one meal in terms of printing bundles is three bundles per meal. The price of one printing bundle in terms of meals is one-third of a meal per bundle. These are reciprocals, not the same number. A common error is to reverse the horizontal and vertical units while interpreting a slope. When y is on the vertical axis, the magnitude of the slope tells us how much y must be surrendered for an additional unit of x along the boundary. Always write down the units alongside the calculation.
+
+The budget line can describe purchases that are not physically divisible. It is still a useful visual guide, but the feasible choices are integer points. If meal prices change to $10 while printing bundles still cost $3, the continuous horizontal intercept becomes 7.2 meals. The largest feasible whole number of meals is seven, with $2 remaining if no printing bundles are bought. The distinction between a continuous model and a discrete purchase decision is important whenever rounding changes the actual options.
+
+## 2.3 — Income changes, price changes and purchasing power
+
+When M changes and both prices remain fixed, the slope of the budget line does not change. Its intercepts are proportional to income. In the student example, increasing the budget from $72 to $90 changes the intercepts from eight meals and twenty-four printing bundles to ten meals and thirty printing bundles. The original feasible set is contained in the new one: every old combination can still be purchased. The student is not required to spend the additional money, so the expanded set creates opportunities without forcing an unwanted purchase.
+
+When the price of one good changes and the other price and income remain fixed, only one intercept changes. Suppose the meal price falls from $9 to $6. The horizontal intercept increases from eight meals to twelve meals, and the printing intercept remains twenty-four bundles. The new line is y = 24 − 2x, which is flatter. A meal now displaces two rather than three printing bundles. The consumer has gained purchasing power for bundles containing meals, and the relative price has changed. These two consequences will be distinguished more formally in the chapter on consumer choice.
+
+A proportional change in both prices and income leaves the budget set unchanged. If every price and the budget double, the new constraint is 2pₓx + 2pᵧy ≤ 2M. Dividing by two returns the original constraint. The units of money changed in the numerical description, but the real purchasing opportunities did not. If all prices double and income does not, both intercepts are halved while their ratio stays unchanged. These examples illustrate why nominal figures should not be interpreted without attention to prices.
+
+Changes need not make the whole feasible set larger or smaller. Suppose the student's budget falls to $60 while meals become cheaper at $5 and printing bundles remain $3. The new meal intercept is twelve, higher than before, while the printing intercept is twenty, lower than before. The old boundary and new boundary cross. The old line is y = 24 − 3x; the new one is y = 20 − (5/3)x. Equating gives 4 = (4/3)x, so x = 3 and y = 15. Bundles that emphasize meals can become more affordable while bundles emphasizing printing become less affordable. It would be misleading to describe the change as an unambiguous gain or loss for every consumer without information about their preferred purchases.
+
+A budget line shows what can be purchased under stated prices. It does not show how consumption actually changes. Even when a good becomes cheaper, a person might not buy more if their circumstances or priorities also change. A demand relationship is a different object, describing quantities chosen at different prices under specified conditions. The next chapters will develop the distinction between a movement in constraints and a behavioral response.
+
+## 2.4 — Multiple constraints, necessities and time
+
+Not every purchase bundle that fits a money budget is available in practice. Assume a commuter has $72 for meals and printing, but must obtain at least six printing bundles to complete course assignments. Add the constraint y ≥ 6. The old horizontal intercept at eight meals and zero printing is no longer available. With six printing bundles costing $18, at most six $9 meals can be purchased. The feasible set is the intersection of the original budget set with the minimum requirement. In this example, the two constraints can be satisfied simultaneously. If required printing costs more than $72, no bundle satisfies both requirements.
+
+Minimum requirements can matter especially for people with limited resources. If essential expenses absorb most of a household's income, the funds remaining for discretionary choices may be small. An income increase may expand possibilities less dramatically than expected if essential prices also rise. A household's response to a budget change therefore depends not only on the total amount of money but on what commitments it must meet and what substitutes are accessible.
+
+Consider a different student with 18 hours per week available for paid work and independent study, after all other obligations are accounted for. Let w be work hours and s be study hours. The time constraint is w + s ≤ 18. Assume the student earns $15 net per work hour and needs at least $120 from the job each week. This adds the constraint 15w ≥ 120, or w ≥ 8. At most ten study hours remain if the student works the minimum eight hours. If an upcoming exam requires twelve hours of study to meet a chosen preparation goal, both goals cannot be met under the original time limit.
+
+The student might seek a higher wage, reduce a different commitment, obtain assistance, or postpone a nonessential purchase. These responses change the feasible set rather than magically eliminating the original constraint. If the wage rises to $20 per hour and the income requirement remains $120, the minimum work time falls to six hours and twelve study hours become feasible. If the job only offers shifts of four hours, however, six hours may not be an available schedule. Eight hours might remain the smallest feasible commitment. The model needs to incorporate the actual shift structure before predicting what the student can do.
+
+Constraints can interact in ways that make a seemingly minor problem decisive. A worker might have the money to purchase a training course but be unable to attend its scheduled sessions. Another might have time and interest but lack internet access required by the course. Removing the money constraint alone helps the first case little; improving schedule flexibility helps the second only if connectivity also becomes available. Applied economic analysis often begins by learning which constraints are important to the people affected rather than assuming a single explanation fits everyone.
+
+## 2.5 — Nonlinear prices and piecewise budget boundaries
+
+Real pricing schedules sometimes violate the assumption of constant prices per unit. A retailer may offer bulk discounts, a utility may charge different rates at different consumption levels, or a subscription may include an initial allowance followed by additional charges. The total expenditure function can then be nonlinear or piecewise linear. A price schedule must be interpreted carefully before it is converted into a budget equation.
+
+Suppose a student buys data access and notebooks with $50 available. The first four units of data cost $5 each, and every additional unit costs $2. Each notebook costs $5. Let d count data units and n count notebooks. For d between zero and four, the total data charge is 5d. For d above four, the charge is 20 + 2(d − 4). The budget boundary is therefore n = 10 − d for the first segment and n = (38 − 2d)/5 for the second segment. At d = 4, both formulas give n = 6. The boundary is continuous at the threshold, but its slope changes from −1 to −0.4 notebooks per additional data unit.
+
+The largest data quantity under the continuous model is found by solving 20 + 2(d − 4) = 50, giving d = 19. The student could obtain nineteen data units if no notebooks are purchased. A purchase of ten data units costs 20 + 2 × 6 = $32, leaving $18 for notebooks. The continuous model permits 3.6 notebooks; if notebooks are indivisible, three are affordable and $3 remains. At each quantity, the calculation must use the correct pricing segment.
+
+An all-units discount differs from the incremental discount above. Suppose a seller charges $5 per unit for fewer than ten units but charges $4 per unit on every unit if at least ten are bought. Nine units cost $45 and ten units cost $40. Spending falls at the threshold even as quantity increases. This creates a discontinuity in total expenditure and can make a bundle with a larger quantity affordable when a smaller quantity is not, holding other purchases fixed. The simplified assumption that every smaller quantity costs less no longer applies.
+
+Fixed access fees create another pattern. A $15 membership fee plus $2 per use is not equivalent to a uniform price of $2 for someone deciding whether to join. If membership is optional, a consumer has the option of not joining and spending the full budget elsewhere. Once the nonrefundable fee has been paid, the future marginal charge per use may indeed be $2. The economically relevant constraint depends on when the decision is being made. Before joining, include the fee; after joining, do not count an unrecoverable fee again as the incremental cost of using the service.
+
+These examples prepare us for real-world models of tariffs, taxation and consumer choice. The point is not to make every introductory graph complicated. It is to know exactly why the simple graph is straight and when the assumptions supporting that straight line need modification.
+
+## 2.6 — Constructing a production possibilities frontier
+
+A production possibilities frontier represents the boundary of feasible output combinations for a given set of resources, technologies and time horizon. To construct one, specify the outputs, specify the available inputs, and identify the maximum amount of one output that can be produced at each selected level of the other. The result depends on assumptions about how easily resources can be reallocated, whether inputs can be left idle, and whether different production activities interact.
+
+Consider a fictional workshop with six hours of a flexible machine's time available each day. A desk requires two hours and a stool requires one hour. Assume other inputs are sufficient, production times are constant and there are no setup delays. Let D be desks and S be stools. Feasible production satisfies 2D + S ≤ 6. The full-capacity boundary is S = 6 − 2D. The intercepts are three desks and six stools. Each extra desk displaces two stools if the machine is fully used. In this model the opportunity cost is constant because machine time is the sole limiting resource and each activity uses it at a fixed rate.
+
+Now introduce specialized labor. Suppose desks require skilled carpentry while stools can be assembled efficiently by a broader range of workers. If the workshop begins by producing mostly stools, shifting the workers best suited to desks may produce additional desks at modest cost in stools. As more workers shift, the next workers may be relatively less productive at desks, and more stools may be sacrificed per desk. The resulting frontier can be piecewise linear or bowed outward rather than a single straight line.
+
+Use a numerical example with efficient combinations (0, 36), (2, 32), (4, 26), (6, 16) and (8, 0), where the first coordinate counts desks and the second counts stools. The successive opportunity costs per desk are 2, 3, 5 and 8 stools. This schedule is consistent with increasing opportunity cost of additional desk production. A plotted line connecting these combinations assumes intermediate output bundles are feasible according to linear interpolation; if outputs must be whole numbers or specialized workers cannot be divided, that interpolation is only an approximation.
+
+The frontier is not necessarily a description of what is actually produced. A workshop could produce four desks and twenty stools even if four desks and twenty-six stools are feasible under its specified resources. The six missing stools may reflect downtime, a deliberate maintenance schedule or other outputs the model omits. A technical analyst needs to distinguish actual production observations from estimates of the feasible boundary. Observed production by itself does not tell us how much more could have been made.
+
+A frontier is specific to its time horizon. A day-to-day model might treat the workshop's machines as fixed. Over a year the workshop can purchase new equipment, train employees and reorganize production. The original boundary may shift. A model of immediate resource allocation should not assume the same feasible set as a model of long-term investment.
+
+## 2.7 — Marginal rates of transformation
+
+The marginal rate of transformation, often abbreviated MRT, describes how much output of one good must be given up to obtain an additional unit of another while remaining on the production frontier. With discrete output combinations, a useful measure over an interval is the magnitude of the change in vertical output divided by the change in horizontal output. With a differentiable frontier written as S = f(D), the local MRT of desks in terms of stools is −f′(D), when the frontier slopes downward. Its units are stools per desk.
+
+In the workshop schedule from the previous section, the interval from four desks and twenty-six stools to six desks and sixteen stools has a change in desks of two and a reduction in stools of ten. The average opportunity cost is five stools per additional desk. That is an interval measure. If a smooth curve passes through the points, the instantaneous MRT at a particular desk quantity need not equal five. Introductory examples often connect discrete points with straight segments for clarity, but later mathematical models can distinguish interval and local rates.
+
+Consider an illustrative continuous frontier S = 36 − D² for D between zero and six. The maximum stool output is thirty-six when no desks are produced, and the maximum desk output is six when no stools are produced. At D = 2, the frontier gives S = 32. At D = 3, S = 27. The opportunity cost of moving from two to three desks is five stools. If you know calculus, the derivative is −2D, so the local MRT at D = 2 is four and at D = 3 is six. The average rate of five lies between those local rates. Students who have not studied calculus can work entirely with the finite changes and return to derivatives later.
+
+A larger MRT for desks means desk production is relatively more costly in terms of stools at that point. It does not imply that the monetary price of desks must be higher in every market. Market prices depend on demand, market organization and other conditions as well as production possibilities. Under particular competitive assumptions, prices can help coordinate production choices so that relative prices correspond to marginal transformation rates. Establishing those conditions requires models that will be developed in later chapters.
+
+There is a parallel between the slope of a budget line and the slope of a production frontier. Both describe tradeoffs, but their sources differ. The budget slope comes from prices faced by a buyer. The frontier slope comes from productive constraints and technology. Confusing the two can lead to circular reasoning. An analyst should identify which constraint is being described, the units of its slope, and whether its slope is constant or varies with output.
+
+## 2.8 — Shifts in productive capacity and growth
+
+A movement along a fixed frontier reallocates existing resources. A shift of the frontier changes the feasible production possibilities themselves. Training, new machinery, organizational improvements and changes in available natural resources can shift productive capacity. A shift need not affect all output categories equally. A machine designed specifically for stool production may increase stool capacity while leaving the maximum desk output unchanged. A general improvement in energy reliability could benefit both activities.
+
+Return to the constant-capacity workshop with six machine hours and the condition 2D + S ≤ 6. Suppose a scheduling improvement makes eight productive machine hours available each day without requiring additional time from other limiting resources. The new condition is 2D + S ≤ 8. The desk intercept rises from three to four and the stool intercept from six to eight. The boundary moves outward in parallel because production times per unit are unchanged. If instead an improved desk-making method reduces machine time per desk from two hours to one, with total capacity still six hours, the new condition is D + S ≤ 6. The desk intercept rises to six while the stool intercept remains six; the slope changes from −2 to −1.
+
+Capital accumulation can itself require a current sacrifice. Suppose workers could devote some of their time to building a new machine instead of producing goods for immediate consumption. Doing so may reduce current output but expand future capacity. The investment decision depends on the value of the goods sacrificed today, the probability the machine works as intended, expected future demand, maintenance needs and the time until benefits arrive. A production frontier can show the current tradeoff between consumption goods and capital goods, but evaluating the investment requires comparing outcomes over time.
+
+Growth in measured output is also distinct from growth in wellbeing. A community might produce more manufactured goods while experiencing pollution or depletion of resources that are not represented as outputs in the diagram. Conversely, preventive maintenance and environmental restoration may produce valuable future outcomes that a narrow current-output measure ignores. Analysts should include relevant effects or explicitly acknowledge what the model excludes. A larger feasible set creates possibilities, but the use of those possibilities depends on choices, distribution and institutions.
+
+Production capacity can shrink as well as grow. A natural disaster may damage machinery and infrastructure. A prolonged illness affecting workers may reduce available labor hours. Soil degradation can lower agricultural yields. Resilience investments may appear to reduce immediate production because resources are devoted to preparedness, while improving the ability to maintain production in future adverse conditions. A static frontier is a snapshot, not a complete theory of long-run economic change.
+
+## 2.9 — Comparative decisions and shadow values
+
+A constraint is binding at a particular solution if it is met with equality and limits the relevant choice. A budget that is not fully spent is slack with respect to that purchase bundle. A factory with unused machine time may have a different binding constraint, such as insufficient materials. Whether relaxing a constraint improves the objective depends on what the decision maker is trying to achieve and whether other constraints prevent useful additional activity.
+
+Suppose a community workshop has eight machine hours and six skilled labor hours. A desk requires two machine hours and one skilled labor hour; a stool requires one machine hour and one skilled labor hour. The constraints are 2D + S ≤ 8 and D + S ≤ 6. With four desks and no stools, machine capacity is exhausted but two skilled labor hours remain. With zero desks and six stools, skilled labor is exhausted but two machine hours remain. At the intersection, subtracting the second equality from the first yields D = 2, then S = 4. Both constraints bind at that point.
+
+Assume the contribution toward a chosen objective is 50 units for each desk and 35 for each stool. For this simplified linear problem with divisible outputs, compare the vertices of the feasible polygon: (0,0), (4,0), (2,4) and (0,6). Objective values are 0, 200, 240 and 210. The best listed solution is two desks and four stools. This method works because a linear objective over a bounded polygon attains its maximum at at least one vertex. Real problems may involve integer outputs, nonlinear objectives, uncertainty or more constraints, so the method cannot be applied indiscriminately.
+
+A shadow value measures the increase in the optimized objective from a small relaxation of a constraint, within the range where the relevant conditions remain unchanged. In this example, increasing machine capacity from eight to nine while skilled labor remains six moves the intersection to three desks and three stools. The objective rises from 240 to 255, an increase of fifteen. Increasing skilled labor from six to seven while machine capacity remains eight moves the intersection to one desk and six stools. The objective rises to 260, an increase of twenty. For these small changes, the shadow values are fifteen objective units per machine hour and twenty per skilled labor hour.
+
+These numbers are not universal market prices. They describe the value of extra capacity to the specified optimization problem at the current resource levels. If many extra labor hours become available, the machine constraint may eventually become the only relevant limitation, and the value of further labor capacity can fall to zero. A different objective, such as prioritizing desk donations to a school, could also change the shadow values. This is why managers and policy analysts should not assume an input has the same incremental value regardless of context.
+
+## 2.10 — Applied case: allocating a semester's resources
+
+Imagine a college learning center has $4,800 for evening support over an eight-week term. An instructor-led workshop costs $240 and a supervised practice session costs $120. Let W count workshops and P count practice sessions. The financial constraint is 240W + 120P ≤ 4,800, equivalent to 2W + P ≤ 40. The center also has at most thirty available room slots, so W + P ≤ 30. Assume each session occupies one slot and session quantities must be whole numbers.
+
+If the center schedules only workshops, it can afford twenty and use twenty slots. If it schedules only practice sessions, room capacity limits it to thirty even though the budget could purchase forty. At the intersection of the two constraints, subtract W + P = 30 from 2W + P = 40 to obtain W = 10 and P = 20. Both resources are exhausted. Every proposed schedule must satisfy both inequalities. For example, twelve workshops and sixteen practice sessions cost $4,800 and use twenty-eight slots. Twelve workshops and twenty practice sessions exceed the budget even though the room capacity is also exceeded.
+
+Suppose the center uses expected learning benefit units of 18 for a workshop and 11 for a practice session. The objective is 18W + 11P. At the three nonzero vertices, the objective is 360 for twenty workshops, 400 for ten workshops and twenty practice sessions, and 330 for thirty practice sessions. Under the stated linear assumptions, the mixed schedule maximizes the objective. This is an illustrative comparison, not a finding about the effectiveness of actual educational sessions.
+
+What if practice sessions are valuable only after learners attend at least one workshop? Then the benefits may not be additive, and the objective needs to reflect that complementarity. What if workshops are scheduled when working learners cannot attend? Then expected benefit may differ by time slot and participant group. What if the center must reserve five room slots for accessibility-related individual appointments? The room constraint becomes W + P ≤ 25 for the remaining activities, and the optimal mix may change. Good analysis specifies assumptions, checks them against operational information, and revises the model when necessary.
+
+An evaluator could compare different schedules by measuring unique participants, repeated attendance, mastery of common learning objectives and accessibility. Participation counts alone may reward large sessions even if their educational impact is weak. Cost per attendance can be informative but should be interpreted alongside learning outcomes and the distribution of access. The center should not choose a precise-looking numerical objective before determining whether its units represent the results it actually values.
+
+This example illustrates the main lesson of the chapter: a resource constraint is not an answer by itself. It tells us which plans are feasible. A criterion ranks those plans. Assumptions determine whether the criterion is appropriate, and evidence helps assess whether the anticipated outcomes occur. Learning to distinguish these elements is a foundation for understanding consumer behavior, production decisions and public policy.
+
+## Assessment
+
+### 1. Budget equation
+
+A household has $120. Meals cost $12 and books cost $8. Derive the budget line with meals horizontal.
+
+**Answer:** 12x + 8y = 120, or y = 15 − 1.5x. Intercepts: 10 meals and 15 books.
+
+### 2. Feasible bundles
+
+Is 6 meals and 7 books affordable? How many whole books can be purchased with 6 meals?
+
+**Answer:** Cost is $128, so no. $48 remains after meals, allowing 6 books.
+
+### 3. Income change
+
+Increase the budget to $160 at unchanged prices. What happens to the slope?
+
+**Answer:** It remains −1.5. The intercepts become 13⅓ meals and 20 books in the continuous model.
+
+### 4. Price change
+
+With the original $120 budget, reduce the meal price to $8. Write the new boundary.
+
+**Answer:** 8x + 8y = 120, or y = 15 − x. Both intercepts equal 15.
+
+### 5. Nominal and real values
+
+All prices and income rise by 20%. Does the budget set change?
+
+**Answer:** No, dividing the new constraint by 1.2 recovers the original one.
+
+### 6. Multiple constraints
+
+A student has 20 hours and must earn $150 at $15 per hour. What is the maximum study time?
+
+**Answer:** 10 hours, assuming work is available in the required increments and no other constraints apply.
+
+### 7. Incremental pricing
+
+The first 4 data units cost $5 each; additional units cost $2. Calculate the cost of 12 units.
+
+**Answer:** $20 + 8 × $2 = $36.
+
+### 8. All-units discount
+
+Nine items cost $5 each, but ten items qualify for $4 per item on the entire purchase. Which total is lower?
+
+**Answer:** Ten items cost $40, compared with $45 for nine.
+
+### 9. Production frontier
+
+Each desk uses 2 machine hours and each stool uses 1. With 12 machine hours, find both intercepts and the MRT.
+
+**Answer:** 6 desks or 12 stools; 2 stools per desk.
+
+### 10. Increasing opportunity cost
+
+Moving from 4 desks and 26 stools to 6 desks and 16 stools costs how many stools per extra desk?
+
+**Answer:** 10/2 = 5 stools per desk.
+
+### 11. Capacity shift
+
+Machine hours increase from 12 to 18, unchanged techniques. Write the new frontier.
+
+**Answer:** S = 18 − 2D, with intercepts 18 stools and 9 desks.
+
+### 12. Technological change
+
+With 12 machine hours, desk time falls from 2 hours to 1. Write the new boundary.
+
+**Answer:** S = 12 − D. The desk intercept doubles from 6 to 12.
+
+### 13. Binding constraints
+
+Find the intersection of 2D + S = 10 and D + S = 7.
+
+**Answer:** D = 3 and S = 4.
+
+### 14. Optimization
+
+With the constraints in the preceding problem and objective 50D + 35S, compare (5,0), (3,4) and (0,7).
+
+**Answer:** 250, 290 and 245 respectively. The intersection is best under the linear assumptions.
+
+### 15. Shadow value
+
+For the preceding problem, increase machine hours from 10 to 11 while labor stays at 7. Find the new intersection and objective change.
+
+**Answer:** D = 4, S = 3. Objective = 305, an increase of 15.
+
+### 16. Case analysis
+
+Explain why maximizing attendance may not maximize learning.
+
+**Answer:** Attendance is an input or intermediate outcome; learning depends on session quality, practice, accessibility and other factors.
+
+### 17. Challenge
+
+With W + P ≤ 25 and 2W + P ≤ 40, maximize 18W + 11P for nonnegative quantities.
+
+**Answer:** Vertices (0,25), (15,10), (20,0) yield 275, 380 and 360. The maximum is 380 at 15 workshops and 10 practice sessions.
+
+## Glossary
+
+- **Feasible set:** All combinations satisfying the model's constraints.
+- **Budget line:** The set of two-good bundles spending exactly the available budget.
+- **Relative price:** The price of one good measured in units of another.
+- **Binding constraint:** A constraint satisfied at equality that limits the relevant choice.
+- **Slack:** Unused capacity under a constraint.
+- **Piecewise linear:** A relationship consisting of multiple straight-line segments.
+- **Marginal rate of transformation:** The opportunity cost of more of one output in units of another on a production frontier.
+- **Shadow value:** The local change in the optimized objective from relaxing a resource constraint by one unit.
+- **Capital accumulation:** An increase in productive assets over time.
+
+## Further reading
+
+- [OpenStax, Principles of Economics 3e, chapter 2](https://openstax.org/books/principles-economics-3e/pages/2-introduction-to-choice-in-a-world-of-scarcity)
+- [CORE Econ, The Economy 2.0: Microeconomics](https://books.core-econ.org/the-economy/microeconomics/index.html)
+
+Exposition word count (whitespace): 4622; assessment and glossary: 636.
