@@ -1412,7 +1412,7 @@ Exposition word count (whitespace): 5986; assessment and glossary: 784.
 
 # Chapter 5 — Elasticity and applications
 
-Draft — expansion required toward 5,000 exposition words; academic review pending.
+Draft — exposition length target reached; academic review pending.
 
 ## 5.1 — Measuring responsiveness
 
@@ -1536,6 +1536,56 @@ Suppose two randomly assigned groups each contain 1,000 potential customers. At 
 
 An estimate is not a permanent property of the product. It describes a population, price interval, period and institutional setting. A college considering a permanent reduction in course-material prices should not automatically apply an estimate obtained during a one-day promotional event. Students may postpone purchases until a discount becomes available, and a temporary promotion can shift the timing of sales rather than increase total consumption over the semester. Measuring purchases over an appropriate follow-up period helps distinguish these possibilities.
 
+## 5.13 — Elasticity of demand for a firm versus a market
+
+A market elasticity measures the response of total demand for a defined product category to a change in its price. A firm's own-price elasticity measures the response to the price of that firm's product, given the assumptions about competitors and other determinants. These quantities can differ sharply. If one of several nearby printing shops raises its price while the others do not, customers may switch shops without reducing their total purchases of printed materials very much. The loss experienced by one shop may be large even though total printing demand is relatively insensitive to a common price increase.
+
+To see the distinction numerically, consider two fictional providers of an identical service. Their demand equations, over a local range in which both quantities are positive, are Qa = 120 − 5Pa + 3Pb and Qb = 120 − 5Pb + 3Pa. At a common price of twenty dollars, each sells eighty units. If A raises its price to twenty-one while B keeps its price at twenty, A sells seventy-five and B sells eighty-three. Market quantity falls from 160 to 158, although A loses five sales. A's initial point own-price elasticity is −5(20/80) = −1.25, and B's cross-price elasticity with respect to A's price is 3(20/80) = 0.75.
+
+Now suppose both providers raise their prices together to twenty-one. Each sells seventy-eight units and market quantity is 156. When prices move together, the common-price market demand function is Q = 240 − 4P. Its point elasticity at twenty dollars is −4(20/160) = −0.5. The same underlying demand system produces a different measured elasticity depending on the question being asked. A firm's own elasticity holds the rival price fixed, whereas the market-wide calculation changes both prices.
+
+The equations are teaching assumptions, not a claim about a real business or a prediction about what competing firms will do. A firm contemplating a change may anticipate a competitor's response, in which case the relevant forecast incorporates that response. In a market with differentiated products, cross-price effects may vary across competitors. In a market with limited capacity, customers who attempt to switch may be unable to obtain service. Demand elasticity therefore depends on market definition, the variables held constant and the period of adjustment.
+
+The example also explains why estimating the demand for an individual provider does not necessarily identify the social consequences of a tax applied to the entire industry. A substantial share of the response to a unilateral price change may consist of transfers between sellers rather than reductions in overall consumption. The analyst should establish whether the policy or business decision changes one price, a group of related prices, or the entire price index relevant to consumers.
+
+## 5.14 — Expenditure shares and the aggregation of income responses
+
+Income elasticity provides a useful way to examine how a household's expenditure pattern changes as its resources expand. Consider a household that divides an initial monthly budget of $2,000 among housing, food, transportation and other purchases. Suppose these categories account for $900, $500, $300 and $300 respectively. The initial expenditure shares are 0.45, 0.25, 0.15 and 0.15. These shares describe the household at one income level; they need not remain constant.
+
+Assume prices are fixed, all additional income is spent across the categories, and the local income elasticities of category quantities are 0.6 for housing, 0.8 for food and 1.2 for transportation. For the accounting identity to hold locally, the expenditure-share-weighted average of all income elasticities must equal one. This follows from differentiating the budget identity: the sum of each price multiplied by the derivative of its quantity with respect to income equals one. Multiplying and dividing each term by the corresponding quantity and income expresses that sum as the weighted average of elasticities.
+
+The contributions of the first three categories are 0.45(0.6) = 0.27, 0.25(0.8) = 0.20 and 0.15(1.2) = 0.18. Their sum is 0.65. The remaining category must contribute 0.35, giving an implied elasticity of 0.35/0.15, approximately 2.333. This is not a separately estimated fact; it follows from the other assumptions. If the household also saves some income, saving must be represented in the accounting system, or the weighted average of consumption elasticities alone need not equal one.
+
+For an illustrative one percent income increase of twenty dollars, the first-order expenditure increases predicted by these elasticities are $5.40 for housing, $4 for food, $3.60 for transportation and $7 for other purchases. They sum to twenty dollars. The housing budget rises in dollars but its share of total expenditure falls because housing expenditure rises less proportionately than income. The other category's share rises because its local response exceeds one. A falling expenditure share does not necessarily imply falling consumption.
+
+These distinctions are important in interpreting household survey data. Comparing high-income and low-income households at one date may reveal differences in expenditure shares, but those differences are not automatically the effect of giving a particular household more income. Household size, age, location, access to public services and prices may also vary. Researchers may estimate responses using panel data, credible income shocks or other designs that account for relevant differences. The simple adding-up condition is a useful consistency check, not a substitute for identifying causal responses.
+
+## 5.15 — Forecasting with elasticity: uncertainty, nonlinear changes and decision thresholds
+
+A decision maker rarely knows the exact elasticity of demand. Suppose a training provider currently sells two hundred registrations at a price of $40. It is considering increasing the price by ten percent to $44. A plausible demand scenario assumes constant elasticity over this limited interval, with magnitude between 0.5 and 1.5. Under that functional form, the new quantity equals 200 multiplied by (44/40) raised to the negative elasticity magnitude. At magnitude 0.5, predicted sales are approximately 190.69; at magnitude 1, they are approximately 181.82; at magnitude 1.5, they are approximately 173.36.
+
+The original revenue is $8,000. Multiplying the predicted quantities by $44 produces approximately $8,390.47, $8,000 and $7,627.70 respectively. Rather than presenting a single precise forecast, a sensitivity table displays how the conclusion depends on uncertain demand. Under these assumptions the revenue-maximizing direction of a small price change depends on whether the elasticity magnitude is below or above one. The proposed increase is not reliably revenue improving across the plausible range.
+
+If the provider incurs an avoidable cost of $12 per registration, the relevant contribution before unchanged fixed costs is (P − 12)Q. Initially it is $5,600. At the new price of $44, the three contribution forecasts are approximately $6,102, $5,818 and $5,548. In the most elastic scenario the price increase reduces contribution slightly, even though the higher contribution per registration compensates for much of the revenue loss. The provider must also consider any effect on retention, accessibility and its organizational objectives. The most profitable choice need not maximize participation.
+
+A useful calculation identifies the minimum quantity required for the proposed change to improve contribution. At the new price, each registration contributes $32. Dividing the initial contribution of $5,600 by $32 gives 175 registrations. Selling more than 175 improves contribution; selling fewer reduces it. With indivisible registrations, at least 176 are required for strict improvement. This threshold is easier to communicate to staff than a complicated elasticity model, and observed outcomes can later be compared with it.
+
+For a constant-elasticity demand specification, the equality threshold solves 200(1.1)^(-e) = 175, where e is the absolute elasticity. Taking natural logarithms gives e = −ln(175/200)/ln(1.1), approximately 1.401. A magnitude lower than that threshold favors the proposed price increase in the simplified contribution calculation; a larger magnitude does not. This cutoff depends on the stated price change and variable cost. It should be recalculated if those inputs change.
+
+A sensitivity analysis should not be confused with a confidence interval. A scenario range reflects chosen assumptions about plausible parameters. A statistical confidence interval follows from a specified sampling model and estimation procedure. Neither automatically captures every uncertainty, especially when competitors, capacity or product quality change. Reporting the assumptions alongside the numbers helps prevent a decision from being mistaken for a guaranteed prediction.
+
+A responsible pricing study might define a limited pilot, monitor registration rates and learning access, record cancellations and refunds, and compare the results with a suitable baseline. If the institution serves learners with constrained budgets, it could evaluate fee waivers or targeted support in addition to a uniform price change. Economic analysis clarifies the tradeoffs; the choice of which objectives to prioritize remains an institutional decision.
+
+## 5.16 — Measuring price responsiveness when quantity is not observed directly
+
+Some markets provide information on bookings, website visits or sales revenue rather than the quantity actually consumed. These proxies can produce misleading elasticity estimates. Suppose a subscription service records one thousand paid memberships at $10 and later records nine hundred at $12. The relevant price and quantity calculation can describe membership demand, but it cannot by itself measure demand for hours of use. If members who remain use the service more intensively, total hours consumed may decline by a smaller percentage or even rise.
+
+A similar issue arises when one product is offered in differently sized packages. Comparing the number of packages purchased without adjusting for package size can make a change in quantities look larger or smaller than the change in physical consumption. A researcher must choose a consistent unit and account for meaningful quality changes. Measuring demand for a service that bundles several benefits is particularly difficult when the composition of the bundle changes alongside its price.
+
+Distinguish an extensive margin, such as whether a person purchases at all, from an intensive margin, such as how much a purchasing person uses. A tuition support program could affect the number of students who enroll as well as the number of courses each enrolled student takes. If total course registrations rise, the analyst can decompose the change into participation and average course load among participants. This decomposition describes how the aggregate changed, but does not automatically establish which underlying mechanism caused it.
+
+A clear research report states its outcome measure, population, price definition and comparison method before giving an elasticity estimate. It explains whether the estimate describes a short-run change, a long-run adjustment, or a purely hypothetical model. These practices are essential when transferring numerical estimates between markets. A precise number attached to an unsuitable outcome definition is less useful than a carefully qualified estimate attached to the right question.
+
 ## Worked-data table
 
 | Price | Quantity | Revenue | Point elasticity |
@@ -1543,6 +1593,10 @@ An estimate is not a permanent property of the product. It describes a populatio
 | 20 | 160 | 3200 | −0.5 |
 | 30 | 120 | 3600 | −1 |
 | 40 | 80 | 3200 | −2 |
+
+## Chapter summary
+
+Elasticity measures proportional responsiveness conditional on the model and variables held fixed. Midpoint and point measures answer different questions; slope is not elasticity. Revenue, profit, tax incidence, and expenditure shares can be analyzed using elasticities, but uncertainty, market definition and outcome measurement determine how much confidence to place in an application. Distinguish firm-specific demand from market demand, and use scenario analysis rather than treating an estimated response as certain.
 
 ## Assessment and solutions
 
@@ -1628,6 +1682,54 @@ Why might high prices and high sales occur together?
 
 **Answer:** A positive demand shock can increase both, even with downward-sloping demand.
 
+### 18. Firm elasticity
+
+Find A's own-price elasticity at Pa = Pb = 20.
+
+**Answer:** −5(20/80) = −1.25.
+
+### 19. Market elasticity
+
+With both prices rising together, find initial market elasticity.
+
+**Answer:** −4(20/160) = −0.5.
+
+### 20. Cross-price response
+
+If A raises price by $2 and B holds its price fixed, what is B's predicted quantity change?
+
+**Answer:** +6 units, under the local linear model.
+
+### 21. Adding-up restriction
+
+A household spends 60% on X and 40% on Y, all income spent, with income elasticity of X equal to 0.8. Find Y's implied elasticity.
+
+**Answer:** (1 − 0.6 × 0.8)/0.4 = 1.3.
+
+### 22. Expenditure shares
+
+Can expenditure rise while its budget share falls?
+
+**Answer:** Yes. With fixed prices, a positive income elasticity below one implies expenditure rises less proportionately than income.
+
+### 23. Contribution threshold
+
+At price $44 and variable cost $12, how many whole registrations strictly exceed initial contribution of $5,600?
+
+**Answer:** 176, because 175 yields equality.
+
+### 24. Sensitivity analysis
+
+Does choosing a plausible elasticity range create a statistical confidence interval?
+
+**Answer:** No. A confidence interval requires an estimation procedure and a sampling model.
+
+### 25. Quantity definition
+
+Why might elasticity estimated using subscriptions differ from elasticity using hours consumed?
+
+**Answer:** The number of subscribers and average usage per subscriber can respond differently to price.
+
 ## Glossary
 
 - **Elasticity:** A ratio of proportional changes.
@@ -1642,12 +1744,12 @@ Why might high prices and high sales occur together?
 - [OpenStax, Principles of Economics 3e — related chapter](https://openstax.org/books/principles-economics-3e/pages/5-introduction-to-elasticity)
 - [CORE Econ, The Economy 2.0: Microeconomics](https://books.core-econ.org/the-economy/microeconomics/index.html)
 
-Exposition word count (whitespace): 3611; assessment and glossary: 380.
+Exposition word count (whitespace): 5293; assessment and glossary: 582.
 
 
 # Chapter 6 — Consumer choice and behavior
 
-Draft — expansion required toward 5,000 exposition words; academic review pending.
+Draft — exposition length target reached; academic review pending.
 
 ## 6.1 — Preferences, resources and choice
 
@@ -1775,6 +1877,62 @@ This apparent contradiction is a diagnostic, not a license to dismiss the consum
 
 Revealed preference also has an important policy limitation. Choices reveal rankings over available alternatives under particular constraints, not necessarily informed preferences over every possible arrangement. A student who repeatedly selects a free but inconvenient resource may be responding to financial scarcity. A survey asking about desired features can provide complementary information, although stated preferences can differ from actual behavior. Combining observed choices with careful evidence about constraints helps researchers avoid interpreting limited opportunities as a lack of interest.
 
+## 6.13 — Discrete choice, fixed access fees and nonlinear budgets
+
+A straight budget line assumes that a consumer pays a constant price per unit and may purchase any nonnegative quantity subject to available resources. Many realistic purchasing arrangements do not have those properties. A membership fee, minimum order, bulk discount or limited number of seats can create a nonlinear or discontinuous feasible set. Consumer theory still applies, but the relevant bundles must be evaluated using the actual payment schedule.
+
+Imagine a student comparing two fictional printing services. The first charges $0.20 per page with no access fee. The second charges a monthly access fee of $6 and then $0.08 per page. If the student requires exactly q pages, the total monetary charges are C1(q) = 0.20q and C2(q) = 6 + 0.08q. Equality occurs when 0.12q = 6, giving q = 50. Above fifty pages, the membership option has lower total charges; below fifty, the pay-as-you-go option is cheaper. At exactly fifty pages, both cost ten dollars.
+
+If the student has a monthly printing budget of twelve dollars, the first service permits sixty pages. After paying the access fee, the second leaves six dollars for page charges, permitting seventy-five pages. The second service expands maximum printing capacity in this particular budget example. Yet a student expecting to print only twenty pages might prefer the first service and retain funds for other purchases. Affordability of the maximum quantity is not sufficient to determine the preferred choice.
+
+Now introduce a competing use for money. Suppose the student has a total discretionary budget of $15 for printing and snacks costing $3 each. Under the first service, feasible whole-number bundles satisfy 0.20q + 3s ≤ 15. Under the second, feasible bundles satisfy 6 + 0.08q + 3s ≤ 15, conditional on purchasing access. The overall opportunity set is the union of these alternatives. At q = 30, the first service costs six dollars, leaving enough for three snacks. The second costs $8.40, leaving enough for two whole snacks. At q = 75, the first costs fifteen dollars and permits no snacks, while the second costs twelve dollars and permits one snack. Neither plan dominates at every possible quantity.
+
+A consumer should not pay an access fee solely because its advertised marginal price is lower. Compare the total payment at the quantities actually contemplated, along with any effects on convenience, quality and future commitments. If the access fee has already been paid and cannot be recovered, the later decision about additional pages has a different cost structure. The earlier enrollment decision must include the fee, whereas the subsequent marginal decision can treat it as sunk when it is unchanged across available alternatives.
+
+These examples also illustrate why marginal utility per dollar can be insufficient when goods are indivisible or pricing includes thresholds. The feasible set may contain separated regions, and a small movement from one bundle may not be permitted. The analyst can enumerate feasible bundles in a small problem or use a suitable discrete optimization method for a larger one. An interior tangency is not a universal solution technique. The most important step is accurately representing the options available to the consumer.
+
+## 6.14 — Comparing cash transfers, vouchers and restrictions
+
+Policies that expand purchasing power may provide unrestricted cash or resources restricted to a particular good. The difference changes the feasible set even when the monetary face value of support is identical. To analyze it, specify the initial budget, eligible purchases, transfer rules and whether unused benefits can be exchanged or carried forward.
+
+Consider a fictional student with $60 to allocate between learning materials costing $10 per unit and transportation costing $5 per trip. Let x denote learning-material units and y denote trips. Without assistance the constraint is 10x + 5y ≤ 60. Suppose the institution offers either an additional $20 in unrestricted cash or a nontransferable voucher that covers up to $20 of learning-material purchases. The cash constraint is 10x + 5y ≤ 80. The voucher constraint can be written as max(0,10x − 20) + 5y ≤ 60. We assume divisible goods for the main calculation and no resale of the voucher.
+
+Every voucher-feasible bundle is also cash-feasible under these assumptions. To see why, the largest possible voucher contribution is twenty dollars, and unrestricted cash can reproduce any spending pattern permitted by the voucher. The reverse is not necessarily true. A bundle with zero materials and sixteen trips costs eighty dollars and is affordable under the cash transfer, but the voucher cannot be spent on transportation, so only twelve trips are affordable when x is zero.
+
+Suppose preferences are represented by U(x,y) = xy. Without assistance, equal expenditure on both goods gives x = 3 and y = 6, with utility 18. With cash support, the same expenditure-share rule gives x = 4 and y = 8, with utility 32. Under the voucher, this bundle costs forty dollars for materials, of which twenty is covered by the voucher, and forty dollars for transportation, exactly exhausting the student's sixty dollars of own funds. Because the cash optimum is voucher-feasible, it is also optimal under the voucher in this model. The restriction does not alter the chosen bundle.
+
+Other preferences can make the restriction binding. Suppose another student has utility U(x,y) = x + 10y. Each dollar spent on transportation yields two utility units, while each dollar spent on materials yields 0.1 utility units. With cash assistance, the optimum is x = 0 and y = 16, yielding utility 160. With the voucher, the student can obtain two material units at no own-money expense and twelve trips for sixty dollars, giving utility 122. Purchasing additional materials out of pocket would reduce the objective because transportation is more valuable per dollar to this student. The cash transfer offers a strictly preferred bundle under the stated preferences.
+
+The result is a comparison of the consumer's opportunity set, not a general conclusion that cash is always the preferred public policy. A funding institution may have objectives beyond the recipient's modeled utility, such as ensuring that a particular instructional resource is available, addressing an information problem or meeting a contractual purpose. Vouchers may also affect seller prices, participation costs and administrative expenditure. Conversely, restrictions can impose stigma, limit flexibility and leave benefits unused. Those effects must be evaluated separately.
+
+A policy study could compare take-up, learning outcomes and transportation access for eligible recipients under alternative designs, while accounting for implementation costs. It should not infer educational success from voucher redemption alone. The consumer theory prediction is conditional: unrestricted cash weakly expands choice relative to an equal-value restricted benefit under the simplified fixed-price assumptions. The broader social evaluation depends on what the institution seeks to achieve and what happens outside the model.
+
+## 6.15 — Consumer welfare and money-metric measures
+
+Changes in prices affect what households can purchase and may change the utility of their chosen bundles. Ordinal utility numbers cannot be interpreted as dollars or directly compared across people. Economists therefore sometimes use money-metric welfare measures that ask how much income would be needed to compensate a consumer for a change in prices, or how much income at the original prices would be equivalent to the change.
+
+Compensating variation compares expenditures at the new prices needed to attain the initial and new utility levels. For a beneficial price reduction, one convention reports the positive amount of income that could be removed at the new prices while keeping the consumer at the original utility. Equivalent variation asks how much extra income at the old prices would make the consumer as well off as after the change. The numerical values can differ because the price systems used for the comparisons are different. State the sign convention when reporting either measure.
+
+Use the earlier example U(x,y) = xy, with income $60, price of Y equal to $10 and price of X initially $5, later $2.50. Initial optimum is (6,3) with utility 18; new optimum is (12,3) with utility 36. For a target utility u, the minimum expenditure at positive prices Px and Py is 2sqrt(u Px Py). This expression follows from cost minimization: at an interior solution, the spending amounts on the two goods are equal and xy must equal u.
+
+At the new prices, expenditure required to maintain the old utility is 2sqrt(18 × 2.5 × 10), approximately $42.43. The compensating variation for the beneficial price reduction, using the positive-gain convention, is $60 − $42.43 = $17.57. At the old prices, the expenditure needed to attain the new utility is 2sqrt(36 × 5 × 10), approximately $84.85. Equivalent variation is $84.85 − $60 = $24.85. Both are positive measures of the gain, but they differ because the compensation is evaluated at different prices.
+
+An ordinary consumer surplus change obtained by integrating uncompensated demand is another commonly used measure. Here the uncompensated demand for X is 30/P, so the gain from the price decline is the integral of 30/P from 2.5 to 5, equal to 30ln(2), approximately $20.79. In this example the ordinary surplus measure lies between the two money-metric measures. Their ordering and equality properties depend on income effects and the price-change context; it is not appropriate to assume all three are interchangeable.
+
+These calculations are individual welfare comparisons under a specified preference model. Summing dollar-valued gains across individuals creates a monetary aggregate, but a dollar may matter differently to households with different resources. Distributional analysis and explicit social objectives remain important. A policy evaluation should state which measure it uses and why it is appropriate, especially when a price change has unequal consequences for different consumers.
+
+For an introductory student, the key insight is that a change in utility ranking alone establishes the direction of a preference change but not its monetary magnitude. Money-metric measures translate a modeled welfare change into a hypothetical expenditure comparison. They do not convert subjective wellbeing into a universal physical unit. Their usefulness depends on the credibility of the underlying preferences, constraints and price observations.
+
+## 6.16 — Designing evidence for behavioral interventions
+
+An organization that wants to improve students' decisions might consider reminders, simplified forms or a different default enrollment option. A behavioral model suggests possible mechanisms, but a design must distinguish whether the intervention changes preferences, reduces transaction costs, improves information or simply alters what is recorded as participation. A default that increases enrollment may not increase attendance or learning if students are unaware they have enrolled.
+
+Suppose an institution randomly assigns eligible students to either an ordinary enrollment page or a simplified page. A useful evaluation would measure not only sign-ups but also actual attendance, completion, opt-outs and whether students understood the choice. Random assignment helps reduce systematic differences in initial characteristics between groups, but the analysis must still account for missing observations and any students who receive the wrong intervention. Comparing only people who successfully enroll can undermine the initial comparability of the groups.
+
+An intervention should also be evaluated for autonomy and accessibility. Simplifying an unnecessarily confusing process can remove a barrier without restricting options. Hiding an opt-out control or making cancellation difficult changes the consumer's effective constraints and may generate apparent success at the expense of informed choice. A responsible study distinguishes benefits to the organization from benefits to participants and provides clear information about what enrollment entails.
+
+The broader lesson is that conventional and behavioral consumer theory need not be treated as competing explanations in every case. A person may make a sensible choice given limited information and costly search, while a poorly designed interface can affect which information is available. The model should identify the mechanism that matters for the decision and provide evidence that could distinguish it from competing accounts.
+
 ## Worked-data table
 
 | Bundle | Notebooks | Passes | Utility |
@@ -1782,6 +1940,10 @@ Revealed preference also has an important policy limitation. Choices reveal rank
 | Initial | 6 | 3 | 18 |
 | Compensated | 8.485 | 2.121 | 18 (approx.) |
 | New | 12 | 3 | 36 |
+
+## Chapter summary
+
+Consumer choice combines preferences with realistic feasibility constraints. Ordinal utility represents rankings; marginal conditions help identify smooth interior optima but must be checked against corners, indivisibilities and other constraints. Price changes create substitution and income effects, and welfare can be expressed through specified expenditure comparisons. Cash and restricted transfers alter feasible sets differently. Behavioral mechanisms, uncertainty and information costs should be assessed using evidence that measures actual outcomes and respects consumer choice.
 
 ## Assessment and solutions
 
@@ -1867,6 +2029,54 @@ Does buying A establish preference over an unavailable B?
 
 **Answer:** No; the inference requires B to have been feasible.
 
+### 18. Membership threshold
+
+At what number of pages are the two printing plans equally expensive?
+
+**Answer:** 50 pages, from 0.12q = 6.
+
+### 19. Feasible purchases
+
+With $12, how many pages can the membership plan provide?
+
+**Answer:** 75 pages after the $6 fee.
+
+### 20. Voucher feasibility
+
+With $60 own funds and a $20 restricted materials voucher, can a student buy zero materials and fourteen $5 trips?
+
+**Answer:** No. The trips cost $70 and the voucher cannot pay for them.
+
+### 21. Cash equivalence
+
+Under U = xy in section 6.14, why are the cash and voucher optima identical?
+
+**Answer:** The cash optimum is voucher-feasible, so it also maximizes utility over the smaller set.
+
+### 22. Compensating variation
+
+For the specified price reduction, calculate expenditure at new prices needed for old utility 18.
+
+**Answer:** 2sqrt(18 × 2.5 × 10) ≈ $42.43.
+
+### 23. Equivalent variation
+
+Find the additional income at old prices needed to attain utility 36.
+
+**Answer:** 2sqrt(36 × 5 × 10) − 60 ≈ $24.85.
+
+### 24. Consumer surplus
+
+Why need ordinary surplus and compensating variation not match?
+
+**Answer:** They use different demand or expenditure comparisons; income effects can make them differ.
+
+### 25. Behavioral evidence
+
+Why measure attendance and understanding as well as sign-ups in a default-enrollment experiment?
+
+**Answer:** A default may increase recorded enrollment without improving actual participation or informed choice.
+
 ## Glossary
 
 - **Ordinal utility:** A numerical representation of a preference ranking.
@@ -1881,7 +2091,7 @@ Does buying A establish preference over an unavailable B?
 - [OpenStax, Principles of Economics 3e — related chapter](https://openstax.org/books/principles-economics-3e/pages/6-introduction-to-consumer-choices)
 - [CORE Econ, The Economy 2.0: Microeconomics](https://books.core-econ.org/the-economy/microeconomics/index.html)
 
-Exposition word count (whitespace): 3788; assessment and glossary: 388.
+Exposition word count (whitespace): 5698; assessment and glossary: 598.
 
 
 # Chapter 7 — Production and productivity
