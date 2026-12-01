@@ -2228,6 +2228,20 @@ Quality adjustment is especially challenging for educational services. A tutorin
 
 A useful operational study records both throughput and quality indicators, including rework, waiting times and resource use. Before changing a process, the manager should specify whether the goal is to increase usable output, reduce cost, shorten delays or improve quality. When these goals conflict, a single productivity ratio cannot settle the decision. Production theory supplies a framework for identifying feasible improvements, while the organization must determine which outputs and constraints matter.
 
+## 7.13 — Input substitution when resources are indivisible
+
+A smooth isoquant can represent many possible combinations of labor and capital, but some production technologies offer only a small number of practical methods. A workshop cannot necessarily install a fraction of a machine or hire a fraction of a certified supervisor for a shift. A production plan that appears cost minimizing in a continuous model may therefore be unavailable. The relevant comparison is between feasible techniques that deliver the required output at the specified quality and within the required period.
+
+Consider a fictional workshop that must complete 120 standardized assemblies per day. Technique A requires twelve labor hours and four machine hours. Technique B requires eight labor hours and seven machine hours. Technique C requires six labor hours and eleven machine hours. Suppose labor costs $24 per hour and machine services cost $18 per hour, including all relevant avoidable operating expenses. Daily input costs are $360 for A, $318 for B and $342 for C. Technique B minimizes cost among these three alternatives. It does not minimize labor use or machine use separately.
+
+The ranking changes when relative input prices change. Let w denote the hourly labor price and r the hourly machine price. The cost difference between A and B is 4w − 3r. B is less expensive than A whenever w/r exceeds 3/4. The cost difference between C and B is −2w + 4r. C is less expensive than B whenever w/r exceeds 2. With positive input prices and no additional constraints, A is cheapest below the first threshold, B between the thresholds and C above the second. At a threshold the adjacent techniques tie. These calculations compare methods delivering the same output; comparing total costs of methods producing different quantities would not answer the same question.
+
+Capacity can change the result even when prices do not change. Suppose the workshop can obtain only six machine hours during the relevant shift. B and C are then infeasible, leaving A as the least-cost feasible technique. If a temporary rental adds one machine hour for an extra charge of $30 beyond the ordinary hourly cost, B becomes feasible at a total cost of $348, which is $12 less than A. A rental charge of $42 would eliminate the saving. The maximum worthwhile rental premium is thus derived from the difference in feasible production costs, not from the machine's purchase price.
+
+This example assumes that each technique can be implemented immediately. In practice, training, setup, maintenance and compatibility may make switching expensive. A manager should distinguish the cost of using a technique from the cost of changing techniques. If B saves $42 per day relative to A at ordinary prices but requires a one-time $840 training expense, twenty operating days are needed to recover that expense before discounting. A temporary order lasting ten days would not justify the switch on these assumptions alone. A longer contract might.
+
+Discrete technique choice helps explain why observed input proportions sometimes remain unchanged as wages rise gradually. A firm may continue using the same method until a relative-price threshold is crossed or a replacement becomes feasible. The resulting demand for inputs may change in steps rather than smoothly. This is consistent with purposeful cost minimization and does not require the assumption that managers ignore prices.
+
 ## Worked-data table
 
 | Workers | Total product | Marginal product | Average product |
@@ -2336,6 +2350,24 @@ Why does including repair labor reverse the ranking?
 
 **Answer:** A uses substantially more repair labor; final output per total hour is lower.
 
+### 20. Technique costs
+
+At w = 24 and r = 18, calculate the cost of technique C.
+
+**Answer:** 6(24) + 11(18) = $342.
+
+### 21. Relative input prices
+
+At w = 36 and r = 12, which technique minimizes cost?
+
+**Answer:** C: $348, compared with B at $372 and A at $480.
+
+### 22. Capacity premium
+
+What maximum extra rental premium makes B no more expensive than A at the original prices?
+
+**Answer:** $360 − $318 = $42.
+
 ## Glossary
 
 - **Production function:** Maximum attainable output given specified inputs and technology.
@@ -2350,7 +2382,7 @@ Why does including repair labor reverse the ranking?
 - [OpenStax, Principles of Economics 3e — related chapter](https://openstax.org/books/principles-economics-3e/pages/7-introduction-to-production-costs-and-industry-structure)
 - [CORE Econ, The Economy 2.0: Microeconomics](https://books.core-econ.org/the-economy/microeconomics/index.html)
 
-Exposition word count (whitespace): 3638; assessment and glossary: 437.
+Exposition word count (whitespace): 4179; assessment and glossary: 510.
 
 
 # Chapter 8 — Costs, revenue and profit
@@ -2491,6 +2523,22 @@ If the machines have different useful lives, comparing their lifetime costs dire
 
 Finally, the comparison assumes equal revenues. If B can produce higher-quality output or reduce downtime, those benefits should enter an incremental cash-flow analysis rather than being ignored. Conversely, a machine that is expensive to maintain may create risks not captured by its average operating expenditure. Sensitivity analysis helps identify which assumptions could reverse the recommendation. The economic objective is to compare feasible alternatives on a consistent basis, not to select the machine with the lowest sticker price.
 
+## 8.13 — Profit under uncertain demand and the value of flexibility
+
+A profit calculation based on a single sales forecast can hide the financial consequences of demand uncertainty. A firm may commit to capacity before knowing how many customers will arrive. In that situation, the best capacity decision depends on the distribution of possible sales, the costs that are committed in advance and the costs incurred only when a sale occurs. The expected value of profit is a useful starting point, although it is not a complete description of risk.
+
+Suppose a fictional training provider must choose between a small classroom with forty seats and a large classroom with eighty seats for a one-day workshop. The respective room charges are $400 and $900, payable regardless of attendance. Each registration generates $30 in revenue and incurs $10 in avoidable materials and service costs. Assume potential demand is thirty registrations with probability 0.4 and seventy registrations with probability 0.6. Customers cannot be served beyond room capacity, and there is no additional income from people turned away.
+
+With the small classroom, profit in the low-demand state is 30(30 − 10) − 400 = $200. In the high-demand state, only forty registrations can be served, so profit is $400. Expected profit is 0.4(200) + 0.6(400) = $320. With the large classroom, profit is −$300 in the low-demand state and $500 in the high-demand state. Expected profit is 0.4(−300) + 0.6(500) = $180. Under these assumptions a decision maker maximizing expected profit selects the small classroom, despite the larger room's greater potential revenue.
+
+The comparison can be expressed using the probability p of high demand. Expected small-room profit is 200 + 200p, while expected large-room profit is −300 + 800p. The large room becomes preferable when 600p exceeds 500, or p exceeds 5/6. This threshold makes the decision sensitive to the credibility of the demand forecast. If the probability estimate is uncertain, it is useful to show the range of probabilities under which the preferred option changes rather than presenting one recommendation as universally valid.
+
+Now imagine that the provider can reserve the small room and purchase an upgrade option for $50. After demand becomes known, the provider may pay an additional $500 to obtain the large room. The option fee is paid in both states. In the low-demand state the provider keeps the small room and earns $150. In the high-demand state, upgrading permits seventy registrations and yields 70(20) − 400 − 500 − 50 = $450. This exceeds the $350 obtainable by retaining the small room after paying the option fee. Expected profit with flexibility is 0.4(150) + 0.6(450) = $330, ten dollars more than the best fixed-capacity decision.
+
+The gross value of the option before its fee is $60: it improves profit by $100 in the high-demand state and provides no incremental benefit in the low-demand state. The provider should therefore pay no more than $60 for the option under expected-profit maximization. This result assumes demand is observed accurately before the upgrade deadline and the larger room is genuinely guaranteed. If the upgrade is subject to availability or if registrations arrive too late, the value of flexibility may be smaller.
+
+Expected profit also differs from financial feasibility. The large room exposes the provider to a $300 loss in the low-demand state, which may be unacceptable if cash reserves are limited. A nonprofit provider might instead value access for additional learners and accept lower expected profit, provided funding covers the difference. An analyst should report state-specific outcomes alongside expected values so that the decision maker can evaluate both financial risk and the organization's broader objectives.
+
 ## Worked-data table
 
 | Output | Total cost | Average total cost | Marginal cost |
@@ -2596,6 +2644,24 @@ Why might the lower present-value-cost machine be infeasible?
 
 **Answer:** An initial cash or borrowing constraint can prevent purchase.
 
+### 20. Expected profit
+
+Calculate expected profit from the small classroom.
+
+**Answer:** 0.4(200) + 0.6(400) = $320.
+
+### 21. Probability threshold
+
+At what high-demand probability do the two fixed rooms tie?
+
+**Answer:** 5/6, approximately 83.33%.
+
+### 22. Option value
+
+What is the maximum option fee at the original probabilities?
+
+**Answer:** 0.6($100) = $60.
+
 ## Glossary
 
 - **Explicit cost:** Monetary payment or obligation.
@@ -2610,7 +2676,7 @@ Why might the lower present-value-cost machine be infeasible?
 - [OpenStax, Principles of Economics 3e — related chapter](https://openstax.org/books/principles-economics-3e/pages/7-introduction-to-production-costs-and-industry-structure)
 - [CORE Econ, The Economy 2.0: Microeconomics](https://books.core-econ.org/the-economy/microeconomics/index.html)
 
-Exposition word count (whitespace): 3645; assessment and glossary: 401.
+Exposition word count (whitespace): 4236; assessment and glossary: 448.
 
 
 # Chapter 9 — Perfect competition
