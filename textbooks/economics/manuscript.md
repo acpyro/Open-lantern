@@ -2216,6 +2216,18 @@ A manager evaluating an observed productivity increase should distinguish learni
 
 Learning also creates an intertemporal investment question. A firm might accept higher costs during initial production if experience is expected to lower later costs. That decision depends on expected future demand, the persistence of knowledge, financing costs and whether competitors can acquire similar knowledge. The mere existence of a learning curve does not establish that expansion is worthwhile. The benefits must be compared with the opportunity cost of resources committed today.
 
+## 7.12 — Quality-adjusted output and process improvement
+
+A production manager who measures output solely by the number of items completed may reward activities that increase gross production while reducing the amount of usable output. Consider a fictional workshop operating two alternative processes for eight hours with four employees. Process A produces 400 items, of which 20 fail inspection. Process B produces 380 items, of which four fail inspection. Both processes use 32 labor hours. Gross labor productivity is 12.5 items per hour for A and 11.875 for B. Usable output per labor hour is 380/32 = 11.875 for A and 376/32 = 11.75 for B. The ranking remains unchanged, but the productivity difference is much smaller after accounting for defects.
+
+Suppose each rejected item requires fifteen minutes of additional labor to repair, and all repairs succeed. Process A then requires five additional hours and B requires one. Including repair labor, the final productivity measures are 400/37, approximately 10.81, and 380/33, approximately 11.52. The ranking reverses. The relevant input boundary now includes work required to deliver a usable product rather than only work completed before inspection. The calculation assumes that the repair process uses no other scarce inputs and that repaired items are equivalent to items passing the first inspection. A realistic evaluation would test these assumptions.
+
+The choice of denominator matters just as much as the output definition. If the repair department uses specialized equipment or more highly trained workers, a comparison based on unweighted hours may not reflect the full resource requirements. A cost-based comparison can incorporate different wages and equipment costs, although changes in input prices then affect the measure. Physical productivity and economic cost efficiency answer related but distinct questions.
+
+Quality adjustment is especially challenging for educational services. A tutoring center might count completed appointments, but two appointments of equal length may produce different learning outcomes. A center serving students who need more intensive assistance may appear less productive under a simple sessions-per-hour measure even when its work is valuable. Comparing outcomes requires attention to starting conditions, student goals, accessibility and the reliability of assessments. A measure should not encourage staff to avoid difficult cases merely to improve a numerical performance indicator.
+
+A useful operational study records both throughput and quality indicators, including rework, waiting times and resource use. Before changing a process, the manager should specify whether the goal is to increase usable output, reduce cost, shorten delays or improve quality. When these goals conflict, a single productivity ratio cannot settle the decision. Production theory supplies a framework for identifying feasible improvements, while the organization must determine which outputs and constraints matter.
+
 ## Worked-data table
 
 | Workers | Total product | Marginal product | Average product |
@@ -2306,6 +2318,24 @@ Why is sixteen times the labor requirement of unit sixteen not total labor for t
 
 **Answer:** Earlier units have higher modeled requirements; total labor is the sum of individual requirements.
 
+### 17. Quality adjustment
+
+Calculate usable output per hour for process B before repairs.
+
+**Answer:** 376/32 = 11.75.
+
+### 18. Rework
+
+How many additional labor hours does A require for repairs?
+
+**Answer:** 20 × 0.25 = 5 hours.
+
+### 19. Measurement boundaries
+
+Why does including repair labor reverse the ranking?
+
+**Answer:** A uses substantially more repair labor; final output per total hour is lower.
+
 ## Glossary
 
 - **Production function:** Maximum attainable output given specified inputs and technology.
@@ -2320,7 +2350,7 @@ Why is sixteen times the labor requirement of unit sixteen not total labor for t
 - [OpenStax, Principles of Economics 3e — related chapter](https://openstax.org/books/principles-economics-3e/pages/7-introduction-to-production-costs-and-industry-structure)
 - [CORE Econ, The Economy 2.0: Microeconomics](https://books.core-econ.org/the-economy/microeconomics/index.html)
 
-Exposition word count (whitespace): 3209; assessment and glossary: 379.
+Exposition word count (whitespace): 3638; assessment and glossary: 437.
 
 
 # Chapter 8 — Costs, revenue and profit
@@ -2445,6 +2475,22 @@ The initial decision to operate the joint process is different from the later de
 
 Joint production also complicates the interpretation of product-level profitability. Discontinuing one output may not eliminate its allocated share of common costs, and disposal of the unwanted output may itself require resources. A decision to discontinue should therefore examine changes in total revenue, avoidable costs, disposal obligations and alternative uses of capacity. Accounting allocations can support reporting and internal coordination, but economic decisions require a separate analysis of consequences.
 
+## 8.12 — Discounted costs and the choice of equipment
+
+A firm choosing equipment often faces a tradeoff between an initial investment and future operating expenditure. Comparing purchase prices alone ignores later costs, while adding payments across years without adjustment ignores the opportunity cost of funds. Present value expresses future monetary amounts in equivalent current dollars under a specified discount rate. The appropriate rate depends on the decision context and the risks represented in the cash flows.
+
+Consider a fictional printing workshop that needs a machine for three years. Machine A costs $12,000 today and requires $5,000 in operating expenditure at the end of each year. Machine B costs $18,000 today and requires $2,500 at the end of each year. Assume both deliver identical output and quality, have no resale value, and require no additional payments. At a discount rate of ten percent, the present value factor for three equal annual payments is 1/1.1 + 1/1.1² + 1/1.1³, approximately 2.48685.
+
+The present value of A's costs is $12,000 + $5,000(2.48685), approximately $24,434.26. For B it is $18,000 + $2,500(2.48685), approximately $24,217.13. B has the lower discounted cost by about $217.13. The undiscounted savings of B are $1,500 over three years, but the discounted savings are smaller because the extra purchase expenditure occurs immediately while the operating savings arrive later.
+
+The decision is sensitive to the assumptions. The additional purchase price of B is $6,000, and its annual operating savings are $2,500. At a ten percent discount rate, annual savings must exceed $6,000/2.48685, approximately $2,412.69, to justify the higher initial expenditure. If annual savings are only $2,300, the present value of those savings is approximately $5,719.76, less than the initial premium. A would then have the lower present value of costs.
+
+A workshop with limited cash might be unable to purchase B even when it has the lower discounted cost. This is a financing constraint rather than a contradiction in the calculation. Borrowing may introduce fees, repayment obligations or risks that require additional analysis. The analyst must also avoid double-counting financing costs when using a discount rate that already reflects the relevant cost of capital.
+
+If the machines have different useful lives, comparing their lifetime costs directly may be misleading because they provide different durations of service. One approach is to compare costs over a common planning horizon, accounting for replacements and remaining asset values. Another is to calculate equivalent annual costs under assumptions about repeated service provision. Neither method removes uncertainty about future demand or technological change.
+
+Finally, the comparison assumes equal revenues. If B can produce higher-quality output or reduce downtime, those benefits should enter an incremental cash-flow analysis rather than being ignored. Conversely, a machine that is expensive to maintain may create risks not captured by its average operating expenditure. Sensitivity analysis helps identify which assumptions could reverse the recommendation. The economic objective is to compare feasible alternatives on a consistent basis, not to select the machine with the lowest sticker price.
+
 ## Worked-data table
 
 | Output | Total cost | Average total cost | Marginal cost |
@@ -2532,6 +2578,24 @@ Why does a forgone $90 rental change the processing decision?
 
 **Answer:** It is a benefit sacrificed by using the equipment for processing; net incremental gain becomes −$30.
 
+### 17. Discounted cost
+
+What is the three-year present value factor at ten percent?
+
+**Answer:** Approximately 2.48685.
+
+### 18. Investment premium
+
+What annual savings justify a $6,000 premium over three years at ten percent?
+
+**Answer:** Approximately $2,412.69 per year.
+
+### 19. Financing
+
+Why might the lower present-value-cost machine be infeasible?
+
+**Answer:** An initial cash or borrowing constraint can prevent purchase.
+
 ## Glossary
 
 - **Explicit cost:** Monetary payment or obligation.
@@ -2546,7 +2610,7 @@ Why does a forgone $90 rental change the processing decision?
 - [OpenStax, Principles of Economics 3e — related chapter](https://openstax.org/books/principles-economics-3e/pages/7-introduction-to-production-costs-and-industry-structure)
 - [CORE Econ, The Economy 2.0: Microeconomics](https://books.core-econ.org/the-economy/microeconomics/index.html)
 
-Exposition word count (whitespace): 3161; assessment and glossary: 347.
+Exposition word count (whitespace): 3645; assessment and glossary: 401.
 
 
 # Chapter 9 — Perfect competition
