@@ -630,3 +630,471 @@ With W + P ≤ 25 and 2W + P ≤ 40, maximize 18W + 11P for nonnegative quantiti
 - [CORE Econ, The Economy 2.0: Microeconomics](https://books.core-econ.org/the-economy/microeconomics/index.html)
 
 Exposition word count (whitespace): 4622; assessment and glossary: 636.
+
+
+# Chapter 3 — Specialization, Comparative Advantage and Exchange
+
+Draft; academic review pending. Expansion toward the 5,000-word exposition target required.
+
+## 3.1 — Interdependence and the division of labor
+
+Consider a town that supports a hospital, several farms, a repair shop and a school. Each institution relies on goods or services produced elsewhere. The hospital needs electricity, clean water, medical equipment and trained employees. Farmers need machinery, fuel and transportation. The school needs textbooks, buildings and food for students. None of these organizations could readily manufacture everything it uses. Their activities are connected through a network of production and exchange.
+
+Specialization means concentrating productive effort on particular outputs or tasks. The division of labor describes the separation of a production process into tasks that different people perform. A bakery might assign mixing, baking and sales to different workers. Each can acquire experience with particular equipment and procedures, and fewer transitions between tasks may be needed. Specialization can also make investment in task-specific machinery worthwhile. These benefits depend on the scale and nature of production; splitting a process into excessively narrow jobs may create coordination delays, monotony or dependence on a small number of workers.
+
+When a person specializes, exchange makes it possible to obtain products they no longer produce themselves. Exchange can occur through barter, purchases using money, contracts, cooperative arrangements and other institutions. The terms of exchange determine how much one participant gives up to obtain something from another. Successful coordination requires information about available products, their quality, expected delivery and the obligations of the participants. Trade is therefore an institutional process as well as a mathematical relationship.
+
+A useful distinction is between producing more and having access to more. Specialization may change total production, while exchange reallocates that output among participants. A household that trades some of its output for food has not necessarily increased the quantity it produces. It has changed the bundle it consumes. Under favorable circumstances, specialization and exchange together can allow participants to consume bundles they could not have produced independently. The following sections show precisely how this can happen and identify conditions under which the conclusion needs qualification.
+
+## 3.2 — Absolute advantage and comparative advantage
+
+Absolute advantage describes the ability to produce more output with the same input, or to produce a specified amount using fewer inputs. Comparative advantage describes the ability to produce an output at a lower opportunity cost than another producer. The concepts answer different questions. An experienced engineer might be faster than an assistant at both designing equipment and organizing documents, but the cost of having the engineer spend an hour on paperwork may be high because that hour could have produced valuable design work. The assistant can have a comparative advantage in organizing documents even if the engineer can complete them more quickly.
+
+To calculate comparative advantage, use a common time period and consistent input assumptions. Suppose Maya can repair six bicycles or assemble twelve stools in a day. Leo can repair two bicycles or assemble eight stools. Assume each has a fixed workday, output is divisible, and time required per unit is constant. Maya has absolute advantage in both activities: six exceeds two, and twelve exceeds eight.
+
+For Maya, repairing one bicycle requires one sixth of a day. The same time would produce two stools, so her opportunity cost of one repair is two stools. Her opportunity cost of one stool is half a repair. For Leo, one repair takes half a day, during which he could assemble four stools. His opportunity cost of a repair is four stools and his opportunity cost of a stool is one quarter of a repair.
+
+Maya has comparative advantage in repairs because two stools is less than four. Leo has comparative advantage in stools because one quarter of a repair is less than one half. Absolute productivity does not settle how tasks should be allocated. Relative productivity does.
+
+A common error is comparing numbers expressed in different units. Two stools per repair cannot be directly compared with one quarter repair per stool. Calculate opportunity costs in the same units across producers. The reciprocal relationships also provide a useful check: if opportunity cost is constant and both outputs are possible, multiplying a producer's cost of one repair by the cost of one stool gives one. When there are exactly two outputs, two producers and unequal constant opportunity costs, comparative advantage in one output corresponds to comparative advantage for the other producer in the other output.
+
+The model does not claim that either person should never perform the other task. It identifies the direction in which reallocation can improve joint production when other assumptions are satisfied. Capacity, demand, training, resilience and the costs of coordinating exchange may influence the actual decision.
+
+## 3.3 — The combined production frontier
+
+Chapter 2 introduced the production possibilities frontier for a producer with limited resources. Comparative advantage extends this reasoning to multiple producers. If Maya and Leo both assemble stools all day, they can produce twenty stools and no repairs. If the community wants one repair, it can assign the task to Maya or Leo. Maya sacrifices two stools while Leo sacrifices four. Assigning the first repair to Maya preserves more stool output. The same reasoning applies to repairs two through six, as long as Maya still has time.
+
+After six repairs, Maya has devoted her entire day to repairs and Leo can still produce eight stools. Producing more repairs requires moving Leo's time from stools into repairs. The opportunity cost of an additional repair becomes four stools. If both specialize entirely in repairs, the combined output is eight repairs and no stools.
+
+The joint frontier can therefore be written as S = 20 − 2R for repair quantities R from zero through six, and S = 32 − 4R for quantities from six through eight. At R = 6, both equations give eight stools, so the segments connect. These equations describe the maximum stool output conditional on a repair target under the stated assumptions. If repairs and stools are indivisible, only certain combinations of whole outputs and time allocations are available; the continuous lines are a useful approximation.
+
+Suppose Maya and Leo each divide their day evenly between the two activities. Maya repairs three bicycles and assembles six stools; Leo repairs one bicycle and assembles four stools. Joint output is four repairs and ten stools. The efficient frontier at four repairs permits twelve stools. By assigning all four repairs to Maya and leaving Leo to make stools, the community can produce two additional stools without sacrificing repairs. Maya has time remaining for four stools and Leo produces eight.
+
+This comparison demonstrates a production gain before any exchange occurs. The gain comes from reallocating existing productive effort, not from increasing working hours or acquiring new machinery. But additional total output is not by itself a guarantee that both producers benefit. We need to specify how the output is shared. A rule that assigns all of the gains to one person while leaving the other worse off may fail to secure voluntary cooperation.
+
+## 3.4 — A numerical exchange that benefits both producers
+
+Begin with a different feasible allocation in which Maya repairs two bicycles and assembles eight stools while Leo repairs one bicycle and assembles four stools. This is feasible because Maya uses one third of a day repairing and two thirds assembling, while Leo spends half of his day on each activity. Joint production is three repairs and twelve stools.
+
+Now let Maya repair four bicycles and make four stools, and let Leo make eight stools. Joint production becomes four repairs and twelve stools. There is one extra repair and no loss of stools. Maya and Leo agree to exchange one repair for three stools. Maya begins with four repairs and four stools, gives Leo one repair and receives three stools, ending with three repairs and seven stools. Leo begins with eight stools, gives three away and receives one repair, ending with one repair and five stools.
+
+Compare these bundles with the starting allocation. Maya has an extra repair but one fewer stool. Whether she prefers this bundle depends on her preferences; we cannot say both are unambiguously better merely from the output figures. To obtain an unambiguous comparison, consider another trade: Maya gives Leo one repair for four stools. Maya ends with three repairs and eight stools, while Leo ends with one repair and four stools. Maya has one additional repair without fewer stools, and Leo retains his original bundle. If the extra repair is divisible in value or transferable through money, a portion of that gain may be shared.
+
+A stronger example uses initial equal-time production: Maya has three repairs and six stools, Leo one repair and four stools. Reallocate so Maya repairs four bicycles and produces four stools, while Leo produces eight stools. Maya exchanges one repair for three stools. Her final bundle is three repairs and seven stools. Leo has one repair and five stools. Both retain their original repair quantities and obtain one additional stool. Under the reasonable assumption that an additional stool is useful and no omitted costs apply, both gain.
+
+The terms of trade in this example are three stools per repair. Maya's opportunity cost of a repair is two stools, so receiving three stools for a repair is more attractive than producing those three stools herself using the same amount of time. Leo's own opportunity cost of a repair is four stools, so obtaining a repair for three stools saves him resources relative to producing it himself. A price strictly between their opportunity costs creates room for gains on both sides in this simple model.
+
+At a price of two stools per repair, Maya is indifferent at the margin under the assumptions. At four stools per repair, Leo is indifferent. Outside that interval, at least one would prefer the self-production alternative for the traded unit, assuming that alternative remains feasible. Actual bargaining may also depend on each participant's preferences, available time, information, market power and alternative trading partners. The interval tells us where mutually advantageous exchange is possible, not which exact price must emerge.
+
+## 3.5 — Terms of trade, money and transaction costs
+
+The terms of trade describe the ratio at which products exchange. In the bicycle example, one repair exchanges for three stools. The reciprocal ratio is one third of a repair per stool. In a monetary economy, relative prices provide a way to compare products using a shared unit. If a repair costs $90 and a stool costs $30, the monetary relative price of a repair is three stools, ignoring other costs. Money can simplify exchange because a repair customer need not find a mechanic who simultaneously wants the exact product the customer produces.
+
+Money does not eliminate the economic tradeoffs. A person earns income by supplying labor, selling products, receiving income from assets or other means, and then decides how to use that income. The price of a product still indicates purchasing power that could have been used elsewhere. Monetary prices may incorporate production costs, demand conditions, taxes, market power and other institutional factors. We will study price formation in Chapter 4 rather than assume prices automatically equal opportunity costs.
+
+Transaction costs include the time and resources needed to identify partners, negotiate, verify quality, arrange payment, transport goods and enforce agreements. Imagine that Maya must use packaging materials worth half a stool to deliver each repair-related exchange, while Leo incurs a transport cost equivalent to one quarter of a stool. At an exchange ratio of three stools, Maya's net receipt is equivalent to 2.5 stools, which exceeds her production opportunity cost of two. Leo's effective cost is 3.25 stools, below his own cost of four. Both retain room for gains. If combined additional exchange costs exceed the two-stool difference between their opportunity costs, mutually advantageous exchange for a repair may be impossible under these assumptions.
+
+These costs help explain why some goods are traded globally while others are supplied locally. A product with high value relative to shipping costs can be economical to transport over long distances. A service requiring immediate physical presence may be costly to deliver from elsewhere. Digital communication can make some services tradable that previously required geographical proximity, but differences in infrastructure, language, regulation and quality assurance may still matter.
+
+Price comparisons must also specify what is included. A product advertised at a lower price in another market may cost more once delivery, taxes, repairability and warranty differences are included. A buyer who ignores those costs may select an option that appears cheaper but is not. Similarly, a firm's decision to outsource a task should account for coordination, quality control, delays and the risk of losing knowledge. Comparative advantage is a framework for identifying tradeoffs, not an instruction to disregard the institutions that make exchange possible.
+
+## 3.6 — Productivity differences and technological change
+
+Comparative advantage can change when production techniques change. Suppose Leo obtains a new repair tool that doubles his daily repair capacity from two to four bicycles, while his stool capacity remains eight. His opportunity cost of one repair becomes two stools. Maya's cost is also two stools. In this constant-cost two-output model, the original comparative advantage disappears. The joint production frontier has a constant slope of minus two stools per repair. Reallocating labor between them no longer creates production gains from comparative advantage alone.
+
+Suppose instead the tool raises Leo's repair capacity to six bicycles per day while his stool capacity remains eight. His opportunity cost of a repair falls to eight divided by six, or four thirds of a stool. Maya's remains two stools. Leo now has comparative advantage in repairs, and Maya has comparative advantage in stools. The efficient order of specialization reverses. A producer can lose comparative advantage even while their own productivity improves, if another producer improves relatively more.
+
+Technological change can also create new products or transform the resources needed to make existing ones. An automated cutting machine may make assembly work less labor-intensive while creating demand for maintenance and programming. Workers who developed capabilities for a previous production system may need additional training to adapt. The new technology can increase aggregate productive capacity without guaranteeing that every individual experiences an immediate gain.
+
+Learning by doing refers to productivity improvements that arise through experience with a task or process. Specialization can support learning because repeated production creates opportunities to refine procedures and detect problems. A firm initially less productive in a particular activity may become more productive after investment and practice. For that reason, a static comparative advantage calculation describes a moment or model, not necessarily a country's or worker's permanent role.
+
+Dynamic considerations introduce difficult evaluation problems. A government or firm might invest in an initially costly activity because it expects future knowledge gains. Whether the investment is justified depends on the size and likelihood of those gains, the cost of resources devoted to the activity, the availability of alternatives, and the ability of investors to capture the benefits. A claim that a future industry will become competitive needs evidence rather than being assumed from the mere fact that it is new.
+
+## 3.7 — Specialization within firms and the limits of outsourcing
+
+A firm decides which activities to perform internally and which to purchase from outside suppliers. An internal accounting department, a contracted bookkeeping service and a software subscription are different methods of obtaining similar capabilities. The economically relevant comparison includes the value of quality, reliability, flexibility and control, not just the stated invoice.
+
+Consider a small publisher that can edit manuscripts internally at an estimated avoidable cost of $300 per chapter, or hire an outside editor for $240 per chapter. If the external option requires an additional $45 of coordination work and $30 of expected rework, its estimated total cost is $315. Under these assumptions the outside editor is not the cheaper choice, although the direct payment is lower. If the external editor offers greater quality or faster turnaround, the comparison could change. The calculation is a starting point rather than a complete decision.
+
+When a task requires specialized knowledge about the firm, contracts may be difficult to write in advance. A contract can specify a delivery date and format but may not capture every quality characteristic a reader values. Monitoring and revision consume resources. Long-term relationships can reduce some of these costs through trust and accumulated experience, although dependence on one supplier can create risks if prices rise or the relationship ends.
+
+An organization may deliberately preserve redundant capabilities. A hospital that relies on a single supplier for an essential product could experience severe losses if that supplier fails. Maintaining an alternative source may increase ordinary purchasing costs but reduce the expected harm from disruptions. A decision about specialization therefore involves a tradeoff between routine efficiency and resilience. The expected value of resilience depends on the probability and severity of disruptions and the availability of substitutes.
+
+Diversification has costs as well. Keeping many tasks internal may prevent workers from developing deep expertise or make it difficult to operate at a scale that supports specialized equipment. The appropriate boundary depends on the activity, technology, contracts and consequences of failure. There is no single outsourcing rule that applies to all institutions. Economic reasoning helps specify which assumptions make one arrangement preferable to another.
+
+## 3.8 — International trade and distribution
+
+The same opportunity-cost logic can be applied to countries, although real economies contain many products, workers, firms and production techniques. In an elementary two-country model, differences in relative productivity allow a pattern of specialization and exchange that expands aggregate consumption possibilities. A country does not need absolute advantage in any product to have comparative advantage in some activity. Its opportunity costs depend on the relative productivity of its alternatives.
+
+International exchange is not simply a transaction between two representative individuals. A country's gains may be spread unevenly across consumers, workers, producers and regions. Consumers may benefit from lower prices or greater variety while some domestic producers face stronger competition. Exporting firms may expand, while workers in industries facing import competition may need to change jobs or move. Adjustment is not costless, and the consequences can persist when alternative employment is limited.
+
+Aggregate gains mean that, under a model's assumptions, the value of gains exceeds the value of losses according to a specified measure. They do not imply that every affected person is compensated. A policy discussion must distinguish the theoretical possibility of compensation from compensation that is actually provided. Training programs, income support, regional investment and other responses have their own costs and limitations. Whether to adopt such measures is a question involving both evidence and values.
+
+International trade also raises issues of environmental impacts, labor standards, supply reliability and national security. A production technique that appears inexpensive because it imposes costs on people outside the transaction may not be socially inexpensive. Chapter 16 will examine these external effects. Governments sometimes restrict trade to pursue public objectives, but restrictions can impose costs on consumers, invite retaliation or protect inefficient producers. A rigorous evaluation compares the available policy instruments and their consequences instead of presuming that any restriction, or any expansion of trade, is automatically desirable.
+
+This chapter develops the basic logic of comparative advantage without attempting to resolve all international policy questions. Chapter 33 will return to trade using supply and demand, tariffs, quotas and the distribution of gains. For now, the essential lesson is to identify the opportunity cost of producing an output, establish how specialization affects the feasible production set, and examine whether actual terms of exchange create gains for the participants.
+
+## 3.9 — Applied investigation: two community workshops
+
+Two nonprofit workshops share a goal of supplying refurbished laptops and bicycle repairs. Workshop A can refurbish eight laptops or perform sixteen repairs per week. Workshop B can refurbish six laptops or perform six repairs. Assume constant resource requirements, no other outputs, and fixed weekly capacity. A laptop costs workshop A two repairs in forgone output. A laptop costs workshop B one repair. Workshop B has comparative advantage in laptops, and workshop A has comparative advantage in repairs, despite A having higher maximum output in both activities.
+
+Initially each workshop divides its resources equally between the two tasks. Workshop A produces four laptops and eight repairs; B produces three laptops and three repairs. Combined output is seven laptops and eleven repairs. To produce seven laptops efficiently, B can produce six and A can produce one. A then has seven eighths of its capacity remaining for repairs and can perform fourteen repairs. Combined output is seven laptops and fourteen repairs. This is a gain of three repairs without reducing laptop production.
+
+Suppose the workshops exchange three laptops from B to A and four repairs from A to B. A ends with four laptops and ten repairs, compared with its original four laptops and eight repairs. B ends with three laptops and four repairs, compared with its original three laptops and three repairs. Each retains the original laptop quantity and gains repairs. The exchange ratio is four thirds repairs per laptop, between their opportunity costs of one and two.
+
+However, the workshops need to determine whether refurbished laptops and repairs are comparable in quality across the two institutions. A laptop that fails after one week is not equivalent to one that serves a learner for a year. They should also account for transport, the possibility of equipment failures and differences in the types of repairs they can perform. Their model assumes homogeneous outputs; the evaluation should test that assumption.
+
+An appropriate pilot might track units completed, defect rates, delivery delays, the number of learners or cyclists served, and staff time spent coordinating. If one organization serves participants with greater access barriers, counting output alone may omit an important objective. The partners should decide in advance how benefits and responsibilities will be shared and how disagreements will be resolved. The arithmetic suggests a productive opportunity. The institutional arrangement determines whether the opportunity can be realized reliably.
+
+## Chapter assessment
+
+### 1. Absolute and comparative advantage
+
+A produces 12 shirts or 6 tables per day; B produces 8 shirts or 2 tables. Find absolute and comparative advantages.
+
+**Answer:** A has absolute advantage in both. A gives up 2 shirts per table; B gives up 4. A has comparative advantage in tables; B in shirts.
+
+### 2. Units
+
+Find the opportunity cost of one shirt for each producer.
+
+**Answer:** A: 1/2 table; B: 1/4 table.
+
+### 3. Trading interval
+
+Find a mutually beneficial shirt price for a table.
+
+**Answer:** Any price strictly between 2 and 4 shirts per table, assuming costless exchange and feasible trades.
+
+### 4. Joint frontier
+
+What is maximum shirt output if the producers make 4 tables?
+
+**Answer:** Start with 20 shirts; assign 4 tables to A, costing 8 shirts. Maximum is 12 shirts.
+
+### 5. Capacity threshold
+
+What is maximum shirt output at 7 tables?
+
+**Answer:** A makes 6 tables, B makes 1; B has capacity for 4 shirts remaining.
+
+### 6. Transaction costs
+
+A receives 3 shirts for a table but delivery costs 1.5 shirts. Is this better than A's own opportunity cost?
+
+**Answer:** No. Net receipt is 1.5 shirts, below the 2 shirts forgone.
+
+### 7. Technology
+
+B's maximum table output increases to 4 with shirt output still 8. What happens?
+
+**Answer:** Both have cost 2 shirts per table. No strict comparative advantage remains in this model.
+
+### 8. Distribution
+
+Why does greater national output not guarantee all workers gain?
+
+**Answer:** Gains and losses can be distributed unevenly, and adjustment or compensation may be incomplete.
+
+### 9. Resilience
+
+Why might a hospital keep two suppliers even when one charges more?
+
+**Answer:** The second source can reduce disruption risk; compare expected avoided harm with additional cost.
+
+### 10. Case challenge
+
+If B in the workshop example produces five laptops and one repair, what is maximum total repair output with seven laptops?
+
+**Answer:** A must produce two laptops, leaving capacity for twelve repairs. Total is thirteen repairs, below the efficient fourteen.
+
+### 11. Concept check
+
+Can a less productive worker have comparative advantage?
+
+**Answer:** Yes, if their opportunity cost is lower in the relevant activity.
+
+### 12. Research application
+
+Identify a task you perform at work or school. Describe one potential gain from specialization and one coordination cost.
+
+**Answer:** Answers vary; a strong answer states the task, feasible alternative, opportunity cost and how the coordination cost could be measured.
+
+## Glossary
+
+- **Absolute advantage:** Higher output per given input, or lower input per unit of output.
+- **Comparative advantage:** Lower opportunity cost of producing an output.
+- **Specialization:** Concentration of productive effort on selected activities.
+- **Division of labor:** Allocation of distinct production tasks among workers or groups.
+- **Terms of trade:** Ratio at which products are exchanged.
+- **Transaction costs:** Resources consumed in arranging and completing exchange.
+- **Learning by doing:** Productivity improvement through accumulated experience.
+- **Resilience:** Capacity to withstand disruptions and recover productive activity.
+
+## Further reading
+
+- [OpenStax, Principles of Economics 3e, Chapter 2](https://openstax.org/books/principles-economics-3e/pages/2-introduction-to-choice-in-a-world-of-scarcity)
+- [OpenStax, Chapter 33: International Trade](https://openstax.org/books/principles-economics-3e/pages/33-introduction-to-international-trade)
+
+Exposition word count (whitespace): 3570; assessment and glossary: 444.
+
+
+# Chapter 4 — Demand, Supply and Market Equilibrium
+
+Draft; academic review pending. Expansion toward the 5,000-word exposition target required.
+
+## 4.1 — Markets as coordination mechanisms
+
+A market is an arrangement through which buyers and sellers interact to exchange goods, services or rights. Markets can be physical locations, digital platforms, organized exchanges or networks of contracts. A market need not involve a single building, and participants need not meet one another directly. The defining feature is that the arrangement connects potential buyers with potential sellers and provides mechanisms for agreeing on terms.
+
+The introductory supply-and-demand model describes a market for a defined product over a specified period. It is especially useful when many buyers and sellers treat the market price as given, products are reasonably comparable, and participants can adjust quantities in response to prices. These assumptions approximate some agricultural and commodity markets better than markets for highly differentiated medical services or unique artworks. We will examine imperfect competition and information problems later. A model should be judged by whether it answers the question for which it is used, not by whether it reproduces every detail of the economy.
+
+A price provides information about the terms on which a product is available. When prices change, households may reconsider their purchases and firms may reconsider their production plans. A high price does not always mean a product is essential, and a low price does not always mean it is unimportant. Market prices depend on scarcity relative to demand, the cost of producing or supplying goods, purchasing power, market institutions and competition.
+
+Imagine a town that buys refurbished laptops. Define the product as laptops of a specified minimum condition, including a basic warranty, and measure quantities per month. If some laptops are broken while others include expensive software and support, treating them as one homogeneous product could obscure important differences. By defining the product carefully, we can use a simplified model to analyze how different prices affect monthly buying and selling plans.
+
+The model distinguishes planned quantities from transactions actually completed. A buyer may be willing and able to purchase two laptops at a particular price but find only one available. A seller may wish to offer ten units but sell only four. Demand and supply describe hypothetical plans at various prices. Equilibrium identifies a price at which the aggregate plans are consistent under the model's assumptions.
+
+## 4.2 — Demand schedules and the demand curve
+
+Demand is the relationship between the price of a good and the quantity that buyers are willing and able to purchase during a specified period, other relevant factors held constant. Quantity demanded is a particular amount at one price. The distinction is important: demand refers to an entire relationship, while quantity demanded refers to a point on that relationship.
+
+Suppose a market has the following hypothetical monthly laptop demand schedule: at $100 buyers demand 100 laptops; at $150 they demand 80; at $200 they demand 60; at $250 they demand 40; and at $300 they demand 20. As price rises, quantity demanded falls. The law of demand describes this usual inverse relationship when other relevant circumstances are held fixed. Buyers may substitute alternatives, postpone purchases or decide that a higher price makes a purchase no longer affordable.
+
+A straight-line demand equation consistent with the schedule is Qd = 140 − 0.4P, where P is dollars per laptop and Qd is laptops per month. At $200, Qd = 140 − 80 = 60. At $250, Qd = 140 − 100 = 40. The demand intercept at a price of zero is 140 units, and the price at which quantity reaches zero is $350. Negative predicted quantities are not economically meaningful in this model, so we restrict the relevant domain or set demand to zero at higher prices.
+
+Economics graphs conventionally put quantity on the horizontal axis and price on the vertical axis. To graph this relationship directly, rearrange the equation: P = 350 − 2.5Qd. Its inverse-demand slope is minus 2.5 dollars per additional laptop per month in the specified linear model. The slope of the original equation is minus 0.4 laptops per month per dollar. These slopes are reciprocals, and their units differ. Chapter 5 will introduce elasticity, which measures proportional responsiveness rather than slope.
+
+Individual demand curves can be added horizontally to obtain market demand. If one household would purchase two laptops at a given price and another would purchase one, their combined demand at that price is three. Repeating the calculation across possible prices gives a market demand schedule. Adding prices rather than quantities would answer a different question. The relevant population and period must be consistent when aggregating individual demands.
+
+Willingness to pay describes the maximum amount a person would give for a particular unit under the circumstances considered. It depends on preferences and available resources. Someone may urgently need a laptop for school yet lack sufficient income to purchase it at the market price. Market demand reflects effective purchasing ability as well as desire. It is therefore not a direct measurement of the social importance of a product or of the fairness of its allocation.
+
+## 4.3 — What shifts demand?
+
+A change in a product's own price causes movement along its existing demand curve, all else equal. A change in another determinant of buyers' plans can shift the demand curve. This distinction allows us to analyze a change in market conditions without confusing the cause of the change with the resulting equilibrium price.
+
+Income is one determinant. A normal good is one whose demand increases with income, holding other relevant factors constant. An inferior good is one whose demand falls as income rises in the relevant range. These terms describe observed relationships, not judgments about quality or the people buying the products. Some consumers may switch from used equipment to new equipment as income increases; in that setting demand for particular used products could fall. For another group, rising income might increase demand for refurbished laptops because they can finally afford one.
+
+Prices of related goods also matter. Substitutes are goods that can serve similar purposes. If the price of a comparable new laptop increases, some buyers may switch to refurbished laptops, shifting their demand outward. Complements are goods that tend to be used together. If a necessary accessory becomes substantially more expensive, demand for the laptop may decrease. Whether two goods are substitutes or complements depends on the behavior and circumstances of the relevant buyers.
+
+Preferences, expectations and the number of buyers can alter demand as well. A school requiring online assignments may increase demand for computers. A prediction of a future price reduction may encourage some buyers to wait. An increase in the number of students can raise market demand even when each student's individual buying plans remain unchanged. These relationships are empirical possibilities rather than guarantees; an analyst should specify why a shift is expected.
+
+Suppose a new educational program increases laptop demand by 20 units at every price within the relevant range. The demand equation becomes Qd = 160 − 0.4P. At $200, the new demand is 80 instead of 60. This is a shift because the quantity demanded changes at an unchanged price. In the price-quantity diagram, the curve moves to the right. A subsequent increase in the market price may reduce quantity demanded along the new curve, but that movement should not be mistaken for a reversal of the initial shift.
+
+Changes in several determinants may happen simultaneously. A rise in student enrollment may increase demand, while an improvement in the quality of substitute tablets may reduce it. The net demand shift depends on their relative effects. Observing a higher quantity purchased does not automatically identify which determinant changed. Later sections will show how supply shifts can also affect price and quantity.
+
+## 4.4 — Supply schedules and productive choices
+
+Supply is the relationship between the price of a product and the quantity sellers are willing and able to offer over a specified period, holding other relevant conditions fixed. Quantity supplied is a specific amount at a particular price. A seller's willingness to supply an additional unit depends partly on the additional cost of providing it and the revenue expected from selling it.
+
+Consider the hypothetical refurbished laptop supply schedule: at $100 sellers offer 20 units per month; at $150 they offer 40; at $200 they offer 60; at $250 they offer 80; and at $300 they offer 100. A linear equation consistent with these values is Qs = −20 + 0.4P. For relevant nonnegative quantities, its inverse form is P = 50 + 2.5Qs. At a price below $50, the unmodified equation would predict negative output, which is not meaningful. Use zero supply in that range if extending the simplified model.
+
+The law of supply describes the usual positive relationship between price and quantity supplied, all else equal. Higher prices can make it worthwhile to devote resources to additional production or to obtain higher-cost inputs. A repair company might refurbish the easiest machines first. Additional units may require more expensive parts, overtime or repairs to more severely damaged equipment. A higher selling price can cover those additional costs.
+
+Supply is not the same as the physical stock of goods. A warehouse might contain 500 laptops, but the quantity offered during a particular month could be much smaller. Owners may reserve stock for contracts, future sales or repairs. Conversely, a supplier may produce additional units during the month, so the initial inventory does not define the total quantity supplied. Time and institutional commitments matter.
+
+A market supply curve aggregates individual suppliers' offered quantities at each possible price. If at $200 one seller offers 35 laptops and another offers 25, their combined supply is 60. This calculation assumes that both offers can be made simultaneously. If the suppliers compete for the same limited batch of replacement parts and that competition raises input prices, adding their separate schedules without adjustment may overstate feasible market supply.
+
+The upward-sloping supply curve is an introductory approximation. Some markets have very limited short-run capacity, making supply relatively unresponsive to price. In other settings, firms may be able to expand production at nearly constant marginal cost. The time horizon matters, because equipment and workforce decisions that are fixed this month may change over several years.
+
+## 4.5 — What shifts supply?
+
+A change in the product's own price moves sellers along a given supply curve. Changes in input prices, technology, taxes, subsidies, expectations, the number of sellers and production conditions can shift the curve. A reduction in the cost of a replacement laptop battery may allow refurbishers to offer more laptops at each price. The supply curve shifts rightward under the usual diagram convention. A rise in the cost of batteries can shift it leftward.
+
+Technological improvements can lower the resources required to produce a unit. A diagnostic tool that identifies faults faster may reduce technician time per laptop. The resulting supply shift depends on whether the tool is adopted, its cost, and which repair bottlenecks it addresses. If technicians are already waiting for parts, faster diagnosis may have little immediate effect on output.
+
+Taxes and subsidies can alter the net amount sellers receive or the costs they incur. A per-unit charge paid by a seller raises the buyer price required to generate a specified net receipt for the seller, other things equal. A per-unit subsidy can lower it. Who legally remits the tax is not necessarily who ultimately bears its economic burden. Chapter 18 will develop this distinction using tax incidence and elasticities.
+
+Suppose a new supply process increases offered quantity by 16 laptops at each price. The new supply equation is Qs = −4 + 0.4P. At $200, suppliers offer 76 rather than 60 units. The shift is rightward because more units are supplied at the same price. Equivalently, for any relevant fixed quantity, sellers require a lower price than before. This is a shift of the curve, not movement along the previous relationship.
+
+Production conditions can create temporary supply shocks. A transport interruption may delay replacement parts. An extreme weather event can reduce agricultural output. A supply shock can affect several connected markets, because the output of one industry may be an input to another. When interpreting a particular price movement, identify the affected product and the time period. A short-term shortage of an input can have different effects from a permanent reduction in its availability.
+
+## 4.6 — Solving for equilibrium
+
+In the basic competitive model, equilibrium occurs when the quantity demanded equals the quantity supplied at a common price. Use the original equations Qd = 140 − 0.4P and Qs = −20 + 0.4P. Set them equal: 140 − 0.4P = −20 + 0.4P. Add 20 and 0.4P to both sides to obtain 160 = 0.8P. Divide by 0.8 to find P = $200. Substitute into either equation: Qd = 140 − 80 = 60 and Qs = −20 + 80 = 60. Thus the equilibrium price is $200 per laptop and the equilibrium quantity is 60 laptops per month.
+
+The solution satisfies both equations and lies in their economically meaningful domains. A mathematical intersection outside the feasible domain would require reconsidering the model. For example, if a proposed solution involved negative quantity, it would not represent an ordinary market transaction. In a discrete market, the exact intersection may fall between feasible whole-unit outcomes, so the actual trading arrangement may require rationing, rounding or some variation in prices.
+
+At a price of $150, demand is 80 and supply is 40. Excess demand is 40 laptops. This is a shortage at the specified price. If sellers can raise prices and buyers can compete for the limited units, upward price pressure may arise. As the price rises along the unchanged curves, quantity demanded decreases and quantity supplied increases. At a price of $250, demand is 40 and supply is 80, so there is excess supply of 40 units. Sellers may reduce prices or production plans if they cannot sell the desired quantities.
+
+The adjustment story depends on institutions. Prices may be fixed by contracts, displayed only periodically, restricted by law or influenced by sellers with market power. Buyers may be placed on waiting lists instead of bidding prices upward. Sellers may hold unsold inventory rather than immediately discounting it. Equilibrium analysis identifies a benchmark at which plans are mutually consistent; it does not guarantee that every market reaches that benchmark instantly or smoothly.
+
+A useful check is to calculate excess demand as Qd − Qs. In the example, excess demand equals 160 − 0.8P. At $150, the value is 40; at $200 it is zero; at $250 it is minus 40. A negative excess-demand value means excess supply. This expression provides a compact way to track the direction of the imbalance at different candidate prices.
+
+## 4.7 — Comparative statics and simultaneous changes
+
+Comparative statics compares equilibria before and after a change in the determinants of a model. It does not describe the exact sequence of events between the equilibria. Suppose the new educational program increases demand to Qd = 160 − 0.4P while original supply remains Qs = −20 + 0.4P. Equating gives 180 = 0.8P, so the new price is $225. Substitution gives Q = 70. Relative to the original equilibrium, price rises by $25 and monthly quantity increases by ten laptops.
+
+The demand shift increased buyers' willingness to purchase at the original price, creating excess demand there. In the new equilibrium, higher price encourages greater supply while limiting the increase in quantity demanded. The shift itself is twenty units at each price, but equilibrium quantity rises by only ten units because price also changes. Confusing the horizontal shift with the eventual change in sales leads to incorrect predictions.
+
+Consider instead the supply improvement Qs = −4 + 0.4P with original demand. Equating yields 144 = 0.8P, so P = $180. Demand at this price is 68 units. Supply expansion lowers equilibrium price by $20 and raises equilibrium quantity by eight units. The lower price induces more buying along the original demand curve.
+
+Now suppose both changes occur at once. Demand is Qd = 160 − 0.4P and supply is Qs = −4 + 0.4P. Equating yields 164 = 0.8P, giving P = $205. Quantity is 160 − 82 = 78 units. Both shifts increase equilibrium quantity, but their effects on price oppose each other. Here the demand shift is larger than the supply shift in the relevant calculation, so the net price rises slightly.
+
+In the usual upward-supply and downward-demand model, a demand increase alone raises price and quantity. A demand decrease lowers both. A supply increase lowers price and raises quantity; a supply decrease raises price and lowers quantity. If both curves shift right, quantity rises but price is ambiguous without additional information. If demand shifts right and supply shifts left, price rises but quantity is ambiguous. These directional statements assume the conventional slopes and interior equilibrium.
+
+Observing price and quantity changes can suggest hypotheses, but does not prove which curves moved. A rise in both could reflect a demand increase with unchanged supply, or a combination of demand and supply changes. The researcher needs additional evidence about enrollment, input prices, technology or other determinants. Comparative statics is a tool for generating conditional explanations, not a substitute for causal evidence.
+
+## 4.8 — Price controls, rationing and market outcomes
+
+A price ceiling is a legal maximum price. A price floor is a legal minimum price. A ceiling below the equilibrium price is binding in the basic model because it prevents the market price from reaching the equilibrium. A floor above equilibrium is binding because it prevents the price from falling to equilibrium. Controls that do not constrain the equilibrium price are nonbinding in the simplified setting.
+
+Suppose the town caps the laptop price at $150 while the original demand and supply relationships remain unchanged. Buyers want 80 units and sellers offer 40, leaving a shortage of 40. If all offered units can be sold and no other supply source exists, actual transactions are at most 40 units. The market cannot simultaneously satisfy every buyer's desired purchases at that price. Some method of allocating the available units is needed, such as queues, eligibility rules, lotteries or seller selection.
+
+The intended objective might be affordable access for learners. A lower legal price helps those who obtain laptops at that price, but people who cannot obtain a unit may not benefit. A policy evaluation should examine who receives the available units, whether sellers reduce quality or availability, and whether other measures could address affordability. A targeted subsidy, public procurement or expansion of repair capacity may have different advantages and costs. The introductory diagram does not establish which policy is best without information about the institution and its objectives.
+
+A floor of $250 produces demand of 40 and supply of 80 in the original model. Excess supply is 40. If the town does not purchase the excess and sellers cannot sell below the floor, some of the intended output may remain unsold. A government purchase program could change the demand relationship or absorb the excess, but it would require funding and decisions about the acquired products. The basic shortage or surplus calculation assumes that no additional mechanism has already changed the curves.
+
+The distributional effects of a control can depend on market power, exemptions, enforcement and time. A rule that protects existing customers may influence new entrants differently. In a market with a dominant seller, a price regulation can have different implications from the competitive benchmark. We will revisit these qualifications in chapters on market structure and public economics. For this chapter, practice calculating the imbalance first, then identify the institutional assumptions needed to interpret its consequences.
+
+## 4.9 — Consumer surplus, producer surplus and efficiency
+
+Consumer surplus measures the difference between buyers' willingness to pay and the amount they actually pay. Producer surplus measures the difference between sellers' receipts and the minimum amount they would accept for supplying units in the model. These measures can be represented by areas between inverse demand, inverse supply and the market price. They provide one way to evaluate the gains generated by market exchange.
+
+In the linear laptop example, inverse demand is P = 350 − 2.5Q and inverse supply is P = 50 + 2.5Q. At the equilibrium Q = 60 and P = $200, consumer surplus is the triangular area with base 60 and height 350 − 200 = 150. Its value is one half times 60 times 150, or $4,500 per month. Producer surplus is a triangle with base 60 and height 200 − 50 = 150, also $4,500. Total surplus is $9,000.
+
+These calculations assume the curves represent the relevant marginal willingness to pay and marginal opportunity cost, the market is competitive, units can be treated as continuous, and there are no omitted external benefits or costs. Producer surplus is not necessarily profit. It may exclude fixed costs incurred to operate the business. Consumer surplus is expressed in money units and depends on purchasing ability; it is not a complete measure of wellbeing or fairness.
+
+Suppose only 40 units are exchanged and the units go to buyers with the highest willingness to pay while the lowest-cost sellers provide them. At Q = 40, inverse demand is $250 and inverse supply is $150, so the marginal gain from another unit is $100. The lost surplus from failing to trade units between 40 and 60 is a triangle with base 20 and height 100, equal to $1,000. Under the specified allocation assumptions, total surplus falls to $8,000.
+
+If a price ceiling leads to inefficient rationing, the loss could be greater because some units may go to buyers with lower willingness to pay rather than those with the highest. But willingness to pay may itself reflect inequality, and policymakers may have reasons to prioritize needs that market surplus does not measure. A student unable to pay a high price can have substantial educational need. The surplus framework is analytically useful precisely when its limitations are stated.
+
+In a simple competitive market without external effects, the intersection of marginal willingness to pay and marginal cost maximizes total surplus over feasible quantities. Producing less leaves mutually beneficial trades unrealized; producing more would require resources costing more than the additional buyers are willing to pay. Later chapters will explore conditions that cause this benchmark to fail, including market power, externalities, information problems and public goods.
+
+## 4.10 — Applying the model to evidence
+
+Suppose a community college wants to improve student computer access. Its staff observes that the average advertised refurbished laptop price rose from $180 to $220 during a semester, while reported monthly transactions increased from 50 to 65. A simple demand increase could explain the combination, perhaps due to more students needing laptops. But the observation does not prove this explanation. Supplier entry, changes in the quality of laptops sold, shifts in the population of buyers or changes in the way prices are recorded may also matter.
+
+The first step is to define a comparable product and measure quantities consistently. If the earlier price describes basic machines while the later average includes more powerful computers, the difference may partly reflect product composition. If transaction counts come from different sellers, comparing them may be misleading. Economic evidence depends on measurement choices, and careful documentation is part of analysis rather than an optional technical detail.
+
+Next, collect information about possible demand and supply shifts. Enrollment counts, computer requirements and access to substitute devices may help explain changes in demand. Replacement part prices, technician availability and new seller entry may help explain changes in supply. Look for the timing of changes and consider whether the proposed explanation predicts other observable outcomes. A convincing account should be consistent with more than one isolated statistic.
+
+If the college introduces a laptop voucher, it could track redemption, total acquisitions, prices, availability and student outcomes. A voucher increases purchasing power for eligible users and may increase demand. The effect on prices and quantities depends on how suppliers respond. If capacity is fixed in the short run, part of the benefit may appear in higher prices rather than expanded availability. If suppliers can expand easily, the quantity response may be larger. These are hypotheses to evaluate, not guaranteed outcomes.
+
+The college could compare eligible students with a credible comparison group or introduce the program in phases where appropriate. Researchers should address ethical and practical constraints, including the possibility that students without access face serious disadvantages. A poorly chosen comparison group can generate misleading estimates. The evaluation should distinguish participation, computer access and educational performance. An increase in voucher use does not necessarily establish that more students obtained functioning laptops or improved their learning.
+
+A good economic report states the model, defines the data, separates descriptive findings from causal claims and identifies remaining uncertainty. It also explains who gains, who may lose, and what alternatives were considered. The supply-and-demand model provides a common language for these questions. The following chapter will develop elasticity, which lets us quantify the responsiveness of buyers and sellers rather than only predict the direction of a change.
+
+## Chapter assessment
+
+### 1. Demand equation
+
+Find quantity demanded at $175 using Qd = 140 − 0.4P.
+
+**Answer:** 70 laptops.
+
+### 2. Supply equation
+
+Find quantity supplied at $175 using Qs = −20 + 0.4P.
+
+**Answer:** 50 laptops.
+
+### 3. Shortage
+
+At $175 calculate excess demand.
+
+**Answer:** 20 laptops.
+
+### 4. Equilibrium
+
+Solve Qd = 100 − 2P and Qs = 10 + P.
+
+**Answer:** P = 30, Q = 40.
+
+### 5. Demand shift
+
+If the first laptop demand equation increases by 24 at each price, find equilibrium.
+
+**Answer:** 164 − 0.4P = −20 + 0.4P; P = 230, Q = 72.
+
+### 6. Supply shift
+
+If original supply decreases by 12 at each price, find equilibrium.
+
+**Answer:** 140 − 0.4P = −32 + 0.4P; P = 215, Q = 54.
+
+### 7. Simultaneous shifts
+
+With demand up 24 and supply down 12, find equilibrium.
+
+**Answer:** 164 − 0.4P = −32 + 0.4P; P = 245, Q = 66.
+
+### 8. Movement or shift
+
+A decrease in a laptop's own price raises quantity demanded. Is this a shift?
+
+**Answer:** No. It is movement along an unchanged demand curve.
+
+### 9. Substitutes
+
+How might a rise in the price of new laptops affect refurbished laptop demand?
+
+**Answer:** It may shift demand right if the products are substitutes.
+
+### 10. Price ceiling
+
+What shortage arises with a $125 ceiling using the original model?
+
+**Answer:** Demand 90, supply 30; shortage 60.
+
+### 11. Price floor
+
+What excess supply arises at $275?
+
+**Answer:** Demand 30, supply 90; surplus 60.
+
+### 12. Surplus
+
+Calculate original equilibrium consumer surplus.
+
+**Answer:** (1/2)(60)(350 − 200) = $4,500.
+
+### 13. Deadweight loss
+
+If only 50 efficiently allocated units trade, calculate lost surplus.
+
+**Answer:** At Q=50, inverse demand 225 and inverse supply 175; loss = (1/2)(10)(50) = $250.
+
+### 14. Evidence
+
+Price and sales both rise. Can we conclude demand alone shifted?
+
+**Answer:** No. Multiple shifts or measurement changes could produce the observation.
+
+### 15. Policy analysis
+
+A price ceiling creates excess demand. Name two nonprice allocation mechanisms and one tradeoff.
+
+**Answer:** Queues or lotteries; queues consume time, lotteries may not prioritize need.
+
+### 16. Challenge
+
+A voucher program increases demand while a supplier expansion increases supply. What happens to equilibrium price and quantity?
+
+**Answer:** Quantity rises under the conventional interior model; price direction depends on relative shifts.
+
+## Glossary
+
+- **Market:** An arrangement connecting buyers and sellers for exchange.
+- **Demand:** Relationship between price and quantity buyers are willing and able to purchase.
+- **Supply:** Relationship between price and quantity sellers are willing and able to offer.
+- **Equilibrium:** Price and quantity at which planned demand equals planned supply.
+- **Shortage:** Excess demand at a specified price.
+- **Surplus:** Excess supply at a specified price, distinct from consumer or producer surplus.
+- **Normal good:** A good whose demand rises with income, other things equal.
+- **Inferior good:** A good whose demand falls with income over the relevant range.
+- **Substitutes:** Products whose demand tends to increase when the other product's price rises.
+- **Complements:** Products whose demand tends to decrease when the other product's price rises.
+- **Price ceiling:** A legal maximum price.
+- **Price floor:** A legal minimum price.
+- **Consumer surplus:** Willingness to pay minus payment, aggregated over purchased units.
+- **Producer surplus:** Receipts minus minimum acceptable amounts, aggregated over supplied units.
+- **Deadweight loss:** Reduction in total surplus relative to the specified efficient benchmark.
+- **Comparative statics:** Comparison of equilibria under different assumptions or conditions.
+
+## Further reading
+
+- [OpenStax, Principles of Economics 3e, Chapter 3: Demand and Supply](https://openstax.org/books/principles-economics-3e/pages/3-introduction-to-demand-and-supply)
+- [CORE Econ, The Economy 2.0: Microeconomics](https://books.core-econ.org/the-economy/microeconomics/index.html)
+
+Exposition word count (whitespace): 4096; assessment and glossary: 512.
