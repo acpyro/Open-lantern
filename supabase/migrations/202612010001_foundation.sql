@@ -1,0 +1,31 @@
+-- Open Lantern foundation. Apply only to a new development Supabase project.
+begin;
+create table public.departments (id text primary key, name text not null unique);
+create table public.books (id text primary key, department_id text not null references public.departments(id), title text not null, author_credit text not null, created_at timestamptz not null default now());
+create table public.editions (id text primary key, book_id text not null references public.books(id), version text not null, review_status text not null check (review_status in ('ai-assisted-draft','in-review','reviewed')), is_public boolean not null default false, license_note text not null, updated_at timestamptz not null default now(), unique(book_id,version));
+create table public.chapters (id text primary key, edition_id text not null references public.editions(id), position integer not null check(position > 0), title text not null, body text not null, learning_objectives jsonb not null default '[]'::jsonb check(jsonb_typeof(learning_objectives)='array'), unique(edition_id,position));
+create table public.sources (id text primary key, title text not null, author_credit text, url text, license_note text not null);
+create table public.chapter_sources (chapter_id text not null references public.chapters(id), source_id text not null references public.sources(id), primary key(chapter_id,source_id));
+create table public.assessments (id text primary key, chapter_id text not null references public.chapters(id), prompt text not null, answer text not null, explanation text not null);
+create table public.editorial_reviews (id bigint generated always as identity primary key, edition_id text not null references public.editions(id), notes text not null, created_at timestamptz not null default now());
+create index chapter_search_idx on public.chapters using gin(to_tsvector('english', title || ' ' || body));
+create index editions_public_book_idx on public.editions(book_id) where is_public;
+-- Deny client writes and default-deny private content. Review notes are not public.
+alter table public.departments enable row level security;
+alter table public.books enable row level security;
+alter table public.editions enable row level security;
+alter table public.chapters enable row level security;
+alter table public.sources enable row level security;
+alter table public.chapter_sources enable row level security;
+alter table public.assessments enable row level security;
+alter table public.editorial_reviews enable row level security;
+revoke all on public.departments,public.books,public.editions,public.chapters,public.sources,public.chapter_sources,public.assessments,public.editorial_reviews from anon,authenticated;
+grant select on public.departments,public.books,public.editions,public.chapters,public.sources,public.chapter_sources,public.assessments to anon,authenticated;
+create policy departments_read on public.departments for select to anon,authenticated using(true);
+create policy editions_read on public.editions for select to anon,authenticated using(is_public);
+create policy books_read on public.books for select to anon,authenticated using(exists(select 1 from public.editions e where e.book_id=books.id and e.is_public));
+create policy chapters_read on public.chapters for select to anon,authenticated using(exists(select 1 from public.editions e where e.id=chapters.edition_id and e.is_public));
+create policy chapter_sources_read on public.chapter_sources for select to anon,authenticated using(exists(select 1 from public.chapters c where c.id=chapter_sources.chapter_id));
+create policy sources_read on public.sources for select to anon,authenticated using(exists(select 1 from public.chapter_sources cs where cs.source_id=sources.id));
+create policy assessments_read on public.assessments for select to anon,authenticated using(exists(select 1 from public.chapters c where c.id=assessments.chapter_id));
+commit;
