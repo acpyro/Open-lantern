@@ -694,7 +694,7 @@ Exposition word count (whitespace): 5325; assessment and glossary: 807.
 
 # Chapter 3 — Specialization, Comparative Advantage and Exchange
 
-Draft; academic review pending. Expansion toward the 5,000-word exposition target required.
+Draft; exposition length target reached. Academic review pending.
 
 ## 3.1 — Interdependence and the division of labor
 
@@ -848,9 +848,23 @@ A policy intended to help workers adjust should be evaluated by its actual effec
 
 Comparative advantage describes a relationship between opportunity costs at a specified time and under specified conditions. It does not imply that a region should remain permanently specialized in its current activities. Investment, education, infrastructure and innovation can alter future productivity. A decision to develop new capabilities should compare expected future benefits with present resource costs and uncertainty, rather than treating current comparative advantage as an unchangeable destiny.
 
+## 3.13 — Trade contracts, reliability and the value of diversification
+
+Comparative advantage identifies the potential value of allocating production to the lower opportunity-cost producer. Realizing that value requires a workable exchange arrangement. A buyer and seller may agree on a price before production begins, but delivery, quality, payment timing and the consequences of a missed shipment can matter as much as the stated price. A contract cannot remove all uncertainty; it can clarify which party bears particular risks and specify how disputes will be resolved. In evaluating specialization, economists should therefore compare expected costs and feasible alternatives rather than treating every promised delivery as certain.
+
+Consider a fictional manufacturer requiring one thousand standardized components each month. Supplier A charges $18 per component and has a five percent probability of missing an entire monthly delivery. Supplier B charges $20 per component and has a two percent probability of missing an entire monthly delivery. Assume a missed delivery requires emergency replacement at $30 per component instead of the contracted purchase, with no additional penalty paid to the failed supplier. Assume sufficient emergency supply, equal component quality and no discounting over the month. The expected purchase cost per component from A is 0.95(18) + 0.05(30) = $18.60. From B it is 0.98(20) + 0.02(30) = $20.20. The cheaper supplier remains cheaper on an expected-cost basis under these assumptions, although neither can guarantee delivery.
+
+What if management splits the order into five hundred components from each supplier? Expected monthly expenditure is 500(18.60) + 500(20.20) = $19,400, compared with $18,600 when the entire order goes to A. Under the additional assumption that the two suppliers' failures are independent, the probability that both fail is 0.05 × 0.02 = 0.001, or one tenth of one percent. Diversification therefore reduces the probability of receiving no contracted components from five percent under A alone to 0.1 percent, but raises expected purchase expenditure by $800. The probability of at least one failure in the split arrangement is 1 − 0.95 × 0.98 = 6.9 percent; it is essential to distinguish that event from losing the entire order. A firm able to operate with half its inputs temporarily might especially value the split.
+
+If both suppliers rely on the same port, electrical system or upstream factory, their disruptions may be correlated. The independence calculation then need not apply. Similarly, minimum order requirements or differences in product specifications might make splitting infeasible. An analyst should ask about common dependencies, the severity of interruptions, inventory buffers and the cost of qualifying a second supplier. These considerations modify the economic comparison without invalidating comparative advantage: the relevant opportunity costs now include the consequences of unreliable exchange.
+
+The conclusion is not that every organization should diversify, nor that the least expensive supplier should always receive the whole order. Some institutions can tolerate modest interruptions; others provide services whose disruption imposes substantial harm. For example, a training center may be able to reschedule a workshop but a service with critical continuity requirements may place greater value on backup capacity. A decision maker must specify what outcomes matter, identify the resources sacrificed to secure reliability and examine how sensitive the recommendation is to uncertain assumptions. A sound model makes those tradeoffs visible rather than hiding them inside a single price.
+
 ## Chapter summary
 
 Comparative advantage is determined by relative opportunity costs, not absolute productivity. Efficient joint production assigns incremental tasks to lower-opportunity-cost producers when the assumptions permit. Transaction costs, adjustment costs and the distribution of gains determine whether potential benefits become realized benefits.
+
+The potential gains from specialization must be evaluated alongside the cost and reliability of completing exchanges. Diversification may reduce severe disruption risk but can raise expected costs. The recommended arrangement depends on the decision maker’s objectives and the validity of the assumed probabilities.
 
 ## Chapter assessment
 
@@ -978,6 +992,36 @@ Identify a task you perform at work or school. Describe one potential gain from 
 
 **Answer:** No; technology, skills and constraints can change.
 
+### 26. Expected purchasing cost
+
+Using the supplier example, calculate expected monthly expenditure if all 1,000 components come from Supplier B.
+
+**Answer:** 1,000 × [0.98(20) + 0.02(30)] = $20,200.
+
+### 27. Joint interruption
+
+If A and B fail independently, find the probability exactly one fails.
+
+**Answer:** 0.05(0.98) + 0.95(0.02) = 0.068, or 6.8%.
+
+### 28. Comparing expected costs
+
+How much extra expected expenditure does splitting the order involve compared with A alone?
+
+**Answer:** $19,400 − $18,600 = $800. The extra expenditure purchases a different disruption profile.
+
+### 29. Model limitations
+
+Why might two independent supplier businesses have correlated delivery failures?
+
+**Answer:** They may share infrastructure, inputs, transportation routes or exposure to the same regional disruption.
+
+### 30. Applied evaluation
+
+What additional information would you need before recommending the diversified order?
+
+**Answer:** The consequences of receiving half or none of the order, emergency availability, supplier dependencies, quality differences, and contracting costs.
+
 ## Glossary
 
 - **Absolute advantage:** Higher output per given input, or lower input per unit of output.
@@ -994,12 +1038,12 @@ Identify a task you perform at work or school. Describe one potential gain from 
 - [OpenStax, Principles of Economics 3e, Chapter 2](https://openstax.org/books/principles-economics-3e/pages/2-introduction-to-choice-in-a-world-of-scarcity)
 - [OpenStax, Chapter 33: International Trade](https://openstax.org/books/principles-economics-3e/pages/33-introduction-to-international-trade)
 
-Exposition word count (whitespace): 4751; assessment and glossary: 685.
+Exposition word count (whitespace): 5285; assessment and glossary: 825.
 
 
 # Chapter 4 — Demand, Supply and Market Equilibrium
 
-Draft; academic review pending. Expansion toward the 5,000-word exposition target required.
+Draft; exposition length target reached. Academic review pending.
 
 ## 4.1 — Markets as coordination mechanisms
 
@@ -1133,6 +1177,60 @@ The college could compare eligible students with a credible comparison group or 
 
 A good economic report states the model, defines the data, separates descriptive findings from causal claims and identifies remaining uncertainty. It also explains who gains, who may lose, and what alternatives were considered. The supply-and-demand model provides a common language for these questions. The following chapter will develop elasticity, which lets us quantify the responsiveness of buyers and sellers rather than only predict the direction of a change.
 
+## 4.11 — Building a market demand curve from individual buyers
+
+The market demand curve is constructed by adding the quantities that different buyers plan to purchase at each common price. This operation is called horizontal summation because the quantities, rather than the prices, are added on a graph with quantity on the horizontal axis. When people differ in their willingness to pay, the market curve can change slope as additional groups enter the market. A simple linear market demand equation may hide this feature.
+
+Consider a fictional market for weekly passes to a shared study space. Group A has aggregate demand Qa = max(0, 60 − 2P), and Group B has aggregate demand Qb = max(0, 40 − P). The units are passes per week and P is dollars per pass. The maximum operation prevents negative demand at prices above a group's highest willingness to pay. Group A purchases a positive quantity at prices below $30, while Group B purchases a positive quantity below $40. At a price of $20, Group A demands twenty passes and Group B demands twenty passes; market demand equals forty. At $35, Group A demands zero and Group B demands five; total demand equals five.
+
+The market curve is therefore piecewise. For prices from zero to $30, Qd = 100 − 3P. For prices between $30 and $40, Qd = 40 − P. At prices at or above $40, Qd = 0. Both positive branches give quantity ten at the $30 boundary, so the curve is continuous there despite the change in slope. If we used 100 − 3P at $35, we would predict a negative quantity, contradicting the underlying individual demand schedules. This illustrates why an equation must always be accompanied by its valid domain.
+
+Suppose market supply is Qs = 2P for nonnegative prices. On the lower-price branch, equating demand and supply gives 100 − 3P = 2P, so P = 20 and Q = 40. The solution is valid because $20 lies within the branch used to derive it. Now suppose the supply schedule changes to Qs = 0.2P. A calculation using the lower-price branch yields P = 31.25, outside that branch. The correct solution uses the upper-price demand branch: 40 − P = 0.2P. Therefore P = 100/3, approximately $33.33, and Q = 20/3, approximately 6.67 passes in the continuous approximation. Group A no longer participates at that price. Fractional quantities can be interpreted as averages across many weeks or a simplifying continuous model; if exact indivisible passes matter, a discrete market calculation is required.
+
+This example has a distributional implication. A rise in the equilibrium price does not necessarily reduce participation proportionately across buyer groups. The group with the lower maximum willingness to pay may stop purchasing entirely. Willingness to pay is influenced by income and constraints as well as preferences, so market participation alone does not reveal which group would benefit most from the service. An investigation of access should examine the underlying population rather than only buyers who remain active after the price change.
+
+## 4.12 — Discrete markets, allocation and the meaning of a clearing price
+
+Continuous supply and demand curves are convenient when a market trades many relatively small units. In a market with only a few participants, individual transactions may be indivisible and willingness to pay may be better represented by a list of reservation values. A reservation value for a buyer is the maximum amount that buyer would pay for a specified unit under the assumed circumstances. A seller's reservation value is the minimum amount that seller would accept, reflecting the relevant opportunity cost of providing the unit.
+
+Suppose four buyers each want at most one refurbished calculator. Their maximum willingness to pay is $90, $72, $55 and $35. Four sellers each offer one calculator of comparable quality, with minimum acceptable prices of $30, $48, $64 and $80. Rank buyer values from highest to lowest and seller values from lowest to highest. The first trade creates potential surplus of $90 − $30 = $60. The second creates $72 − $48 = $24. The third would create $55 − $64 = −$9, and the fourth would be even less valuable. Under the model's assumptions, the efficient number of trades is two, with maximum total surplus of $84.
+
+A common price between $55 and $64 supports the two efficient trades when the first two buyers and sellers participate and the remaining ones do not. Any price strictly inside the interval produces exactly two planned purchases and two planned sales. At a boundary, an indifferent participant may be willing either to transact or not, so the allocation rule matters. There is not a unique clearing price in this example. The continuous intersection drawn in many textbook diagrams can obscure such intervals.
+
+Choose a price of $60. Consumer surplus is ($90 − $60) + ($72 − $60) = $42. Producer surplus is ($60 − $30) + ($60 − $48) = $42. Total surplus is $84. At a price of $58, consumer surplus increases to $46 while producer surplus decreases to $38. The same two trades occur, and the total remains $84. Under the specified assumptions, moving the price within the interval redistributes the surplus without changing the efficient number of transactions.
+
+Now imagine a binding price ceiling of $40. Three buyers have willingness to pay above the ceiling, but only one seller is willing to supply at that price. The quantity traded cannot exceed one without a subsidy or a change in supply. If the available calculator goes to the buyer valuing it at $90, total surplus is $60. If it goes to the buyer valuing it at $55, total surplus is $25. Both satisfy the same controlled monetary price and the same traded quantity, yet they produce different surplus totals. Lost surplus relative to the efficient benchmark is $24 in the first case and $59 in the second.
+
+The example demonstrates that a binding ceiling creates a further allocation problem when the available quantity is smaller than the quantity demanded. A queue, lottery, eligibility rule or allocation by need could distribute the product differently. The appropriate evaluation depends on how the arrangement works and which goals are relevant. A queue may impose time costs, while a lottery may provide equal chances to eligible participants. A need-based rule may pursue an equity objective not captured by the willingness-to-pay measure. These institutional features must be included before drawing policy conclusions.
+
+The discrete calculation also supplies a way to check the geometry of continuous surplus diagrams. Rather than automatically applying a triangle formula, identify the value of each traded unit and its opportunity cost. Triangles are appropriate when the relevant inverse demand and supply segments are linear and quantity can be treated as continuous. They are approximations or incorrect when individual values form a staircase, curves are nonlinear, or the allocation does not select the highest-value uses under the stated criterion.
+
+## 4.13 — A capacity-constrained market and the distinction between prices and costs
+
+Market supply is sometimes bounded by a physical or institutional capacity limit. During a particular week, a testing center may have a fixed number of available appointments. A higher price can encourage operators to offer additional appointments only until the facility reaches its maximum feasible schedule. A linear upward-sloping supply model without an upper bound would eventually predict an impossible quantity.
+
+Suppose a fictional market for certification practice sessions has demand Qd = 180 − 3P for prices between zero and sixty dollars. The ordinary supply schedule is Qs = 20 + 2P, but the number of sessions cannot exceed eighty per week. Actual planned supply in this simplified model is min(80, 20 + 2P). The unconstrained intersection solves 180 − 3P = 20 + 2P, giving P = 32 and Q = 84. Because eighty-four exceeds capacity, that candidate is not feasible. At capacity, set demand equal to eighty: 180 − 3P = 80, so P = 100/3, approximately $33.33. The underlying upward-sloping schedule reaches eighty at P = 30; a higher price does not expand current weekly capacity.
+
+This difference matters for comparative statics. Assume demand increases to Qd = 210 − 3P while supply remains unchanged. If capacity still binds, the new clearing price solves 210 − 3P = 80, giving P = 130/3, approximately $43.33. Quantity remains eighty and price rises ten dollars. A large increase in demand can therefore produce no short-run increase in actual output when the supply constraint is binding. This does not mean that demand has failed to change, or that supply is permanently unresponsive.
+
+A firm considering expansion must distinguish the current scarcity value of a session from the incremental cost of creating capacity. The higher price may provide an incentive to expand, but a new room, instructor or equipment purchase requires resources and time. If the demand increase is temporary, investment may not recover its cost. If it is persistent, a larger capacity may become worthwhile. The current market price alone cannot establish that investment should occur; an evaluation must compare expected future net benefits with capital and operating costs.
+
+A policy that limits the maximum price at thirty dollars in the expanded-demand case generates Qd = 120 while planned supply remains eighty. The excess demand is forty sessions. If no additional capacity or demand-management mechanism is introduced, the policy cannot provide all requested sessions merely by making the posted price lower. The distinction between affordability and availability is particularly important for constrained services. Policymakers could evaluate expanded funding, targeted access, flexible scheduling or other feasible arrangements, but each has its own resource requirements and distributional consequences.
+
+## 4.14 — An evidence checklist for market analysis
+
+Suppose a researcher observes that a local service's recorded prices rose while the number of completed transactions stayed almost constant. The capacity-constrained model provides one possible explanation, but it is not the only one. Demand could be relatively inelastic. A rise in demand and a reduction in supply could offset one another's effects on traded quantity. The population measured by the researcher might also have changed. Distinguishing these explanations requires observations beyond a single pair of price and quantity values.
+
+Begin by defining the product, unit, location and period. A posted hourly rate is not the same as the effective price after discounts and fees. A reservation is not the same as a completed appointment. Monthly averages may combine services of different quality. Then identify potentially relevant demand factors such as enrollment, income, availability of alternatives and seasonal conditions, and supply factors such as staffing, equipment, input prices and operating hours. Where possible, record whether a capacity limit was actually reached and whether requests were turned away.
+
+A useful report separates the measured facts from the assumptions of its explanatory model. For example, if a facility records eighty completed sessions and forty unfulfilled requests, the counts help establish that some demand was not served under the observed arrangement. They do not establish exactly how much demand would exist at a different price, nor whether every recorded request represents a unique willing buyer. A student who makes repeated requests after unsuccessful booking attempts could appear several times in the records. Definitions and data cleaning can substantially influence conclusions.
+
+Finally, evaluate alternative explanations rather than selecting the first story consistent with the data. Evidence of full booking schedules would strengthen a capacity interpretation. Information about changes in staffing would help evaluate supply-side explanations. Surveys of unserved customers might illuminate barriers to participation, though survey responses need careful interpretation. A market model is a disciplined starting point for a research question, not a replacement for the research itself.
+
+## Chapter summary
+
+Demand and supply describe planned purchases and sales at alternative prices under specified conditions. Market equilibrium requires mutually consistent quantities, with attention to model domains, discrete units and capacity. Changes in underlying determinants shift curves; changes in the product's price move along a fixed curve. Surplus calculations depend on which transactions occur and on the opportunity costs and valuations represented by the model. When supply is constrained or price rules cause rationing, allocation institutions can influence outcomes independently of the posted price.
+
 ## Chapter assessment
 
 ### 1. Demand equation
@@ -1231,6 +1329,60 @@ A voucher program increases demand while a supplier expansion increases supply. 
 
 **Answer:** Quantity rises under the conventional interior model; price direction depends on relative shifts.
 
+### 17. Horizontal summation
+
+For group demands max(0,60 − 2P) and max(0,40 − P), find market quantity at P = 25.
+
+**Answer:** 10 + 15 = 25 passes.
+
+### 18. Demand domain
+
+Find market quantity at P = 32.
+
+**Answer:** Group A demands zero; Group B demands eight. Total is eight.
+
+### 19. Piecewise equilibrium
+
+With supply Qs = P/4, solve for the equilibrium in the study-space example.
+
+**Answer:** 40 − P = P/4 gives P = 32, Q = 8. This is on the upper-price branch.
+
+### 20. Efficient discrete trades
+
+Using the four buyers and sellers in section 4.12, find the gain from the second efficient trade.
+
+**Answer:** $72 − $48 = $24.
+
+### 21. Surplus distribution
+
+At a common price of $62 in the calculator market, calculate consumer and producer surplus.
+
+**Answer:** Consumer surplus = 28 + 10 = $38; producer surplus = 32 + 14 = $46; total $84.
+
+### 22. Rationing
+
+Under the $40 ceiling, if the sole calculator goes to the buyer valuing it at $72, find deadweight loss relative to the efficient benchmark.
+
+**Answer:** Surplus = 72 − 30 = $42; deadweight loss = 84 − 42 = $42.
+
+### 23. Capacity threshold
+
+At what price does the unconstrained supply schedule 20 + 2P reach capacity of eighty?
+
+**Answer:** P = (80 − 20)/2 = $30.
+
+### 24. Expansion
+
+With initial demand 180 − 3P and a new capacity of 100, find the equilibrium.
+
+**Answer:** The unconstrained solution P = 32, Q = 84 is now feasible.
+
+### 25. Interpreting observations
+
+Price increases while quantity remains unchanged. Why does that observation not uniquely identify a capacity constraint?
+
+**Answer:** Other demand and supply shifts, demand responsiveness and measurement differences may produce the same pattern.
+
 ## Glossary
 
 - **Market:** An arrangement connecting buyers and sellers for exchange.
@@ -1255,7 +1407,7 @@ A voucher program increases demand while a supplier expansion increases supply. 
 - [OpenStax, Principles of Economics 3e, Chapter 3: Demand and Supply](https://openstax.org/books/principles-economics-3e/pages/3-introduction-to-demand-and-supply)
 - [CORE Econ, The Economy 2.0: Microeconomics](https://books.core-econ.org/the-economy/microeconomics/index.html)
 
-Exposition word count (whitespace): 4096; assessment and glossary: 512.
+Exposition word count (whitespace): 5986; assessment and glossary: 784.
 
 
 # Chapter 5 — Elasticity and applications
