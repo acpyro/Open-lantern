@@ -18,3 +18,4 @@ jobs:
       - run: npm test
       - run: node --check reader.mjs
       - run: node smoke-live.mjs
+      - run: node --check studio.mjs
