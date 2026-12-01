@@ -508,6 +508,34 @@ An evaluator could compare different schedules by measuring unique participants,
 
 This example illustrates the main lesson of the chapter: a resource constraint is not an answer by itself. It tells us which plans are feasible. A criterion ranks those plans. Assumptions determine whether the criterion is appropriate, and evidence helps assess whether the anticipated outcomes occur. Learning to distinguish these elements is a foundation for understanding consumer behavior, production decisions and public policy.
 
+## 2.11 — Integer constraints and indivisible resources
+
+A continuous budget diagram permits fractional quantities. This is appropriate for divisible goods such as electricity measured in kilowatt-hours, but not necessarily for equipment purchases or scheduled classes. Suppose a community center has $110 to purchase workstations costing $40 each and training kits costing $25 each. Its objective is to maximize an illustrative service score of 9 per workstation and 6 per kit. Both quantities must be nonnegative integers.
+
+In the continuous relaxation, kits yield 6/25 = 0.24 score units per dollar, compared with 9/40 = 0.225 for workstations. The continuous optimum therefore buys 4.4 kits and no workstations, yielding 26.4 score units. This is an upper bound on the integer optimum because every integer solution is also feasible in the continuous model. It is not an implementable purchase plan.
+
+Enumerate the possible workstation counts. With zero workstations, four kits are affordable, yielding 24 points. With one workstation, $70 remains, allowing two kits and a score of 21. With two workstations, $30 remains, allowing one kit and a score of 24. Three workstations exceed the budget. The best integer score is 24, attained by two distinct bundles. A decision maker could use a secondary criterion, such as the need for equipment redundancy, to choose between them.
+
+The difference between the continuous upper bound and the integer optimum is 2.4 score units. This gap does not represent waste that the center can necessarily eliminate: it arises from the indivisibility of the resources. Simply rounding a continuous solution down produces a feasible bundle in this example, but rounding is not a general optimization method. Rounding upward can violate a constraint, and rounding downward can leave funds that would be better allocated to a different combination.
+
+Consider an additional $5 of funding. With a budget of $115, one workstation and three kits become feasible and yield 27 points. The integer objective increases by three even though the continuous relaxation increases by only 1.2. At other budget levels an extra dollar may produce no improvement at all. Thus a continuous shadow value cannot be interpreted as a constant realized return on each extra dollar in an integer problem.
+
+A practical approach is to specify whether decisions are divisible before selecting a mathematical technique. Small integer problems can be solved by enumeration. Larger problems involving many products, staffing shifts or equipment configurations may require integer programming. In either case, feasibility should be checked against actual purchasing rules, and the score used to rank bundles should be justified independently of the optimization. A precisely computed optimum is useful only when its constraints and objective represent the decision being made.
+
+## 2.12 — Planning with uncertain resource availability
+
+A production frontier usually describes a specified resource endowment. In practice, a planner may not know the exact number of hours available next week. Suppose a repair center expects 40 technician hours with probability 0.75 and 24 hours with probability 0.25. Each repair requires two hours. A plan promising twenty repairs is feasible in the high-capacity state but not in the low-capacity state. Expected capacity is 36 hours, yet promising eighteen repairs would still fail in one quarter of the modeled weeks.
+
+If the center must guarantee completion regardless of which of these two states occurs, it can promise at most twelve repairs. If it can notify customers and reschedule without significant harm, it might accept a larger commitment. The choice depends on the cost of unmet commitments, the value of serving additional customers and the credibility of the probabilities. Expected capacity is not equivalent to guaranteed capacity.
+
+This distinction also matters for household budgets. A worker with irregular income may need to reserve funds for essential expenses before committing to a subscription. A budget based on average monthly earnings can conceal the possibility that expenses fall due during a low-income month. Savings and flexible payment arrangements change the feasible choices across time. They do not remove the underlying uncertainty.
+
+An analyst should distinguish a plan chosen before uncertainty is resolved from adjustments made afterward. The ability to adapt is itself valuable. A center that can schedule optional repairs after staffing becomes known has more flexibility than one that must make binding promises in advance. The model should represent the timing of information as well as the amount of resources.
+
+## Chapter summary
+
+Feasible sets describe resource limits; objectives rank feasible choices. Relative prices and transformation rates quantify tradeoffs, while shadow values describe local changes in optimized outcomes. Indivisibility and uncertainty can make continuous or average-resource solutions infeasible.
+
 ## Assessment
 
 ### 1. Budget equation
@@ -612,6 +640,38 @@ With W + P ≤ 25 and 2W + P ≤ 40, maximize 18W + 11P for nonnegative quantiti
 
 **Answer:** Vertices (0,25), (15,10), (20,0) yield 275, 380 and 360. The maximum is 380 at 15 workshops and 10 practice sessions.
 
+### 18. With the $110 integer budget, can one workstation and three kits be bought?
+
+**Answer:** No; the cost is $115.
+
+### 19. Find the continuous upper bound on the service score at a $100 budget.
+
+**Answer:** 24, obtained by buying four kits.
+
+### 20. At $110, what is the integer optimum score?
+
+**Answer:** 24, attained by four kits or two workstations and one kit.
+
+### 21. Why can rounding up a continuous solution fail?
+
+**Answer:** It may violate a resource constraint.
+
+### 22. What is expected technician capacity in the uncertainty example?
+
+**Answer:** 0.75 × 40 + 0.25 × 24 = 36 hours.
+
+### 23. What is the maximum guaranteed number of repairs?
+
+**Answer:** 12, using the low-capacity state of 24 hours.
+
+### 24. What is the probability that eighteen promised repairs cannot be completed?
+
+**Answer:** 0.25 under the two-state assumptions.
+
+### 25. Why might flexible scheduling be valuable?
+
+**Answer:** It allows commitments to adapt after capacity is observed.
+
 ## Glossary
 
 - **Feasible set:** All combinations satisfying the model's constraints.
@@ -629,7 +689,7 @@ With W + P ≤ 25 and 2W + P ≤ 40, maximize 18W + 11P for nonnegative quantiti
 - [OpenStax, Principles of Economics 3e, chapter 2](https://openstax.org/books/principles-economics-3e/pages/2-introduction-to-choice-in-a-world-of-scarcity)
 - [CORE Econ, The Economy 2.0: Microeconomics](https://books.core-econ.org/the-economy/microeconomics/index.html)
 
-Exposition word count (whitespace): 4622; assessment and glossary: 636.
+Exposition word count (whitespace): 5325; assessment and glossary: 807.
 
 
 # Chapter 3 — Specialization, Comparative Advantage and Exchange
@@ -746,6 +806,52 @@ However, the workshops need to determine whether refurbished laptops and repairs
 
 An appropriate pilot might track units completed, defect rates, delivery delays, the number of learners or cyclists served, and staff time spent coordinating. If one organization serves participants with greater access barriers, counting output alone may omit an important objective. The partners should decide in advance how benefits and responsibilities will be shared and how disagreements will be resolved. The arithmetic suggests a productive opportunity. The institutional arrangement determines whether the opportunity can be realized reliably.
 
+## 3.10 — A joint frontier with three producers
+
+The two-producer example can be generalized by ordering producers according to opportunity cost. Suppose three workshops each have one day of capacity. Workshop A can produce either six tables or eighteen chairs, B can produce either four tables or eight chairs, and C can produce either two tables or ten chairs. Assume divisible output, constant individual opportunity costs, homogeneous goods and no shared bottleneck. The cost of one table is three chairs in A, two in B and five in C.
+
+Starting with all workshops producing chairs, total chair output is thirty-six. To increase table production while sacrificing as few chairs as possible, assign the first four tables to B. At four tables the economy retains twenty-eight chairs. Assign the next six tables to A. At ten tables the economy retains ten chairs. Assign the final two tables to C, reaching twelve tables and zero chairs.
+
+The combined frontier therefore has vertices (0,36), (4,28), (10,10) and (12,0), where tables are horizontal. Its slopes are −2, −3 and −5 chairs per table. The frontier becomes steeper because the next producer recruited into table production has a higher opportunity cost. The individual frontiers are straight lines, but the aggregate frontier is piecewise linear and bowed outward.
+
+At seven tables, B produces four and A produces three. The remaining chair output is 36 − 8 − 9 = 19. A plan that assigns all six of A's table capacity and one table to B sacrifices eighteen plus two chairs, leaving sixteen. Both plans are feasible, but the second is productively inefficient relative to the first because it yields three fewer chairs for the same number of tables.
+
+The ordering rule can be justified by an exchange argument. Suppose a high-cost workshop produces a table while a lower-cost workshop still has unused table capacity. Reassign a small amount of table production to the lower-cost workshop and use the freed capacity at the higher-cost workshop to produce chairs. Total tables remain unchanged while chair output increases. Repeating this reassignment until no such pair remains yields the efficient allocation under the stated assumptions.
+
+The rule is not universal. If workshops share a scarce delivery vehicle, if output requires complementary tasks performed at different sites, or if production involves large setup costs, independent opportunity-cost rankings may no longer solve the problem. A more complete model must include those constraints. The comparative advantage principle still directs attention to forgone alternatives, but calculating them may require a joint optimization rather than a simple ranking.
+
+## 3.11 — Transport costs and the feasible trading interval
+
+A favorable difference in production opportunity costs creates a potential gain from exchange, not a guarantee that exchange is worthwhile. Suppose A sacrifices two units of grain to produce one tool, while B sacrifices five units of grain. If A sells a tool to B for three units of grain, A gains one unit relative to its own production cost and B saves two units relative to making the tool itself.
+
+Now suppose shipping consumes one unit of grain per tool, paid by A. A's net receipt is the quoted price minus one. To gain strictly, A needs a quoted price above three. B still needs a price below five. The feasible interval is therefore narrower than before: strictly between three and five. At a quoted price of four, A gains one grain unit and B saves one. The combined gain is two, rather than the three available without shipping.
+
+If shipping instead costs three grain units per tool, no quoted price can provide strict gains to both parties. A needs more than five and B needs less than five. At exactly five both are indifferent in the simplified model. The production opportunity-cost difference has been entirely absorbed by transportation.
+
+This calculation illustrates why improvements in logistics can expand the range of profitable trading relationships. A better road, more reliable delivery service or standardized packaging may reduce real resources consumed in moving products. A reduction in the monetary shipping fee alone does not necessarily reduce social resource cost if it is financed by a subsidy. Analysts must distinguish the private price faced by traders from the underlying resource expenditure.
+
+Fixed transaction costs create another complication. Suppose establishing a trading relationship costs twelve grain units once, while each tool traded thereafter generates a combined net gain of two grain units before that fixed cost. Six tools exactly cover the setup cost; seven tools generate a positive combined gain of two. A single tool shipment would not justify establishing the relationship on these assumptions. Market size can therefore determine whether specialization is commercially viable even when marginal gains are positive.
+
+The distribution of gains also matters. A contract must provide enough benefit to each participant to induce agreement, unless another institutional arrangement changes the relevant incentives. A positive combined gain does not establish that every proposed division of that gain is acceptable. Negotiation, competition among alternative suppliers and contractual enforcement influence the eventual terms.
+
+## 3.12 — Adjustment costs and the timing of gains
+
+Consider a small manufacturer that can either make components internally or purchase them from a specialized supplier. Internal production costs $30 per component in avoidable resources, while purchased components cost $24 delivered. At 1,000 components per year, the annual saving is $6,000. However, changing the production arrangement requires $9,000 in one-time testing, training and reconfiguration costs.
+
+Ignoring discounting and uncertainty, the first year produces a net loss of $3,000 relative to continued internal production. After two years, cumulative savings are $12,000 and the net gain is $3,000. The simple payback period is 1.5 years. A firm expecting to discontinue the product after one year would reject the switch on these assumptions; a firm expecting several years of production might accept it.
+
+Future savings should ordinarily be discounted when comparing them with present expenditures. At an illustrative annual discount rate of ten percent, two end-of-year savings of $6,000 have present value 6000/1.1 + 6000/1.1², approximately $10,413.22. Subtracting the immediate $9,000 adjustment cost gives a positive net present value of approximately $1,413.22. The discount rate is an assumption, not a universal cost of capital.
+
+The example explains why observed production patterns may persist even when another arrangement appears cheaper at current prices. Existing equipment, skills, supplier relationships and contractual commitments can make transitions costly. Workers may also face losses of income during retraining or relocation. A long-run gain in aggregate production does not erase those short-run costs.
+
+A policy intended to help workers adjust should be evaluated by its actual effects rather than assumed to succeed. Training must match available employment opportunities; relocation assistance may not address family obligations; temporary income support may protect consumption without creating new jobs. The relevant comparison includes the costs of the policy, the distribution of benefits and the alternatives available to affected workers.
+
+Comparative advantage describes a relationship between opportunity costs at a specified time and under specified conditions. It does not imply that a region should remain permanently specialized in its current activities. Investment, education, infrastructure and innovation can alter future productivity. A decision to develop new capabilities should compare expected future benefits with present resource costs and uncertainty, rather than treating current comparative advantage as an unchangeable destiny.
+
+## Chapter summary
+
+Comparative advantage is determined by relative opportunity costs, not absolute productivity. Efficient joint production assigns incremental tasks to lower-opportunity-cost producers when the assumptions permit. Transaction costs, adjustment costs and the distribution of gains determine whether potential benefits become realized benefits.
+
 ## Chapter assessment
 
 ### 1. Absolute and comparative advantage
@@ -820,6 +926,58 @@ Identify a task you perform at work or school. Describe one potential gain from 
 
 **Answer:** Answers vary; a strong answer states the task, feasible alternative, opportunity cost and how the coordination cost could be measured.
 
+### 13. Rank the three workshops by increasing table opportunity cost.
+
+**Answer:** B (2), A (3), C (5) chairs per table.
+
+### 14. Find maximum chairs at five tables.
+
+**Answer:** 25: 36 − 8 − 3.
+
+### 15. Find maximum chairs at eleven tables.
+
+**Answer:** 5: 10 − 5.
+
+### 16. Why is the aggregate frontier steeper after four tables?
+
+**Answer:** A replaces B as the marginal table producer.
+
+### 17. If shipping costs one grain unit paid by A, what is the strict trading interval?
+
+**Answer:** More than 3 and less than 5 grain units per tool.
+
+### 18. At price four with that shipping cost, what is the combined gain?
+
+**Answer:** Two grain units.
+
+### 19. At shipping cost three, can both parties gain strictly?
+
+**Answer:** No; the entire opportunity-cost difference is absorbed.
+
+### 20. With fixed setup cost twelve and net gain two per tool, how many tools yield a strictly positive combined gain?
+
+**Answer:** At least seven.
+
+### 21. Calculate annual component outsourcing savings.
+
+**Answer:** 1,000 × ($30 − $24) = $6,000.
+
+### 22. Find the undiscounted payback period.
+
+**Answer:** $9,000/$6,000 = 1.5 years.
+
+### 23. Find net present value of two annual savings at ten percent.
+
+**Answer:** Approximately $1,413.22.
+
+### 24. Why might current specialization persist after relative costs change?
+
+**Answer:** Adjustment costs, contracts and uncertainty may delay switching.
+
+### 25. Does comparative advantage imply permanent specialization?
+
+**Answer:** No; technology, skills and constraints can change.
+
 ## Glossary
 
 - **Absolute advantage:** Higher output per given input, or lower input per unit of output.
@@ -836,7 +994,7 @@ Identify a task you perform at work or school. Describe one potential gain from 
 - [OpenStax, Principles of Economics 3e, Chapter 2](https://openstax.org/books/principles-economics-3e/pages/2-introduction-to-choice-in-a-world-of-scarcity)
 - [OpenStax, Chapter 33: International Trade](https://openstax.org/books/principles-economics-3e/pages/33-introduction-to-international-trade)
 
-Exposition word count (whitespace): 3570; assessment and glossary: 444.
+Exposition word count (whitespace): 4751; assessment and glossary: 685.
 
 
 # Chapter 4 — Demand, Supply and Market Equilibrium
