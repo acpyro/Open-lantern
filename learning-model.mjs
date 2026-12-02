@@ -1,0 +1,6 @@
+export function parseStored(raw,fallback,check){try{const value=JSON.parse(raw);return check(value)?value:fallback}catch{return fallback}}
+export function localDate(date=new Date()){const y=date.getFullYear(),m=String(date.getMonth()+1).padStart(2,'0'),d=String(date.getDate()).padStart(2,'0');return y+'-'+m+'-'+d}
+export function nextReview(card,remembered,now=Date.now()){const streak=remembered?Math.min(12,Math.max(0,Number(card.streak)||0)+1):0;const days=remembered?Math.min(90,2**(streak-1)):0;return {...card,streak,due:now+(remembered?days*86400000:600000)}}
+export function dueCards(cards,now=Date.now()){return cards.filter(c=>Number.isFinite(c.due)&&c.due<=now).sort((a,b)=>a.due-b.due)}
+export function market(demand,supply,slopeD=5,slopeS=5){if(![demand,supply,slopeD,slopeS].every(Number.isFinite)||demand<supply||supply<0||slopeD<=0||slopeS<=0)throw Error('Choose positive slopes and demand intercept at least supply intercept');const p=(demand-supply)/(slopeD+slopeS);return {price:p,quantity:demand-slopeD*p}}
+export function budget(income,priceX,priceY){if(![income,priceX,priceY].every(Number.isFinite)||income<0||priceX<=0||priceY<=0)throw Error('Income must be nonnegative and prices positive');return {maxX:income/priceX,maxY:income/priceY,opportunityCostX:priceX/priceY}}
