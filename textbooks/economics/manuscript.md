@@ -2317,6 +2317,28 @@ A practical investigation would first define a consistent output unit and record
 
 Finally, productivity growth and profitability are distinct. An organization can use fewer inputs per unit yet experience lower profit if output prices fall or if the cost of an essential input rises. It can also increase profit without improving physical productivity, for example when demand raises the price it receives. Production theory identifies the technological relationship between inputs and outputs. Cost and revenue analysis adds the prices and opportunity costs needed to evaluate financial decisions. Keeping these concepts separate prepares us for the next chapter.
 
+## 7.15 — Technical efficiency, input waste and benchmarking
+
+A production function describes attainable output, not necessarily the output observed in a particular organization. The distinction matters when managers compare plants, schools or service providers. A facility may operate below its feasible frontier because equipment is idle, materials are wasted, workers lack training, or production is poorly coordinated. Technical efficiency concerns whether a feasible improvement can be made using the available inputs and technology. It does not establish whether the organization has chosen the least expensive input combination or the socially desirable output level.
+
+Suppose two document digitization centers each use forty labor hours and twenty scanner hours per week. Center A produces 480 accepted pages and Center B produces 600 accepted pages. Assume that the pages are equally difficult, quality standards are identical, and both centers have access to the same technology. The observed performance of B establishes that 600 pages are attainable with that input bundle. A's output relative to this benchmark is 480 divided by 600, or 80 percent. Raising A's output to the benchmark would add 120 pages, a 25 percent increase relative to its current output. The two percentages answer different questions: the first measures performance relative to the benchmark; the second measures the improvement relative to current performance.
+
+The observed benchmark is not proof that 600 pages is the maximum technically possible. If another feasible method produces 750 pages with the same inputs, A's efficiency relative to that frontier is only 64 percent. Consequently, a comparison against the best observed peer can overstate absolute efficiency. The analyst should distinguish a demonstrated attainable outcome from an estimated frontier. This distinction is especially important when the sample of comparable organizations is small.
+
+An input-oriented comparison instead asks how much input use could fall while preserving output. Suppose a validated process can produce 480 accepted pages using thirty labor hours and fifteen scanner hours. Relative to A's current input bundle, both inputs could fall by one quarter. This is a feasible proportional input reduction, not necessarily the largest possible reduction. Nor does it follow from the output comparison alone: the relationship between input savings and output gains depends on the shape of the production technology. If returns to scale are not constant, the two orientations can give different efficiency measures.
+
+Now consider the economic consequences. Labor costs twenty dollars per hour and scanner time has an avoidable cost of eight dollars per hour. Current weekly resource expenditure is 960 dollars; the validated alternative costs 720 dollars. The saving is 240 dollars per week if all the relevant input reductions are genuinely avoidable. If scanner rental is prepaid and cannot be reduced this week, the immediate cash saving may instead be only 200 dollars. The technical improvement remains meaningful, but its short-run financial effect differs from the longer-run opportunity cost saving.
+
+Benchmarking requires careful measurement before interpreting differences as waste. Center A may handle damaged documents requiring manual restoration, while B scans standardized sheets. Counting raw pages would then compare different products. A defensible investigation records document condition, accepted output, rework, downtime, staffing and equipment specifications. It might stratify jobs by difficulty or run both processes on a randomized sample of similar documents. The comparison should also include error rates and worker safety; a faster process that produces unusable images is not an improvement in accepted output.
+
+Finally, technical efficiency is not a mandate to maximize utilization at all times. A center facing unpredictable urgent requests may deliberately retain spare capacity. If that reserve provides a valuable service, the relevant output includes responsiveness as well as routine pages. An analyst who excludes responsiveness can misclassify a rational operational choice as inefficiency. Production measurement must therefore begin by specifying the output, the time horizon and the constraints before recommending a change.
+
+| Process | Labor hours | Scanner hours | Accepted pages |
+| --- | --- | --- | --- |
+| Current A | 40 | 20 | 480 |
+| Observed B | 40 | 20 | 600 |
+| Validated input-saving method | 30 | 15 | 480 |
+
 ## Worked-data table
 
 | Workers | Total product | Marginal product | Average product |
@@ -2655,6 +2677,28 @@ Timing can change the analysis. If the second room has already been rented and i
 Managers can use the example to design a booking policy. Advance reservations might reveal whether demand is likely to exceed the threshold at which the second room becomes worthwhile. A flexible rental contract might allow the organization to postpone its commitment, but the flexibility may carry a fee. A waitlist could reveal unmet demand without requiring immediate expansion. Each arrangement changes either the information available at the decision date or the cost of changing capacity. Its value should be compared with its price rather than assumed to be free.
 
 This model also clarifies why break-even analysis should identify its relevant output range. The equation for the second room has a formal zero-profit solution at forty participants, but forty lies outside the range in which two rooms are required. It is not the relevant break-even threshold for choosing expansion. The appropriate comparison is between feasible alternatives: the maximum profit available with one room and the profit attainable with two rooms. A complete cost analysis checks the domain of each formula, the timing of commitments and the possibility of alternative uses of scarce capacity.
+
+## 8.15 — Economic depreciation, resale value and replacement decisions
+
+Durable assets complicate cost measurement because the purchase payment occurs at one date while productive services extend over many periods. Accounting depreciation allocates a recorded asset cost according to an accounting convention. Economic depreciation instead concerns the change in the asset's economic value over time. The two concepts may differ substantially when equipment becomes obsolete, used asset prices fluctuate or an asset's remaining productive life changes. Neither concept should be confused with the original cash payment when evaluating a decision made after that payment is irreversible.
+
+Consider a workshop that already owns a machine purchased several years ago. It can sell the machine today for 12,000 dollars, or retain it for one year and sell it for an expected 9,000 dollars at year end. Assume certainty for this example, no transaction costs and an annual opportunity cost of funds of five percent. Keeping the machine sacrifices the ability to invest the current sale proceeds. Those proceeds would grow to 12,600 dollars by year end. The year-end equivalent capital cost of keeping the machine is therefore 12,600 minus 9,000, or 3,600 dollars. This includes a 3,000 dollar decline in resale value and a 600 dollar financing opportunity cost.
+
+If the machine also requires 4,400 dollars of operating expenditure paid at year end, its total one-year economic cost is 8,000 dollars in year-end units. A rental alternative supplying exactly the same productive services costs 7,500 dollars at year end, including operation. Renting is cheaper by 500 dollars in this model. The original purchase price is irrelevant to this comparison except insofar as it affects current taxes, contractual obligations or other future consequences. The current resale opportunity, by contrast, is relevant because the decision determines whether it is realized.
+
+Present-value analysis produces the same ranking. Discounting the 8,000 dollar year-end equivalent cost gives approximately 7,619.05 dollars today. Discounting the rental gives approximately 7,142.86 dollars. The difference is approximately 476.19 dollars in present value. A common error is to compare a current payment directly with a future payment without converting them to a common date. Another is to add the entire historical purchase price to the opportunity cost of the current asset, thereby counting a cost that the present choice cannot change.
+
+The replacement decision becomes more complicated if the alternative changes output quality or productive capacity. Suppose retaining the machine permits 1,000 accepted units, while the rental permits 1,100. If the extra hundred units can be sold at an incremental net contribution of six dollars each, the rental yields an additional 600 dollars of year-end benefit beyond its 500 dollar cost advantage. The combined advantage is 1,100 dollars, provided the contribution estimate excludes costs already included in the rental comparison. If demand is limited to 1,000 units, the additional capacity may have no immediate sales value, although it could reduce delays or support future flexibility.
+
+A useful sensitivity analysis asks what resale value would reverse the decision. With operating costs of 4,400 dollars, retaining costs 17,000 dollars minus the year-end resale value. Setting this equal to the 7,500 dollar rental cost gives a threshold resale value of 9,500 dollars. Above that threshold, retaining is cheaper under the original equal-output assumptions; below it, renting is cheaper. This threshold is more informative than a single forecast when resale markets are uncertain. It tells the manager which estimate deserves further investigation.
+
+Real replacement studies should also consider maintenance risk, downtime, installation, taxes, disposal costs and the timing of payments. If the alternatives have different useful lives, a one-year comparison may be inadequate. A common planning horizon or an equivalent annual cost method can help, but only under clearly stated assumptions about replacement opportunities and discount rates. The objective is to compare the future consequences of feasible alternatives, not to defend past purchases or mechanically minimize reported accounting expense.
+
+| Year-end equivalent cost | Retain | Rent |
+| --- | --- | --- |
+| Capital opportunity cost | $3,600 | Included |
+| Operating expenditure | $4,400 | Included |
+| Total | $8,000 | $7,500 |
 
 ## Worked-data table
 
