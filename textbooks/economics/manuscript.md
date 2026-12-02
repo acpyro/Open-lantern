@@ -347,6 +347,61 @@ For the student meal-and-ride example, calculate the new budget line if income f
 
 **Answer:** 4x + 2y = 32, or y = 16 − 2x. The ride intercept falls from 20 to 16; the meal intercept rises from 5 to 8. Some bundles become feasible and others no longer are, so neither entire feasible set contains the other.
 
+### 17. Forgone earnings
+
+A student can earn $18 per hour instead of attending a three-hour class. What earnings are forgone?
+
+**Answer:** $54, assuming paid work is available during those hours.
+
+### 18. Sunk research costs
+
+A business spends $2,000 on nonrefundable research. Continuing costs $500 and generates $800. Should it continue?
+
+**Answer:** Yes, if these are the only incremental costs and benefits; the net benefit is $300.
+
+### 19. Real purchasing power
+
+Income and every price rise by 10%. What happens to the budget set?
+
+**Answer:** It is unchanged because dividing the new budget inequality by 1.10 recovers the original.
+
+### 20. Opportunity cost
+
+A factory sacrifices 12 chairs to produce six additional tables. Find the average opportunity cost.
+
+**Answer:** Two chairs per additional table.
+
+### 21. Output and welfare
+
+Does greater production necessarily improve welfare?
+
+**Answer:** No. External costs, distribution and the value of forgone alternatives matter.
+
+### 22. Correlation and causation
+
+Why does a correlation between schooling and earnings not establish causation?
+
+**Answer:** Prior skills and family resources may influence both schooling and earnings.
+
+### 23. Net benefit
+
+A project generates $15,000 in benefits and $11,000 in relevant costs. Find net benefit.
+
+**Answer:** $4,000.
+
+### 24. Individual and collective incentives
+
+Why might individually rational choices generate an undesirable collective outcome?
+
+**Answer:** Decision makers may not account for costs imposed on others.
+
+### 25. Library budget
+
+Textbooks cost $50 and computers cost $200. What is the opportunity cost of one computer?
+
+**Answer:** Four textbooks, assuming constant prices and a shared binding budget.
+
+
 ## Glossary
 
 - **Scarcity:** A situation in which resources have competing uses that cannot all be satisfied simultaneously.
@@ -2847,6 +2902,36 @@ Data on entry, exit and cost changes can help distinguish short-run from long-ru
 
 The competitive model is best understood as a benchmark against which evidence can be compared. It produces precise conditional predictions that help organize research. When those predictions fail, the next step is to examine which assumptions are inadequate and whether an alternative market structure offers a better explanation.
 
+## 9.9 — Heterogeneous firms and the allocation of production
+
+Identical firms are a useful teaching assumption, but competition does not require identical technologies. A producer near a railway terminal may have lower delivery costs than a producer farther away. Another may have more efficient machinery. If both sell an interchangeable product in a common market and cannot influence its price, both can behave as price takers despite their different costs.
+
+Suppose ten firms of type A have variable cost 4q + q² and ten firms of type B have variable cost 10q + q². Fixed costs are unavoidable in the short run. Each firm maximizes revenue less variable cost by producing where price equals marginal cost, provided positive production is worthwhile. The resulting individual supply functions are max(0, (P − 4)/2) and max(0, (P − 10)/2), respectively. At prices between four and ten dollars only type A supplies positive output. Above ten dollars both types produce.
+
+Market supply is therefore piecewise: zero below four dollars, 5P − 20 between four and ten dollars, and 10P − 70 above ten dollars. At the boundary price of ten dollars both formulas give thirty units. This continuity matters because the entry of an additional type into active production changes the slope rather than creating an arbitrary jump in output. The aggregate curve is obtained by adding quantities at a common price, not by adding prices at a common quantity.
+
+Let market demand be 330 − 10P. Equating demand with the upper supply segment gives P = 20 and market output of 130. The solution is indeed above ten dollars, so the selected segment is valid. Each A firm supplies eight units and each B firm supplies five. At these quantities both types have marginal cost of twenty dollars. The lower-cost firms produce more, but the cost of the last unit is the same across active firms.
+
+Why is this allocation important? Imagine transferring one unit of output from an A firm producing eight units to a B firm producing five. Before the transfer, their combined variable cost is 96 + 75 = 171 dollars. After the transfer, their combined variable cost is 77 + 96 = 173 dollars. The total quantity remains thirteen, but costs rise by two dollars. Equalizing marginal costs minimizes total variable cost in this convex example. For a finite transfer, the marginal costs change as output changes, so equal initial marginal costs do not imply that moving an entire unit is costless.
+
+This reasoning also clarifies the role of inactive firms. A firm with a marginal cost of the first unit above the market price should not be forced to produce merely to equalize output shares. Efficiency concerns the cost of satisfying demand, not the equal division of production among suppliers. Distributional concerns may justify separate policies, but they should not be confused with the technical cost-minimization result.
+
+An empirical analyst must distinguish a genuine cost advantage from a difference in product quality. If customers pay different prices because one product is more durable, treating the products as interchangeable may misrepresent demand. If prices differ because shipping costs are substantial, the relevant market may be regional rather than national. A useful competitive model specifies the product, location, time period and transaction conditions before estimating supply.
+
+## 9.10 — Capacity constraints and the marginal value of expansion
+
+The ability to increase production is often limited by physical capacity. A warehouse has a finite number of loading bays, a machine has a maximum operating speed, and a farm cannot instantly acquire additional irrigated acreage. These limits can bind even when the producer has no market power. A competitive firm facing a high price may wish to sell more than its existing equipment permits.
+
+Return to the chapter's firm with total cost 100 + 4q + q², but impose a maximum output of twelve units. The unconstrained optimum at a price above four dollars is (P − 4)/2. The constrained optimum is the smaller of that quantity and twelve, with zero output at prices at or below four dollars. At a price of twenty-four dollars the firm produces ten units and earns zero economic profit. At twenty-eight dollars it produces twelve units and earns forty-four dollars. At thirty-four dollars it still produces twelve units, but profit rises to 116 dollars.
+
+At the last price, marginal cost at capacity is twenty-eight dollars. The difference between price and marginal cost is six dollars. This is the local marginal value of relaxing the capacity constraint: a sufficiently small increase in feasible output increases optimized profit at approximately six dollars per additional unit of capacity. If capacity is expanded by exactly one unit, however, the variable cost of that unit is twenty-nine dollars, so the actual additional profit is five dollars. The distinction between a derivative and a finite change is useful whenever costs are nonlinear.
+
+A manager should not interpret this marginal value as an unconditional recommendation to purchase equipment. The equipment might cost more than the additional operating surplus, and the market price might decline before the investment is recovered. A capacity expansion is a long-run investment decision involving expected future cash flows, maintenance, installation time and the opportunity cost of capital. The short-run shadow value provides one input into that decision rather than a complete investment appraisal.
+
+At the industry level, simultaneous capacity limits can make supply highly inelastic over a short period. A demand increase may then raise prices substantially with little change in output. This outcome can occur even when each producer independently accepts the market price. Evidence of rising prices alone cannot distinguish capacity scarcity from strategic restriction of output. Analysts need information about utilization, inventories, costs, entry conditions and the availability of substitutes.
+
+Capacity is also time dependent. A factory might add an overtime shift next week but need a year to construct another building. Supply responsiveness therefore depends on the adjustment horizon. When comparing markets, specify whether the quantity response refers to a day, a month or several years. A policy that assumes immediate expansion may underestimate temporary price increases, while a policy that assumes permanently fixed capacity may overestimate long-run scarcity.
+
 ## Worked-data table
 
 | Price | Firm output | Revenue | Profit |
@@ -2897,6 +2982,42 @@ The competitive model is best understood as a benchmark against which evidence c
 
 **Answer:** Private marginal cost does not equal social marginal opportunity cost.
 
+### 11. Heterogeneous supply
+
+At P = 16, find each A and B firm's output.
+
+**Answer:** A produces six and B produces three.
+
+### 12. Aggregate supply
+
+Find total output at P = 16 with ten firms of each type.
+
+**Answer:** 10 × 6 + 10 × 3 = 90.
+
+### 13. Inactive producers
+
+Find total supply at P = 8.
+
+**Answer:** Each A firm produces two and B produces zero, giving twenty units.
+
+### 14. Capacity threshold
+
+At what price does the twelve-unit limit first bind?
+
+**Answer:** P = 4 + 2 × 12 = 28.
+
+### 15. Finite expansion
+
+At P = 34, find the profit gain from expanding capacity from twelve to thirteen.
+
+**Answer:** Revenue rises by 34 and variable cost by 4 + 169 − 144 = 29; profit rises by five dollars.
+
+### 16. Scarcity and market power
+
+Does a binding capacity limit prove that a firm has market power?
+
+**Answer:** No. A price taker may face a physical production constraint.
+
 ## Glossary
 
 - **Price taker:** Agent treating the market price as given.
@@ -2911,4 +3032,4 @@ The competitive model is best understood as a benchmark against which evidence c
 - [OpenStax, Principles of Economics 3e — related chapter](https://openstax.org/books/principles-economics-3e/pages/8-introduction-to-perfect-competition)
 - [CORE Econ, The Economy 2.0: Microeconomics](https://books.core-econ.org/the-economy/microeconomics/index.html)
 
-Exposition word count (whitespace): 1825; assessment and glossary: 261.
+Exposition word count (whitespace): 2829; assessment and glossary: 427.
