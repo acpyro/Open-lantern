@@ -2932,6 +2932,28 @@ At the industry level, simultaneous capacity limits can make supply highly inela
 
 Capacity is also time dependent. A factory might add an overtime shift next week but need a year to construct another building. Supply responsiveness therefore depends on the adjustment horizon. When comparing markets, specify whether the quantity response refers to a day, a month or several years. A policy that assumes immediate expansion may underestimate temporary price increases, while a policy that assumes permanently fixed capacity may overestimate long-run scarcity.
 
+## 9.11 — Production commitments and uncertain prices
+
+A price taker need not know the price at which its future output will sell. A grower chooses acreage before harvest, and a manufacturer may commit to a production run before orders arrive. The relevant decision is then based on the distribution of possible prices rather than a single observed price. The distinction between choosing output before and after uncertainty is resolved changes the economic problem even if the technology and competitive market structure remain unchanged.
+
+Suppose a producer has unavoidable fixed costs of 100 dollars and variable costs of 4q + q². Its selling price will be 12, 24 or 36 dollars with probabilities one quarter, one half and one quarter respectively. Assume the producer can sell all output at the realized price, has no influence over that price and evaluates decisions by expected monetary profit. Expected price is 24 dollars. Since output must be chosen before price is observed, expected revenue is 24q and expected profit is 24q − 100 − 4q − q². Maximizing this expression gives ten units. The resulting profits in the three states are −120, zero and 120 dollars. Expected profit is zero, but a loss is possible.
+
+Now suppose the producer can observe price before committing variable inputs, while fixed costs remain unavoidable. Optimal output is four, ten or sixteen units in the respective states. Profit becomes −84, zero or 156 dollars. Expected profit is 18 dollars. Perfect advance information combined with the ability to respond is worth 18 dollars per period relative to the original commitment. This is an upper bound on the value of imperfect information under these assumptions, not a guarantee that a forecasting subscription will pay for itself.
+
+The source of the gain is that a flexible producer avoids some expensive output in weak markets and exploits profitable opportunities in strong markets. A forecast arriving after production is irreversible cannot deliver this particular benefit. Similarly, an accurate forecast may have little value if equipment is already operating at its maximum capacity in every relevant state. Information and flexibility are complementary inputs: the usefulness of one depends on the availability of the other.
+
+Risk neutrality is an explicit assumption, not a universal description of business behavior. A small producer with limited cash reserves may be unable to survive a large loss even when expected profit is positive. Insurance, forward contracts and diversification may change the distribution of outcomes. A forward sale fixes a price for a specified quantity but can introduce obligations that become costly if actual production falls short. Comparing contracts requires considering both the selling price and the obligations attached to it.
+
+## 9.12 — Inventory and competition across time
+
+A producer holding a storable commodity faces a choice between selling now and retaining inventory for later sale. The opportunity cost of storage includes the return that could have been earned on immediate sale proceeds. Suppose a grain producer holds 1,000 units worth twenty dollars each today. Annual storage costs are eighty cents per original unit, payable at the end of the year, and the annual opportunity cost of capital is five percent. Assume no deterioration initially. Selling immediately and investing the proceeds yields 21,000 dollars after one year. Storage must yield at least that amount after paying 800 dollars in storage expenses. The break-even future price is therefore 21.80 dollars.
+
+If two percent of the grain deteriorates, only 980 units can be sold. The break-even price rises to 21,800 divided by 980, or approximately 22.24 dollars. At a future price of 23 dollars, the net proceeds are 21,740 dollars, giving an advantage of 740 dollars over immediate sale. These comparisons are made at a common future date; comparing undiscounted receipts at different dates would omit a relevant opportunity cost.
+
+Storage can shift supply between periods. If many competitive producers anticipate higher future prices, their independent decisions to retain inventory can reduce current availability and increase future availability. This response can moderate price differences across time, although storage limits, financing constraints and uncertainty prevent complete equalization. Perishable products have much less scope for this adjustment than durable commodities. A temporary supply disruption can therefore produce very different price patterns across otherwise similar markets.
+
+The existence of inventory does not establish that sellers are manipulating prices. To distinguish ordinary intertemporal allocation from strategic withholding, an analyst would need evidence about market power, storage costs, expected prices, contractual commitments and feasible alternative sales. The competitive benchmark supplies a reason why withholding some output may be individually rational even for a seller that cannot influence price.
+
 ## Worked-data table
 
 | Price | Firm output | Revenue | Profit |
@@ -3018,6 +3040,36 @@ Does a binding capacity limit prove that a firm has market power?
 
 **Answer:** No. A price taker may face a physical production constraint.
 
+### 17. Expected price
+
+Find expected price in section 9.11.
+
+**Answer:** 0.25 × 12 + 0.5 × 24 + 0.25 × 36 = 24 dollars.
+
+### 18. Committed production
+
+Find optimal output before price is observed.
+
+**Answer:** Set expected price equal to marginal cost: 24 = 4 + 2q, so q = 10.
+
+### 19. Value of flexibility
+
+Find expected profit with flexible production.
+
+**Answer:** 0.25 × (−84) + 0.5 × 0 + 0.25 × 156 = 18 dollars.
+
+### 20. Storage threshold
+
+Find the break-even future price without deterioration.
+
+**Answer:** (21,000 + 800) / 1,000 = 21.80 dollars.
+
+### 21. Storage losses
+
+Find the advantage of storage at a future price of 23 dollars with two percent deterioration.
+
+**Answer:** 980 × 23 − 800 − 21,000 = 740 dollars.
+
 ## Glossary
 
 - **Price taker:** Agent treating the market price as given.
@@ -3032,4 +3084,4 @@ Does a binding capacity limit prove that a firm has market power?
 - [OpenStax, Principles of Economics 3e — related chapter](https://openstax.org/books/principles-economics-3e/pages/8-introduction-to-perfect-competition)
 - [CORE Econ, The Economy 2.0: Microeconomics](https://books.core-econ.org/the-economy/microeconomics/index.html)
 
-Exposition word count (whitespace): 2829; assessment and glossary: 427.
+Exposition word count (whitespace): 3576; assessment and glossary: recount pending.
