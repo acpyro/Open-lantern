@@ -2998,6 +2998,38 @@ Storage can shift supply between periods. If many competitive producers anticipa
 
 The existence of inventory does not establish that sellers are manipulating prices. To distinguish ordinary intertemporal allocation from strategic withholding, an analyst would need evidence about market power, storage costs, expected prices, contractual commitments and feasible alternative sales. The competitive benchmark supplies a reason why withholding some output may be individually rational even for a seller that cannot influence price.
 
+## 9.13 — Spatial arbitrage and delivered prices
+
+A market price is meaningful only when the terms of delivery are specified. A quotation at a farm gate is not directly comparable with a quotation at a distant processing facility. Even if the physical commodity is identical, the buyer at the processing facility receives a different bundle of services: the commodity has been transported, handled and made available at a particular location. Competitive analysis must compare prices after accounting for these services.
+
+Suppose a grain merchant can purchase a standardized commodity for 42 dollars per unit in region A and sell it for 49 dollars in region B. Freight costs four dollars and inspection and handling cost 1.50 dollars per unit. The merchant's contribution before shipment-level fixed costs is 49 − 42 − 4 − 1.50 = 1.50 dollars per unit. A shipment of 200 units contributes 300 dollars. If arranging the shipment requires an additional 180 dollars that can be avoided by not shipping, the net gain is 120 dollars. The minimum shipment size for a nonnegative gain is 120 units, assuming the quoted prices and per-unit costs remain unchanged.
+
+The incentive to purchase in a low-price region and resell in a high-price region is called spatial arbitrage. When many merchants act on this incentive, their purchases increase demand in the source region and their deliveries increase supply in the destination region. The price difference may narrow, but competition does not require it to disappear. A price difference equal to the marginal transfer cost can persist without providing a profitable opportunity for additional trade.
+
+The direction of trade matters. If the cost of moving goods from A to B is 5.50 dollars and the reverse movement costs eight dollars, the no-arbitrage conditions are that the B price cannot exceed the A price by more than 5.50 dollars and the A price cannot exceed the B price by more than eight dollars, assuming unconstrained trade and no other costs. A price difference inside this interval does not justify a shipment in either direction. The interval is asymmetric because the transportation technology is asymmetric.
+
+Consider what happens when a bridge closure raises the cost of delivery from A to B. Before the closure, merchants may have been earning no economic profit on the marginal shipment. The higher freight cost makes that shipment unprofitable at the old prices. Some merchants reduce shipments, leaving more goods in A and fewer in B. Other things equal, the source price falls and the destination price rises until the remaining trade is consistent with the new costs. The size of each price change depends on local demand and supply responsiveness; it cannot be inferred from the freight change alone.
+
+An empirical investigation should use comparable grades, contract dates, delivery terms and units. A researcher who compares a wholesale price with a retail price without subtracting distribution services may mistakenly attribute the difference to market power. Conversely, a persistent price difference larger than measured transfer costs is a reason to investigate capacity limits, quality differences, contractual restrictions or barriers to entry. It is not conclusive evidence of any single explanation.
+
+The model also explains why a small local producer can be a price taker without receiving the same price as a producer elsewhere. If the destination price is effectively given and the producer must pay freight, the relevant marginal revenue is the destination price less the marginal delivery cost. Production decisions should be based on this net price rather than the headline quotation. A producer choosing between two destinations should compare the net returns and account for any limits on shipment volume or contractual commitments.
+
+## 9.14 — Discrete production and nonconvex operating costs
+
+The familiar condition that price equals marginal cost assumes that output can vary continuously and that the candidate solution is a maximum. Many actual producers operate in batches, shifts or other indivisible increments. A bakery may need to run an entire oven cycle, while a processor may need to activate a complete production line. In these settings, comparing total profit across feasible alternatives is more reliable than mechanically solving a smooth equation.
+
+Suppose a price-taking workshop can produce zero, one, two or three batches per day, with each batch containing ten units. Unavoidable daily fixed cost is 90 dollars. Variable costs at the four feasible outputs are respectively zero, 70, 160 and 300 dollars. At a market price of 11 dollars per unit, revenues are zero, 110, 220 and 330 dollars. The corresponding economic profits are −90, −50, −30 and −60 dollars. Two batches are optimal even though the firm loses money. The first batch adds 40 dollars to contribution, the second adds 20 dollars, and the third subtracts 30 dollars.
+
+The incremental costs per unit for successive batches are seven, nine and fourteen dollars. At a price between nine and fourteen dollars, the firm chooses two batches. At exactly nine dollars, one and two batches yield equal profit. At exactly fourteen dollars, two and three batches yield equal profit. At prices below seven dollars, zero production is optimal. Thus the firm's supply is a step function, and at threshold prices more than one quantity can be optimal. This is not a failure of profit maximization; it is a consequence of the feasible production set.
+
+Now introduce an avoidable startup cost of 60 dollars whenever the workshop operates. This cost is additional to the variable costs and is not incurred at zero output. At a price of 11 dollars, the best positive output remains two batches, but its profit falls to −90 dollars. Shutdown and two batches now tie. At a price of ten dollars, two batches contribute only 40 dollars before startup, so shutdown is preferable. A comparison of price with the incremental cost of the last batch alone would miss the startup decision.
+
+This distinction is important when constructing a supply curve. A cost that is fixed with respect to positive output is not necessarily unavoidable. An operating permit already paid for the day is sunk for the current decision, whereas an activation fee payable only if a line starts is avoidable. Both may look like fixed costs in an accounting table, but only the second changes the comparison between operating and shutting down. The relevant cost classification depends on the decision horizon and the available alternatives.
+
+The same principle applies to a firm considering an additional shift. The wage of a supervisor required only when the shift opens may be fixed across all positive output levels during that shift. A firm should compare the contribution of the entire additional shift with that supervisor cost, not allocate the cost arbitrarily to the final unit. If the shift is opened, subsequent output choices may depend on different marginal costs. Separating the activation decision from the conditional output decision makes the analysis transparent.
+
+At the industry level, many firms with different batch sizes and activation thresholds may generate a smoother aggregate supply curve than any individual firm. However, if firms share similar technologies and face the same activation costs, their responses may be concentrated around common price thresholds. A small price change can then produce a large change in aggregate output. Analysts should avoid assuming that a smooth fitted supply curve accurately predicts behavior near such thresholds without checking the underlying production arrangements.
+
 ## Worked-data table
 
 | Price | Firm output | Revenue | Profit |
@@ -3114,6 +3146,30 @@ Find the advantage of storage at a future price of 23 dollars with two percent d
 
 **Answer:** 980 × 23 − 800 − 21,000 = 740 dollars.
 
+### 22. Delivered price
+
+At the original regional prices, find the net gain on 200 units after the 180 dollar shipment cost.
+
+**Answer:** 200 × (49 − 42 − 5.50) − 180 = 120 dollars.
+
+### 23. Reverse trade
+
+If A costs 42 and B costs 36, is reverse trade profitable at an eight dollar transfer cost?
+
+**Answer:** No. The price difference is six dollars, less than eight.
+
+### 24. Batch production
+
+At a price of 13 dollars without startup costs, find the optimal batch count.
+
+**Answer:** Profits at zero through three batches are −90, −30, 10 and 0 dollars. Two batches maximize profit.
+
+### 25. Startup decision
+
+At a price of ten dollars with a 60 dollar startup cost, compare shutdown and two batches.
+
+**Answer:** Shutdown loses 90 dollars; two batches yield 200 − 160 − 60 − 90 = −110 dollars. Shutdown is better, and the other positive quantities also yield less.
+
 ## Glossary
 
 - **Price taker:** Agent treating the market price as given.
@@ -3128,4 +3184,4 @@ Find the advantage of storage at a future price of 23 dollars with two percent d
 - [OpenStax, Principles of Economics 3e — related chapter](https://openstax.org/books/principles-economics-3e/pages/8-introduction-to-perfect-competition)
 - [CORE Econ, The Economy 2.0: Microeconomics](https://books.core-econ.org/the-economy/microeconomics/index.html)
 
-Exposition word count (whitespace): 3576; assessment and glossary: recount pending.
+Exposition word count (whitespace): 4778; assessment and glossary: recount pending.
