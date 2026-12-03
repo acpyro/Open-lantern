@@ -1,0 +1,9 @@
+{
+  "id": "ol-stat-004",
+  "position": 4,
+  "book": "College Foundations: Introductory Statistics",
+  "reviewStatus": "ai-assisted-draft",
+  "publication": "not-authorized",
+  "importPolicy": "insert only after authorization; skip if stable ID exists; reject position conflict; never modify edition visibility",
+  "bodyFile": "ol-stat-004.md"
+}
