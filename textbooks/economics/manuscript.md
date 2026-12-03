@@ -3030,6 +3030,16 @@ The same principle applies to a firm considering an additional shift. The wage o
 
 At the industry level, many firms with different batch sizes and activation thresholds may generate a smoother aggregate supply curve than any individual firm. However, if firms share similar technologies and face the same activation costs, their responses may be concentrated around common price thresholds. A small price change can then produce a large change in aggregate output. Analysts should avoid assuming that a smooth fitted supply curve accurately predicts behavior near such thresholds without checking the underlying production arrangements.
 
+## 9.15 — Tax incidence across time horizons
+
+A competitive market can transmit a tax through prices even when the legal obligation to remit it falls entirely on sellers. To see this, return to the industry with twenty identical firms and demand Qd = 440 − 10P. Suppose a tax of six dollars applies to each unit sold. Write Pb for the price paid by buyers and Ps for the net price retained by sellers. The tax requires Pb = Ps + 6, while market clearing requires 440 − 10Pb = 10Ps − 40. Substitution gives Ps = 21, Pb = 27 and quantity 170. Each of the twenty firms produces 8.5 units, compared with ten before the tax. This is a short-run calculation with the number of firms held fixed.
+
+The government collects 6 × 170 = 1,020 dollars. Consumer surplus falls from 2,000 to 1,445 dollars, and producer surplus falls by the same amount. Total surplus, including government receipts, declines by 90 dollars. The lost gains from trade form a triangle with base thirty units and height six dollars. This welfare calculation assumes that the original market has no external costs or benefits and that collecting the tax uses no additional resources. It does not establish that the tax is undesirable when revenue finances valuable public services or when production causes environmental damage.
+
+The distinction between short-run and long-run adjustment matters here. At the net price of 21 dollars, each firm earns an economic loss of 27.75 dollars: its contribution toward fixed cost is 8.5 squared, or 72.25 dollars, against fixed cost of 100. If the tax persists and firms can exit, a constant-cost industry with free entry and exit eventually requires a net price of 24 dollars to cover minimum average total cost. The buyer price then becomes 30 dollars, and demand falls to 140 units. Fourteen identical firms producing ten units each can supply this quantity. In this particular model, buyers ultimately bear the full price increase, whereas the short-run price increase was only three dollars. The change in incidence arises from the ability of capital and other resources to leave the industry, not from a change in the legal tax obligation.
+
+This example also illustrates why a policy evaluation must identify the relevant time horizon. A survey conducted immediately after a tax takes effect may capture losses among existing businesses that do not persist after entry and exit have adjusted. Conversely, a long-run equilibrium comparison can conceal transition costs borne by workers and owners. Neither comparison alone measures the entire adjustment path.
+
 ## Worked-data table
 
 | Price | Firm output | Revenue | Profit |
@@ -3184,4 +3194,4 @@ At a price of ten dollars with a 60 dollar startup cost, compare shutdown and tw
 - [OpenStax, Principles of Economics 3e — related chapter](https://openstax.org/books/principles-economics-3e/pages/8-introduction-to-perfect-competition)
 - [CORE Econ, The Economy 2.0: Microeconomics](https://books.core-econ.org/the-economy/microeconomics/index.html)
 
-Exposition word count (whitespace): 4778; assessment and glossary: recount pending.
+Exposition word count (whitespace, excluding headings and table rows; includes inline mathematical notation): 5208; assessment and glossary: recount pending.
