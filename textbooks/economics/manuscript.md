@@ -347,6 +347,61 @@ For the student meal-and-ride example, calculate the new budget line if income f
 
 **Answer:** 4x + 2y = 32, or y = 16 − 2x. The ride intercept falls from 20 to 16; the meal intercept rises from 5 to 8. Some bundles become feasible and others no longer are, so neither entire feasible set contains the other.
 
+### 17. Forgone earnings
+
+A student can earn $18 per hour instead of attending a three-hour class. What earnings are forgone?
+
+**Answer:** $54, assuming paid work is available during those hours.
+
+### 18. Sunk research costs
+
+A business spends $2,000 on nonrefundable research. Continuing costs $500 and generates $800. Should it continue?
+
+**Answer:** Yes, if these are the only incremental costs and benefits; the net benefit is $300.
+
+### 19. Real purchasing power
+
+Income and every price rise by 10%. What happens to the budget set?
+
+**Answer:** It is unchanged because dividing the new budget inequality by 1.10 recovers the original.
+
+### 20. Opportunity cost
+
+A factory sacrifices 12 chairs to produce six additional tables. Find the average opportunity cost.
+
+**Answer:** Two chairs per additional table.
+
+### 21. Output and welfare
+
+Does greater production necessarily improve welfare?
+
+**Answer:** No. External costs, distribution and the value of forgone alternatives matter.
+
+### 22. Correlation and causation
+
+Why does a correlation between schooling and earnings not establish causation?
+
+**Answer:** Prior skills and family resources may influence both schooling and earnings.
+
+### 23. Net benefit
+
+A project generates $15,000 in benefits and $11,000 in relevant costs. Find net benefit.
+
+**Answer:** $4,000.
+
+### 24. Individual and collective incentives
+
+Why might individually rational choices generate an undesirable collective outcome?
+
+**Answer:** Decision makers may not account for costs imposed on others.
+
+### 25. Library budget
+
+Textbooks cost $50 and computers cost $200. What is the opportunity cost of one computer?
+
+**Answer:** Four textbooks, assuming constant prices and a shared binding budget.
+
+
 ## Glossary
 
 - **Scarcity:** A situation in which resources have competing uses that cannot all be satisfied simultaneously.
@@ -1412,7 +1467,7 @@ Exposition word count (whitespace): 5986; assessment and glossary: 784.
 
 # Chapter 5 — Elasticity and applications
 
-Draft — expansion required toward 5,000 exposition words; academic review pending.
+Draft — exposition length target reached; academic review pending.
 
 ## 5.1 — Measuring responsiveness
 
@@ -1504,6 +1559,88 @@ A demand estimate should specify the population and time period. A price respons
 
 Finally, the policy objective matters. An institution may wish to maximize learning, reduce barriers or recover part of its costs. An elasticity estimate is useful for predicting participation and revenue, but it cannot by itself determine which objective should take precedence. The analyst should communicate the likely consequences of different pricing policies and clearly identify unresolved uncertainties.
 
+## 5.10 — Elasticity, tax changes and nonlinear demand
+
+The local incidence formula introduced earlier is useful for small changes, but a tax that substantially alters the equilibrium can move buyers and sellers into regions with different elasticities. Consider a market with inverse demand P = 100 − Q and inverse supply P = Q²/100, where Q is measured in units per week. The initial equilibrium satisfies Q² + 100Q − 10,000 = 0. The positive root is approximately 61.80, giving a price of $38.20. A tax of $20 per unit requires the buyer price to exceed the seller price by twenty dollars. The new equation is Q² + 100Q − 8,000 = 0, giving Q approximately 52.47. Buyers pay approximately $47.53, while sellers receive approximately $27.53. The buyer price rises by $9.33 and the seller price falls by $10.67. These amounts sum to the tax, apart from rounding.
+
+The demand derivative with respect to price is −1. The supply derivative with respect to price is 50/Q at positive quantities. At the original equilibrium, the magnitude of demand elasticity is approximately 0.618 and supply elasticity is approximately 0.5. The local buyer incidence share is therefore approximately 0.447. Multiplying by twenty predicts a buyer price increase of about $8.94, which is close to but not identical to the exact increase. The difference is not a contradiction: the local formula uses derivatives at the original equilibrium, whereas the exact calculation allows the marginal slopes and price-to-quantity ratios to change.
+
+The loss of surplus in this example cannot be computed exactly using the familiar triangle formula because the supply curve is curved. Under the assumptions of no externalities and competitive exchange, the lost surplus is the integral of 100 − Q − Q²/100 between the taxed and untaxed quantities. Its antiderivative is 100Q − Q²/2 − Q³/300. Evaluating this expression at the two quantities gives approximately $94.7. A triangle approximation using half the tax times the quantity reduction gives approximately $93.3. The approximation is reasonably close here, but its accuracy depends on curvature and the size of the change.
+
+Tax revenue, by contrast, is simply twenty times the taxed quantity, approximately $1,049.39. The revenue is not the same as deadweight loss. It represents a transfer to the government before administrative costs and the consequences of spending are considered. If the government uses the funds to provide valuable services, a complete welfare analysis must consider those benefits separately. If the taxed activity imposes an external cost, the reduction in transactions may itself generate a social benefit. The competitive benchmark used here does not incorporate that effect.
+
+A practical analyst should distinguish the incidence on the marginal transaction from the burden experienced by particular households. A consumer who stops buying because of the tax does not pay the tax on a purchase, but may lose the benefit of consuming the product. A seller that exits may lose opportunities not represented by the change in the price of continuing transactions. A distributional study should therefore consider participation, expenditure, producer income and the alternatives available to affected groups, rather than simply assigning the entire burden according to the legal obligation to remit the tax.
+
+The same caution applies to subsidies. A subsidy creates a wedge in the opposite direction, and the relative responsiveness of buyers and sellers helps determine how the benefit is distributed. A subsidy intended to make training affordable may partly increase the price received by providers when capacity is limited. If the subsidy is restricted to eligible students, the market may no longer be adequately represented by a single demand curve facing one common effective price. The analyst must distinguish eligible and ineligible buyers and specify whether providers can charge different prices. Elasticity is a tool for analyzing these institutional arrangements, not a substitute for describing them.
+
+## 5.11 — Elasticity of a constant-elasticity demand function
+
+A linear demand curve is not the only useful representation of consumer responsiveness. Consider a fictional subscription service with demand Q = 400/P² for positive prices in a range where the model is appropriate. Doubling price divides quantity by four. The derivative is −800/P³, and multiplying by P/Q gives −2 at every positive price. This is an example of a constant-elasticity demand function. More generally Q = AP^e, with A positive, has point elasticity e. Taking logarithms gives ln Q = ln A + e ln P. This relationship is particularly useful when estimating demand because the coefficient on log price can be interpreted as elasticity under the model's assumptions.
+
+The distinction between a constant point elasticity and an ordinary percentage prediction matters for large changes. Starting at P = 10, quantity is four hundred divided by one hundred, or four. At P = 12, quantity is approximately 2.778. Quantity falls about 30.56 percent, not forty percent. Multiplying the twenty percent price change by −2 gives a first-order approximation, not an exact prediction. The exact ratio is (12/10)^−2. In logarithms, the relationship is exact: ln(Qnew/Qold) = −2 ln(12/10). A student should choose the appropriate calculation based on the magnitude of the change and the functional form being assumed.
+
+This demand specification also illustrates the danger of extrapolation. As price approaches zero, predicted quantity becomes arbitrarily large. A real subscription service has a finite population of potential users, and even a free service can face time constraints and limited interest. The formula may fit a restricted range without being credible outside it. Likewise, at very high prices, predicted demand approaches zero but never reaches it. For a small population buying indivisible subscriptions, that implication is not literally realistic. Models should be evaluated within the domain supported by evidence, not treated as universal descriptions merely because their mathematics is convenient.
+
+## 5.12 — Elasticity estimates and confounding
+
+Imagine a retailer observing weekly sales and prices over a year. A simple regression of log sales on log price may produce a positive coefficient even when consumers generally purchase less at higher prices, holding other determinants fixed. This can happen if managers increase prices during weeks when demand is unusually strong. The price is then partly a response to demand conditions rather than an independent cause of changes in purchases. The estimated coefficient combines multiple influences.
+
+A credible research design seeks price variation that is independent of unobserved demand shifts, or explicitly models the joint determination of prices and quantities. For example, a randomly assigned discount among otherwise comparable eligible customers can help isolate a price response, provided that assignment is genuinely random, customers cannot easily transfer offers, and the analysis accounts for the population exposed to the experiment. Such a study should respect privacy, applicable rules and fair treatment. Its result may describe the response to a temporary discount rather than a permanent price change.
+
+Suppose two randomly assigned groups each contain 1,000 potential customers. At a price of $20, 200 customers purchase a pass; at $18, 240 purchase. The midpoint quantity change is 40/220 and the midpoint price change is −2/19, giving an estimated arc elasticity of approximately −1.727. Sampling uncertainty remains even with random assignment. If the groups had different numbers of eligible customers, comparing raw purchase counts would be misleading; the appropriate comparison would use purchase rates or a model accounting for exposure. The analyst must also distinguish a purchase probability from the quantity purchased by each buyer. A discount might induce new customers to enter, existing customers to buy more, or both.
+
+An estimate is not a permanent property of the product. It describes a population, price interval, period and institutional setting. A college considering a permanent reduction in course-material prices should not automatically apply an estimate obtained during a one-day promotional event. Students may postpone purchases until a discount becomes available, and a temporary promotion can shift the timing of sales rather than increase total consumption over the semester. Measuring purchases over an appropriate follow-up period helps distinguish these possibilities.
+
+## 5.13 — Elasticity of demand for a firm versus a market
+
+A market elasticity measures the response of total demand for a defined product category to a change in its price. A firm's own-price elasticity measures the response to the price of that firm's product, given the assumptions about competitors and other determinants. These quantities can differ sharply. If one of several nearby printing shops raises its price while the others do not, customers may switch shops without reducing their total purchases of printed materials very much. The loss experienced by one shop may be large even though total printing demand is relatively insensitive to a common price increase.
+
+To see the distinction numerically, consider two fictional providers of an identical service. Their demand equations, over a local range in which both quantities are positive, are Qa = 120 − 5Pa + 3Pb and Qb = 120 − 5Pb + 3Pa. At a common price of twenty dollars, each sells eighty units. If A raises its price to twenty-one while B keeps its price at twenty, A sells seventy-five and B sells eighty-three. Market quantity falls from 160 to 158, although A loses five sales. A's initial point own-price elasticity is −5(20/80) = −1.25, and B's cross-price elasticity with respect to A's price is 3(20/80) = 0.75.
+
+Now suppose both providers raise their prices together to twenty-one. Each sells seventy-eight units and market quantity is 156. When prices move together, the common-price market demand function is Q = 240 − 4P. Its point elasticity at twenty dollars is −4(20/160) = −0.5. The same underlying demand system produces a different measured elasticity depending on the question being asked. A firm's own elasticity holds the rival price fixed, whereas the market-wide calculation changes both prices.
+
+The equations are teaching assumptions, not a claim about a real business or a prediction about what competing firms will do. A firm contemplating a change may anticipate a competitor's response, in which case the relevant forecast incorporates that response. In a market with differentiated products, cross-price effects may vary across competitors. In a market with limited capacity, customers who attempt to switch may be unable to obtain service. Demand elasticity therefore depends on market definition, the variables held constant and the period of adjustment.
+
+The example also explains why estimating the demand for an individual provider does not necessarily identify the social consequences of a tax applied to the entire industry. A substantial share of the response to a unilateral price change may consist of transfers between sellers rather than reductions in overall consumption. The analyst should establish whether the policy or business decision changes one price, a group of related prices, or the entire price index relevant to consumers.
+
+## 5.14 — Expenditure shares and the aggregation of income responses
+
+Income elasticity provides a useful way to examine how a household's expenditure pattern changes as its resources expand. Consider a household that divides an initial monthly budget of $2,000 among housing, food, transportation and other purchases. Suppose these categories account for $900, $500, $300 and $300 respectively. The initial expenditure shares are 0.45, 0.25, 0.15 and 0.15. These shares describe the household at one income level; they need not remain constant.
+
+Assume prices are fixed, all additional income is spent across the categories, and the local income elasticities of category quantities are 0.6 for housing, 0.8 for food and 1.2 for transportation. For the accounting identity to hold locally, the expenditure-share-weighted average of all income elasticities must equal one. This follows from differentiating the budget identity: the sum of each price multiplied by the derivative of its quantity with respect to income equals one. Multiplying and dividing each term by the corresponding quantity and income expresses that sum as the weighted average of elasticities.
+
+The contributions of the first three categories are 0.45(0.6) = 0.27, 0.25(0.8) = 0.20 and 0.15(1.2) = 0.18. Their sum is 0.65. The remaining category must contribute 0.35, giving an implied elasticity of 0.35/0.15, approximately 2.333. This is not a separately estimated fact; it follows from the other assumptions. If the household also saves some income, saving must be represented in the accounting system, or the weighted average of consumption elasticities alone need not equal one.
+
+For an illustrative one percent income increase of twenty dollars, the first-order expenditure increases predicted by these elasticities are $5.40 for housing, $4 for food, $3.60 for transportation and $7 for other purchases. They sum to twenty dollars. The housing budget rises in dollars but its share of total expenditure falls because housing expenditure rises less proportionately than income. The other category's share rises because its local response exceeds one. A falling expenditure share does not necessarily imply falling consumption.
+
+These distinctions are important in interpreting household survey data. Comparing high-income and low-income households at one date may reveal differences in expenditure shares, but those differences are not automatically the effect of giving a particular household more income. Household size, age, location, access to public services and prices may also vary. Researchers may estimate responses using panel data, credible income shocks or other designs that account for relevant differences. The simple adding-up condition is a useful consistency check, not a substitute for identifying causal responses.
+
+## 5.15 — Forecasting with elasticity: uncertainty, nonlinear changes and decision thresholds
+
+A decision maker rarely knows the exact elasticity of demand. Suppose a training provider currently sells two hundred registrations at a price of $40. It is considering increasing the price by ten percent to $44. A plausible demand scenario assumes constant elasticity over this limited interval, with magnitude between 0.5 and 1.5. Under that functional form, the new quantity equals 200 multiplied by (44/40) raised to the negative elasticity magnitude. At magnitude 0.5, predicted sales are approximately 190.69; at magnitude 1, they are approximately 181.82; at magnitude 1.5, they are approximately 173.36.
+
+The original revenue is $8,000. Multiplying the predicted quantities by $44 produces approximately $8,390.47, $8,000 and $7,627.70 respectively. Rather than presenting a single precise forecast, a sensitivity table displays how the conclusion depends on uncertain demand. Under these assumptions the revenue-maximizing direction of a small price change depends on whether the elasticity magnitude is below or above one. The proposed increase is not reliably revenue improving across the plausible range.
+
+If the provider incurs an avoidable cost of $12 per registration, the relevant contribution before unchanged fixed costs is (P − 12)Q. Initially it is $5,600. At the new price of $44, the three contribution forecasts are approximately $6,102, $5,818 and $5,547. In the most elastic scenario the price increase reduces contribution slightly, even though the higher contribution per registration compensates for much of the revenue loss. The provider must also consider any effect on retention, accessibility and its organizational objectives. The most profitable choice need not maximize participation.
+
+A useful calculation identifies the minimum quantity required for the proposed change to improve contribution. At the new price, each registration contributes $32. Dividing the initial contribution of $5,600 by $32 gives 175 registrations. Selling more than 175 improves contribution; selling fewer reduces it. With indivisible registrations, at least 176 are required for strict improvement. This threshold is easier to communicate to staff than a complicated elasticity model, and observed outcomes can later be compared with it.
+
+For a constant-elasticity demand specification, the equality threshold solves 200(1.1)^(-e) = 175, where e is the absolute elasticity. Taking natural logarithms gives e = −ln(175/200)/ln(1.1), approximately 1.401. A magnitude lower than that threshold favors the proposed price increase in the simplified contribution calculation; a larger magnitude does not. This cutoff depends on the stated price change and variable cost. It should be recalculated if those inputs change.
+
+A sensitivity analysis should not be confused with a confidence interval. A scenario range reflects chosen assumptions about plausible parameters. A statistical confidence interval follows from a specified sampling model and estimation procedure. Neither automatically captures every uncertainty, especially when competitors, capacity or product quality change. Reporting the assumptions alongside the numbers helps prevent a decision from being mistaken for a guaranteed prediction.
+
+A responsible pricing study might define a limited pilot, monitor registration rates and learning access, record cancellations and refunds, and compare the results with a suitable baseline. If the institution serves learners with constrained budgets, it could evaluate fee waivers or targeted support in addition to a uniform price change. Economic analysis clarifies the tradeoffs; the choice of which objectives to prioritize remains an institutional decision.
+
+## 5.16 — Measuring price responsiveness when quantity is not observed directly
+
+Some markets provide information on bookings, website visits or sales revenue rather than the quantity actually consumed. These proxies can produce misleading elasticity estimates. Suppose a subscription service records one thousand paid memberships at $10 and later records nine hundred at $12. The relevant price and quantity calculation can describe membership demand, but it cannot by itself measure demand for hours of use. If members who remain use the service more intensively, total hours consumed may decline by a smaller percentage or even rise.
+
+A similar issue arises when one product is offered in differently sized packages. Comparing the number of packages purchased without adjusting for package size can make a change in quantities look larger or smaller than the change in physical consumption. A researcher must choose a consistent unit and account for meaningful quality changes. Measuring demand for a service that bundles several benefits is particularly difficult when the composition of the bundle changes alongside its price.
+
+Distinguish an extensive margin, such as whether a person purchases at all, from an intensive margin, such as how much a purchasing person uses. A tuition support program could affect the number of students who enroll as well as the number of courses each enrolled student takes. If total course registrations rise, the analyst can decompose the change into participation and average course load among participants. This decomposition describes how the aggregate changed, but does not automatically establish which underlying mechanism caused it.
+
+A clear research report states its outcome measure, population, price definition and comparison method before giving an elasticity estimate. It explains whether the estimate describes a short-run change, a long-run adjustment, or a purely hypothetical model. These practices are essential when transferring numerical estimates between markets. A precise number attached to an unsuitable outcome definition is less useful than a carefully qualified estimate attached to the right question.
+
 ## Worked-data table
 
 | Price | Quantity | Revenue | Point elasticity |
@@ -1511,6 +1648,10 @@ Finally, the policy objective matters. An institution may wish to maximize learn
 | 20 | 160 | 3200 | −0.5 |
 | 30 | 120 | 3600 | −1 |
 | 40 | 80 | 3200 | −2 |
+
+## Chapter summary
+
+Elasticity measures proportional responsiveness conditional on the model and variables held fixed. Midpoint and point measures answer different questions; slope is not elasticity. Revenue, profit, tax incidence, and expenditure shares can be analyzed using elasticities, but uncertainty, market definition and outcome measurement determine how much confidence to place in an application. Distinguish firm-specific demand from market demand, and use scenario analysis rather than treating an estimated response as certain.
 
 ## Assessment and solutions
 
@@ -1554,6 +1695,96 @@ Finally, the policy objective matters. An institution may wish to maximize learn
 
 **Answer:** Other determinants of demand or supply may have changed concurrently.
 
+### 11. Nonlinear incidence
+
+Why does the local incidence formula differ from the exact result for a large tax?
+
+**Answer:** The slopes and elasticities change as equilibrium moves.
+
+### 12. Tax revenue
+
+Calculate revenue if a $20 tax reduces quantity to 52.47.
+
+**Answer:** Approximately $1,049.40.
+
+### 13. Welfare geometry
+
+Why is the triangle formula only approximate in this example?
+
+**Answer:** Inverse supply is nonlinear. Exact lost surplus is the integral of the marginal surplus over the lost trades.
+
+### 14. Constant elasticity
+
+Find point elasticity for Q = 900/P³.
+
+**Answer:** −3.
+
+### 15. Exact change
+
+For Q = 400/P², what fraction of initial demand remains when price doubles?
+
+**Answer:** One quarter.
+
+### 16. Experimental demand
+
+Why compare purchase rates when experimental groups differ in size?
+
+**Answer:** Raw counts confound group size with purchasing behavior.
+
+### 17. Confounding
+
+Why might high prices and high sales occur together?
+
+**Answer:** A positive demand shock can increase both, even with downward-sloping demand.
+
+### 18. Firm elasticity
+
+Find A's own-price elasticity at Pa = Pb = 20.
+
+**Answer:** −5(20/80) = −1.25.
+
+### 19. Market elasticity
+
+With both prices rising together, find initial market elasticity.
+
+**Answer:** −4(20/160) = −0.5.
+
+### 20. Cross-price response
+
+If A raises price by $2 and B holds its price fixed, what is B's predicted quantity change?
+
+**Answer:** +6 units, under the local linear model.
+
+### 21. Adding-up restriction
+
+A household spends 60% on X and 40% on Y, all income spent, with income elasticity of X equal to 0.8. Find Y's implied elasticity.
+
+**Answer:** (1 − 0.6 × 0.8)/0.4 = 1.3.
+
+### 22. Expenditure shares
+
+Can expenditure rise while its budget share falls?
+
+**Answer:** Yes. With fixed prices, a positive income elasticity below one implies expenditure rises less proportionately than income.
+
+### 23. Contribution threshold
+
+At price $44 and variable cost $12, how many whole registrations strictly exceed initial contribution of $5,600?
+
+**Answer:** 176, because 175 yields equality.
+
+### 24. Sensitivity analysis
+
+Does choosing a plausible elasticity range create a statistical confidence interval?
+
+**Answer:** No. A confidence interval requires an estimation procedure and a sampling model.
+
+### 25. Quantity definition
+
+Why might elasticity estimated using subscriptions differ from elasticity using hours consumed?
+
+**Answer:** The number of subscribers and average usage per subscriber can respond differently to price.
+
 ## Glossary
 
 - **Elasticity:** A ratio of proportional changes.
@@ -1568,12 +1799,12 @@ Finally, the policy objective matters. An institution may wish to maximize learn
 - [OpenStax, Principles of Economics 3e — related chapter](https://openstax.org/books/principles-economics-3e/pages/5-introduction-to-elasticity)
 - [CORE Econ, The Economy 2.0: Microeconomics](https://books.core-econ.org/the-economy/microeconomics/index.html)
 
-Exposition word count (whitespace): 2322; assessment and glossary: 236.
+Exposition word count (whitespace): 5293; assessment and glossary: 582.
 
 
 # Chapter 6 — Consumer choice and behavior
 
-Draft — expansion required toward 5,000 exposition words; academic review pending.
+Draft — exposition length target reached; academic review pending.
 
 ## 6.1 — Preferences, resources and choice
 
@@ -1665,6 +1896,98 @@ A discounted transit pass could alter this choice by reducing the cost of requir
 
 This example shows why consumer choice models must describe realistic feasible sets. A mathematically correct optimization performed over the wrong set can produce a recommendation that a person cannot implement. Consumer theory is most useful when the analyst makes assumptions explicit, incorporates relevant constraints and tests predictions against observations.
 
+## 6.10 — Time constraints and the shadow value of flexibility
+
+Consumer choice models often begin with a monetary budget, but many important decisions involve several constraints simultaneously. A student may have sufficient money to pay for a course yet lack the time required to attend. A worker may have enough free time to prepare meals but lack access to suitable kitchen facilities. A feasible bundle must satisfy all relevant restrictions, not merely the one that is easiest to measure.
+
+Consider a fictional learner choosing hours of supervised practice, x, and hours of independent study, y. Each supervised hour costs $12, while each independent hour requires $3 of materials and other expenses. The learner has a weekly study budget of $72 and ten hours available. The feasible set is defined by 12x + 3y ≤ 72, x + y ≤ 10, and nonnegative quantities. Assume divisible hours and preferences represented by U = xy. Without the time constraint, the monetary-budget optimum spends half the money on each activity, choosing x = 3 and y = 12. This bundle requires fifteen hours and is infeasible.
+
+Without the monetary constraint, the time-only optimum is x = y = 5. Its expenditure is $75, which exceeds the budget. Neither individual constraint can be ignored. Their intersection satisfies 4x + y = 24 and x + y = 10. Subtracting gives 3x = 14, so x = 14/3 and y = 16/3. The resulting utility is 224/9, approximately 24.89. To verify that this is the optimum, consider the upper boundary of the feasible set. For x between zero and 14/3, the time constraint is tighter and utility along that boundary is x(10 − x), which rises throughout this interval. For x between 14/3 and six, the monetary constraint is tighter and utility is x(24 − 4x), which falls throughout this interval. Thus the intersection is the maximum.
+
+The result illustrates a corner in the feasible boundary even though both goods are consumed in positive quantities. The usual single-budget tangency rule does not characterize this solution. The learner would like to relax both restrictions. In a differentiable optimization model, the shadow value of a constraint measures the marginal improvement in the objective attainable by relaxing its limit, holding the other constraints fixed. For this example, let the money budget be B and available time be T. Near the stated solution, both constraints bind, giving x = (B − 3T)/9 and y = (12T − B)/9. Differentiating their product with respect to B at B = 72 and T = 10 gives (y − x)/9 = 2/27. Differentiating with respect to T gives (4x − y)/3 = 40/9. More explicitly, dx/dT = −1/3 and dy/dT = 4/3, so dU/dT = −y/3 + 4x/3.
+
+These values are expressed in the units of the selected utility representation, not directly in dollars or measured happiness. Their ratio, however, describes a local tradeoff between the two resource limits for this representation: an additional hour has the same first-order utility effect as approximately sixty additional dollars of budget at the initial optimum. That figure is not a wage estimate and should not be applied to large changes. If the budget increases sufficiently, the monetary constraint becomes slack and its shadow value falls to zero. The local tradeoff then changes.
+
+Suppose the institution offers a $6 materials grant, increasing the effective budget to $78 without changing available time. The time-only optimum of five hours of each activity costs $75 and is now feasible. Utility rises to 25, and the remaining three dollars need not be spent. A different intervention might provide more flexible scheduling, increasing available time while keeping the budget fixed. These policies relax different constraints, and their effectiveness depends on which restriction is binding for the learner. A student with very limited income may benefit substantially from a grant, whereas a student with adequate income but rigid work hours may benefit more from asynchronous access.
+
+In applied work, the relevant feasible set may also include minimum sleep, transportation requirements, caregiving responsibilities and course prerequisites. Such constraints should not be treated as freely adjustable preferences when they are genuine obligations. An educational policy that increases the number of nominally available courses does not necessarily increase the number a student can actually attend. Consumer theory becomes more informative when it represents the practical conditions under which choices are made.
+
+## 6.11 — Intertemporal choice and the price of future consumption
+
+Consumer choice extends beyond purchases made today. A household deciding whether to save part of its earnings trades present consumption for future consumption. A simple two-period model makes that tradeoff explicit. Let current income be Y1, future income Y2, current consumption C1, future consumption C2, and the interest rate r. If borrowing and lending are available at the same rate, with no default or other constraints, the present-value budget is C1 + C2/(1+r) = Y1 + Y2/(1+r). All quantities are measured in comparable real purchasing-power units if r is a real interest rate.
+
+Suppose current income is $1,000, future income is $1,100, and the real interest rate is ten percent. Present-value resources equal $2,000. A household that consumes $800 now saves $200, which becomes $220 next period, allowing future consumption of $1,320. A household that consumes $1,200 now borrows $200 and repays $220 next period, leaving $880 for future consumption. Both bundles satisfy the same present-value constraint. The slope of the budget line with current consumption on the horizontal axis is −1.1: an additional dollar of current consumption sacrifices $1.10 of future consumption.
+
+Assume utility is ln C1 + ln C2, with both consumptions positive. At an interior optimum, the ratio of marginal utilities is C2/C1 = 1.1. Combining this condition with the budget gives C1 = $1,000 and C2 = $1,100. The household neither borrows nor saves in this particular example. If current income instead falls to $800 while future income rises to $1,320, present-value resources remain $2,000. The unconstrained optimal bundle remains the same, but implementing it now requires borrowing $200. A prohibition on borrowing would make that bundle infeasible. The household would choose C1 = $800 and C2 = $1,320 under the specified preferences.
+
+This example explains why access to credit can affect consumption even when two households have identical lifetime resources. A household facing a borrowing constraint cannot necessarily move future income into the present. Actual borrowing rates may exceed saving rates, creating a kink in the budget line at the no-borrowing, no-saving bundle. Income uncertainty, repayment risk, fees and minimum consumption requirements also matter. A model assuming unlimited borrowing at a common interest rate should not be interpreted as financial advice or as a description of every household's opportunities.
+
+## 6.12 — Revealed preference and the limits of observed choices
+
+Economists often cannot directly observe a consumer's preference ranking. Revealed preference analysis asks what can be inferred from choices made under known constraints. If a consumer chooses bundle A when bundle B is also affordable, then under stable preferences and utility-maximizing choice, A is revealed at least as preferred as B. The inference depends on knowing that B was genuinely available. Observing a person purchase a low-cost product does not establish that the person prefers it to an unaffordable alternative.
+
+Consider two goods, books and meals. In the first observation, prices are $10 per book and $5 per meal, and the consumer has $40. The consumer chooses A = (2,4), which costs $40. Bundle B = (1,5) would cost $35 and is strictly affordable. In a second observation, prices are $5 per book and $10 per meal, and income is $55. The consumer chooses B, which costs $55. Bundle A would cost $50 and is strictly affordable. Under stable, locally nonsatiated preferences and exact optimization, these observations cannot both be explained by a single consistent preference ranking. In the first observation, A must be strictly preferred to B because B lies inside the budget and a nearby improvement on B is feasible. The second observation implies the reverse.
+
+This apparent contradiction is a diagnostic, not a license to dismiss the consumer as irrational. The meals may differ in quality, the consumer's needs may have changed, or the researcher may have omitted a coupon, travel cost or time constraint. A person could also have made a mistake or used a decision rule rather than optimizing exactly. The economic model specifies which assumptions jointly generate the prediction; the data alone do not identify which assumption failed.
+
+Revealed preference also has an important policy limitation. Choices reveal rankings over available alternatives under particular constraints, not necessarily informed preferences over every possible arrangement. A student who repeatedly selects a free but inconvenient resource may be responding to financial scarcity. A survey asking about desired features can provide complementary information, although stated preferences can differ from actual behavior. Combining observed choices with careful evidence about constraints helps researchers avoid interpreting limited opportunities as a lack of interest.
+
+## 6.13 — Discrete choice, fixed access fees and nonlinear budgets
+
+A straight budget line assumes that a consumer pays a constant price per unit and may purchase any nonnegative quantity subject to available resources. Many realistic purchasing arrangements do not have those properties. A membership fee, minimum order, bulk discount or limited number of seats can create a nonlinear or discontinuous feasible set. Consumer theory still applies, but the relevant bundles must be evaluated using the actual payment schedule.
+
+Imagine a student comparing two fictional printing services. The first charges $0.20 per page with no access fee. The second charges a monthly access fee of $6 and then $0.08 per page. If the student requires exactly q pages, the total monetary charges are C1(q) = 0.20q and C2(q) = 6 + 0.08q. Equality occurs when 0.12q = 6, giving q = 50. Above fifty pages, the membership option has lower total charges; below fifty, the pay-as-you-go option is cheaper. At exactly fifty pages, both cost ten dollars.
+
+If the student has a monthly printing budget of twelve dollars, the first service permits sixty pages. After paying the access fee, the second leaves six dollars for page charges, permitting seventy-five pages. The second service expands maximum printing capacity in this particular budget example. Yet a student expecting to print only twenty pages might prefer the first service and retain funds for other purchases. Affordability of the maximum quantity is not sufficient to determine the preferred choice.
+
+Now introduce a competing use for money. Suppose the student has a total discretionary budget of $15 for printing and snacks costing $3 each. Under the first service, feasible whole-number bundles satisfy 0.20q + 3s ≤ 15. Under the second, feasible bundles satisfy 6 + 0.08q + 3s ≤ 15, conditional on purchasing access. The overall opportunity set is the union of these alternatives. At q = 30, the first service costs six dollars, leaving enough for three snacks. The second costs $8.40, leaving enough for two whole snacks. At q = 75, the first costs fifteen dollars and permits no snacks, while the second costs twelve dollars and permits one snack. Neither plan dominates at every possible quantity.
+
+A consumer should not pay an access fee solely because its advertised marginal price is lower. Compare the total payment at the quantities actually contemplated, along with any effects on convenience, quality and future commitments. If the access fee has already been paid and cannot be recovered, the later decision about additional pages has a different cost structure. The earlier enrollment decision must include the fee, whereas the subsequent marginal decision can treat it as sunk when it is unchanged across available alternatives.
+
+These examples also illustrate why marginal utility per dollar can be insufficient when goods are indivisible or pricing includes thresholds. The feasible set may contain separated regions, and a small movement from one bundle may not be permitted. The analyst can enumerate feasible bundles in a small problem or use a suitable discrete optimization method for a larger one. An interior tangency is not a universal solution technique. The most important step is accurately representing the options available to the consumer.
+
+## 6.14 — Comparing cash transfers, vouchers and restrictions
+
+Policies that expand purchasing power may provide unrestricted cash or resources restricted to a particular good. The difference changes the feasible set even when the monetary face value of support is identical. To analyze it, specify the initial budget, eligible purchases, transfer rules and whether unused benefits can be exchanged or carried forward.
+
+Consider a fictional student with $60 to allocate between learning materials costing $10 per unit and transportation costing $5 per trip. Let x denote learning-material units and y denote trips. Without assistance the constraint is 10x + 5y ≤ 60. Suppose the institution offers either an additional $20 in unrestricted cash or a nontransferable voucher that covers up to $20 of learning-material purchases. The cash constraint is 10x + 5y ≤ 80. The voucher constraint can be written as max(0,10x − 20) + 5y ≤ 60. We assume divisible goods for the main calculation and no resale of the voucher.
+
+Every voucher-feasible bundle is also cash-feasible under these assumptions. To see why, the largest possible voucher contribution is twenty dollars, and unrestricted cash can reproduce any spending pattern permitted by the voucher. The reverse is not necessarily true. A bundle with zero materials and sixteen trips costs eighty dollars and is affordable under the cash transfer, but the voucher cannot be spent on transportation, so only twelve trips are affordable when x is zero.
+
+Suppose preferences are represented by U(x,y) = xy. Without assistance, equal expenditure on both goods gives x = 3 and y = 6, with utility 18. With cash support, the same expenditure-share rule gives x = 4 and y = 8, with utility 32. Under the voucher, this bundle costs forty dollars for materials, of which twenty is covered by the voucher, and forty dollars for transportation, exactly exhausting the student's sixty dollars of own funds. Because the cash optimum is voucher-feasible, it is also optimal under the voucher in this model. The restriction does not alter the chosen bundle.
+
+Other preferences can make the restriction binding. Suppose another student has utility U(x,y) = x + 10y. Each dollar spent on transportation yields two utility units, while each dollar spent on materials yields 0.1 utility units. With cash assistance, the optimum is x = 0 and y = 16, yielding utility 160. With the voucher, the student can obtain two material units at no own-money expense and twelve trips for sixty dollars, giving utility 122. Purchasing additional materials out of pocket would reduce the objective because transportation is more valuable per dollar to this student. The cash transfer offers a strictly preferred bundle under the stated preferences.
+
+The result is a comparison of the consumer's opportunity set, not a general conclusion that cash is always the preferred public policy. A funding institution may have objectives beyond the recipient's modeled utility, such as ensuring that a particular instructional resource is available, addressing an information problem or meeting a contractual purpose. Vouchers may also affect seller prices, participation costs and administrative expenditure. Conversely, restrictions can impose stigma, limit flexibility and leave benefits unused. Those effects must be evaluated separately.
+
+A policy study could compare take-up, learning outcomes and transportation access for eligible recipients under alternative designs, while accounting for implementation costs. It should not infer educational success from voucher redemption alone. The consumer theory prediction is conditional: unrestricted cash weakly expands choice relative to an equal-value restricted benefit under the simplified fixed-price assumptions. The broader social evaluation depends on what the institution seeks to achieve and what happens outside the model.
+
+## 6.15 — Consumer welfare and money-metric measures
+
+Changes in prices affect what households can purchase and may change the utility of their chosen bundles. Ordinal utility numbers cannot be interpreted as dollars or directly compared across people. Economists therefore sometimes use money-metric welfare measures that ask how much income would be needed to compensate a consumer for a change in prices, or how much income at the original prices would be equivalent to the change.
+
+Compensating variation compares expenditures at the new prices needed to attain the initial and new utility levels. For a beneficial price reduction, one convention reports the positive amount of income that could be removed at the new prices while keeping the consumer at the original utility. Equivalent variation asks how much extra income at the old prices would make the consumer as well off as after the change. The numerical values can differ because the price systems used for the comparisons are different. State the sign convention when reporting either measure.
+
+Use the earlier example U(x,y) = xy, with income $60, price of Y equal to $10 and price of X initially $5, later $2.50. Initial optimum is (6,3) with utility 18; new optimum is (12,3) with utility 36. For a target utility u, the minimum expenditure at positive prices Px and Py is 2sqrt(u Px Py). This expression follows from cost minimization: at an interior solution, the spending amounts on the two goods are equal and xy must equal u.
+
+At the new prices, expenditure required to maintain the old utility is 2sqrt(18 × 2.5 × 10), approximately $42.43. The compensating variation for the beneficial price reduction, using the positive-gain convention, is $60 − $42.43 = $17.57. At the old prices, the expenditure needed to attain the new utility is 2sqrt(36 × 5 × 10), approximately $84.85. Equivalent variation is $84.85 − $60 = $24.85. Both are positive measures of the gain, but they differ because the compensation is evaluated at different prices.
+
+An ordinary consumer surplus change obtained by integrating uncompensated demand is another commonly used measure. Here the uncompensated demand for X is 30/P, so the gain from the price decline is the integral of 30/P from 2.5 to 5, equal to 30ln(2), approximately $20.79. In this example the ordinary surplus measure lies between the two money-metric measures. Their ordering and equality properties depend on income effects and the price-change context; it is not appropriate to assume all three are interchangeable.
+
+These calculations are individual welfare comparisons under a specified preference model. Summing dollar-valued gains across individuals creates a monetary aggregate, but a dollar may matter differently to households with different resources. Distributional analysis and explicit social objectives remain important. A policy evaluation should state which measure it uses and why it is appropriate, especially when a price change has unequal consequences for different consumers.
+
+For an introductory student, the key insight is that a change in utility ranking alone establishes the direction of a preference change but not its monetary magnitude. Money-metric measures translate a modeled welfare change into a hypothetical expenditure comparison. They do not convert subjective wellbeing into a universal physical unit. Their usefulness depends on the credibility of the underlying preferences, constraints and price observations.
+
+## 6.16 — Designing evidence for behavioral interventions
+
+An organization that wants to improve students' decisions might consider reminders, simplified forms or a different default enrollment option. A behavioral model suggests possible mechanisms, but a design must distinguish whether the intervention changes preferences, reduces transaction costs, improves information or simply alters what is recorded as participation. A default that increases enrollment may not increase attendance or learning if students are unaware they have enrolled.
+
+Suppose an institution randomly assigns eligible students to either an ordinary enrollment page or a simplified page. A useful evaluation would measure not only sign-ups but also actual attendance, completion, opt-outs and whether students understood the choice. Random assignment helps reduce systematic differences in initial characteristics between groups, but the analysis must still account for missing observations and any students who receive the wrong intervention. Comparing only people who successfully enroll can undermine the initial comparability of the groups.
+
+An intervention should also be evaluated for autonomy and accessibility. Simplifying an unnecessarily confusing process can remove a barrier without restricting options. Hiding an opt-out control or making cancellation difficult changes the consumer's effective constraints and may generate apparent success at the expense of informed choice. A responsible study distinguishes benefits to the organization from benefits to participants and provides clear information about what enrollment entails.
+
+The broader lesson is that conventional and behavioral consumer theory need not be treated as competing explanations in every case. A person may make a sensible choice given limited information and costly search, while a poorly designed interface can affect which information is available. The model should identify the mechanism that matters for the decision and provide evidence that could distinguish it from competing accounts.
+
 ## Worked-data table
 
 | Bundle | Notebooks | Passes | Utility |
@@ -1672,6 +1995,10 @@ This example shows why consumer choice models must describe realistic feasible s
 | Initial | 6 | 3 | 18 |
 | Compensated | 8.485 | 2.121 | 18 (approx.) |
 | New | 12 | 3 | 36 |
+
+## Chapter summary
+
+Consumer choice combines preferences with realistic feasibility constraints. Ordinal utility represents rankings; marginal conditions help identify smooth interior optima but must be checked against corners, indivisibilities and other constraints. Price changes create substitution and income effects, and welfare can be expressed through specified expenditure comparisons. Cash and restricted transfers alter feasible sets differently. Behavioral mechanisms, uncertainty and information costs should be assessed using evidence that measures actual outcomes and respects consumer choice.
 
 ## Assessment and solutions
 
@@ -1715,6 +2042,96 @@ This example shows why consumer choice models must describe realistic feasible s
 
 **Answer:** It may violate minimum consumption, integer, time or other constraints.
 
+### 11. Feasibility
+
+Why is the monetary-only optimum (3,12) infeasible?
+
+**Answer:** It requires 15 hours when only 10 are available.
+
+### 12. Binding constraints
+
+Find the intersection of 4x + y = 24 and x + y = 10.
+
+**Answer:** x = 14/3 and y = 16/3.
+
+### 13. Grant
+
+Why is the time-only optimum feasible with a $78 budget?
+
+**Answer:** Five hours of each activity cost $75, below the new budget.
+
+### 14. Present value
+
+Find present value of $1,210 received in two periods at ten percent per period.
+
+**Answer:** $1,210/1.1² = $1,000.
+
+### 15. Saving
+
+In the two-period example, what future consumption follows current consumption of $900?
+
+**Answer:** $1,100 + 1.1($100) = $1,210.
+
+### 16. Borrowing constraint
+
+Why might equal present-value incomes yield different consumption bundles?
+
+**Answer:** Borrowing restrictions can prevent households from shifting future resources into the present.
+
+### 17. Revealed preference
+
+Does buying A establish preference over an unavailable B?
+
+**Answer:** No; the inference requires B to have been feasible.
+
+### 18. Membership threshold
+
+At what number of pages are the two printing plans equally expensive?
+
+**Answer:** 50 pages, from 0.12q = 6.
+
+### 19. Feasible purchases
+
+With $12, how many pages can the membership plan provide?
+
+**Answer:** 75 pages after the $6 fee.
+
+### 20. Voucher feasibility
+
+With $60 own funds and a $20 restricted materials voucher, can a student buy zero materials and fourteen $5 trips?
+
+**Answer:** No. The trips cost $70 and the voucher cannot pay for them.
+
+### 21. Cash equivalence
+
+Under U = xy in section 6.14, why are the cash and voucher optima identical?
+
+**Answer:** The cash optimum is voucher-feasible, so it also maximizes utility over the smaller set.
+
+### 22. Compensating variation
+
+For the specified price reduction, calculate expenditure at new prices needed for old utility 18.
+
+**Answer:** 2sqrt(18 × 2.5 × 10) ≈ $42.43.
+
+### 23. Equivalent variation
+
+Find the additional income at old prices needed to attain utility 36.
+
+**Answer:** 2sqrt(36 × 5 × 10) − 60 ≈ $24.85.
+
+### 24. Consumer surplus
+
+Why need ordinary surplus and compensating variation not match?
+
+**Answer:** They use different demand or expenditure comparisons; income effects can make them differ.
+
+### 25. Behavioral evidence
+
+Why measure attendance and understanding as well as sign-ups in a default-enrollment experiment?
+
+**Answer:** A default may increase recorded enrollment without improving actual participation or informed choice.
+
 ## Glossary
 
 - **Ordinal utility:** A numerical representation of a preference ranking.
@@ -1729,7 +2146,7 @@ This example shows why consumer choice models must describe realistic feasible s
 - [OpenStax, Principles of Economics 3e — related chapter](https://openstax.org/books/principles-economics-3e/pages/6-introduction-to-consumer-choices)
 - [CORE Econ, The Economy 2.0: Microeconomics](https://books.core-econ.org/the-economy/microeconomics/index.html)
 
-Exposition word count (whitespace): 2336; assessment and glossary: 238.
+Exposition word count (whitespace): 5698; assessment and glossary: 598.
 
 
 # Chapter 7 — Production and productivity
@@ -1826,6 +2243,102 @@ Quality differences complicate the analysis. Instructors may spend more time wit
 
 A useful operational study would define the outputs, record hours of each input, examine utilization, compare quality measures and test specific changes. Production theory supplies the conceptual structure, but determining how well a particular organization works requires evidence rather than merely drawing a theoretical curve.
 
+## 7.10 — Bottlenecks, throughput and work in process
+
+A production function can describe a system containing several consecutive operations rather than a single machine. Consider a fictional workshop that prepares educational kits. Cutting can process 48 kits per hour, assembly can process 30, and inspection can process 40. Assume every kit passes through all three operations, there are no defects, and each operation can run simultaneously. Sustainable throughput cannot exceed the smallest of the three capacities, which is 30 kits per hour. Increasing cutting capacity to 60 does not increase this upper bound. Increasing assembly capacity to 36 raises it to 36, while increasing assembly capacity to 45 makes inspection the new bottleneck at 40.
+
+The distinction between local utilization and system throughput matters. If cutting operates at 48 kits per hour while assembly completes 30, unfinished inventory accumulates at 18 kits per hour between the operations, assuming sufficient storage. After four hours, the accumulation is 72 kits. A manager who rewards cutting exclusively for producing more units may inadvertently increase storage requirements without improving deliveries. A coordinated release schedule can limit this accumulation by feeding the line at a rate consistent with downstream capacity.
+
+Capacity is not identical to actual output. Equipment interruptions, variation in processing times, missing inputs and quality failures may reduce realized throughput. A line with nominal capacity of 30 kits per hour that operates for six productive hours during an eight-hour shift can complete at most 180 kits during those productive hours under the stated assumptions. Its average output over the entire shift is 22.5 kits per hour. Reporting only the productive-hour rate would obscure the effect of downtime; reporting only the shift average would obscure the rate achievable while operating. Both measures are useful if their denominators are explicit.
+
+A related accounting relationship connects average inventory, throughput and time spent in a stable system. Little's law states that average work in process equals average throughput multiplied by average flow time, provided the averages refer to the same system boundary and the system satisfies the conditions for stable long-run averages. If a workshop completes 24 kits per hour and an average of 36 kits are inside the defined production system, average flow time is 36 divided by 24, or 1.5 hours. This does not imply every kit takes exactly 1.5 hours. Some may pass quickly while others wait for inspection or rework.
+
+The relationship is not a causal claim that arbitrarily removing inventory always reduces processing time without affecting throughput. A small buffer can protect a downstream operation from temporary interruptions upstream. Excessive inventory can occupy space and hide defects, but insufficient inventory may leave the bottleneck idle. An intervention should therefore measure throughput, waiting time, defects and resource use together. The objective is not necessarily to maximize the utilization of every input; it is to improve the performance of the production system given its constraints and the value of its output.
+
+For an educational service, a similar bottleneck may occur when instructors can teach more students than the assessment team can evaluate. Hiring another instructor may increase scheduled instruction without increasing the number of learners receiving timely feedback. A useful investigation would record arrivals, completed assessments, waiting times and the quality of feedback before choosing which resource to expand. The production model directs attention to the limiting operation, while the evidence determines whether that operation is actually the constraint.
+
+## 7.11 — Learning by doing and cumulative production
+
+A production function may change as an organization accumulates experience. Workers discover better sequences of tasks, managers learn which inputs are most reliable, and repeated use reveals opportunities to redesign equipment. Learning by doing refers to improvements associated with accumulated experience rather than simply the number of units produced during the current period. It is distinct from economies of scale, which describe how average cost responds to the scale of current production under specified technology.
+
+Consider a fictional workshop that records the labor hours needed to assemble a standardized device. Its first unit requires ten hours. Assume the labor requirement for the unit at cumulative production index N follows h(N) = 10N^b, where b = ln(0.8)/ln(2). This specification means that doubling cumulative production reduces the labor requirement of the unit at that index by twenty percent. Unit two requires eight hours, unit four requires 6.4 hours, and unit eight requires 5.12 hours. These are individual unit requirements, not cumulative average requirements. A different learning curve model could instead describe cumulative average labor hours; the two interpretations must not be mixed.
+
+At a wage of $25 per hour, direct labor cost for unit eight is $128. Unit sixteen requires 4.096 hours and costs $102.40 in direct labor. Neither figure includes materials, equipment, supervision or the cost of training. A forecast of total labor hours for the first sixteen units would require summing the individual requirements, rather than multiplying sixteen by the labor requirement of the final unit. The latter calculation understates the hours because earlier units require more time.
+
+Learning may be interrupted by staff turnover, product redesign or long gaps between production runs. It may also reach a practical lower bound imposed by physical processes or quality standards. Extrapolating a power function indefinitely would eventually predict implausibly small labor requirements. A more realistic model could include a positive minimum labor requirement, but its parameters would need evidence. The simple curve is useful for understanding how experience changes resource requirements within a limited range.
+
+A manager evaluating an observed productivity increase should distinguish learning from other possible causes. New machinery, changes in product complexity, selective assignment of experienced workers and improvements in input quality may occur at the same time. Comparing labor hours across repeated batches of comparable products helps, but it does not automatically identify a causal learning effect. Record defects and rework as well as assembly time: a faster process that generates more unusable products may not improve economically meaningful productivity.
+
+Learning also creates an intertemporal investment question. A firm might accept higher costs during initial production if experience is expected to lower later costs. That decision depends on expected future demand, the persistence of knowledge, financing costs and whether competitors can acquire similar knowledge. The mere existence of a learning curve does not establish that expansion is worthwhile. The benefits must be compared with the opportunity cost of resources committed today.
+
+## 7.12 — Quality-adjusted output and process improvement
+
+A production manager who measures output solely by the number of items completed may reward activities that increase gross production while reducing the amount of usable output. Consider a fictional workshop operating two alternative processes for eight hours with four employees. Process A produces 400 items, of which 20 fail inspection. Process B produces 380 items, of which four fail inspection. Both processes use 32 labor hours. Gross labor productivity is 12.5 items per hour for A and 11.875 for B. Usable output per labor hour is 380/32 = 11.875 for A and 376/32 = 11.75 for B. The ranking remains unchanged, but the productivity difference is much smaller after accounting for defects.
+
+Suppose each rejected item requires fifteen minutes of additional labor to repair, and all repairs succeed. Process A then requires five additional hours and B requires one. Including repair labor, the final productivity measures are 400/37, approximately 10.81, and 380/33, approximately 11.52. The ranking reverses. The relevant input boundary now includes work required to deliver a usable product rather than only work completed before inspection. The calculation assumes that the repair process uses no other scarce inputs and that repaired items are equivalent to items passing the first inspection. A realistic evaluation would test these assumptions.
+
+The choice of denominator matters just as much as the output definition. If the repair department uses specialized equipment or more highly trained workers, a comparison based on unweighted hours may not reflect the full resource requirements. A cost-based comparison can incorporate different wages and equipment costs, although changes in input prices then affect the measure. Physical productivity and economic cost efficiency answer related but distinct questions.
+
+Quality adjustment is especially challenging for educational services. A tutoring center might count completed appointments, but two appointments of equal length may produce different learning outcomes. A center serving students who need more intensive assistance may appear less productive under a simple sessions-per-hour measure even when its work is valuable. Comparing outcomes requires attention to starting conditions, student goals, accessibility and the reliability of assessments. A measure should not encourage staff to avoid difficult cases merely to improve a numerical performance indicator.
+
+A useful operational study records both throughput and quality indicators, including rework, waiting times and resource use. Before changing a process, the manager should specify whether the goal is to increase usable output, reduce cost, shorten delays or improve quality. When these goals conflict, a single productivity ratio cannot settle the decision. Production theory supplies a framework for identifying feasible improvements, while the organization must determine which outputs and constraints matter.
+
+## 7.13 — Input substitution when resources are indivisible
+
+A smooth isoquant can represent many possible combinations of labor and capital, but some production technologies offer only a small number of practical methods. A workshop cannot necessarily install a fraction of a machine or hire a fraction of a certified supervisor for a shift. A production plan that appears cost minimizing in a continuous model may therefore be unavailable. The relevant comparison is between feasible techniques that deliver the required output at the specified quality and within the required period.
+
+Consider a fictional workshop that must complete 120 standardized assemblies per day. Technique A requires twelve labor hours and four machine hours. Technique B requires eight labor hours and seven machine hours. Technique C requires six labor hours and eleven machine hours. Suppose labor costs $24 per hour and machine services cost $18 per hour, including all relevant avoidable operating expenses. Daily input costs are $360 for A, $318 for B and $342 for C. Technique B minimizes cost among these three alternatives. It does not minimize labor use or machine use separately.
+
+The ranking changes when relative input prices change. Let w denote the hourly labor price and r the hourly machine price. The cost difference between A and B is 4w − 3r. B is less expensive than A whenever w/r exceeds 3/4. The cost difference between C and B is −2w + 4r. C is less expensive than B whenever w/r exceeds 2. With positive input prices and no additional constraints, A is cheapest below the first threshold, B between the thresholds and C above the second. At a threshold the adjacent techniques tie. These calculations compare methods delivering the same output; comparing total costs of methods producing different quantities would not answer the same question.
+
+Capacity can change the result even when prices do not change. Suppose the workshop can obtain only six machine hours during the relevant shift. B and C are then infeasible, leaving A as the least-cost feasible technique. If a temporary rental adds one machine hour for an extra charge of $30 beyond the ordinary hourly cost, B becomes feasible at a total cost of $348, which is $12 less than A. A rental charge of $42 would eliminate the saving. The maximum worthwhile rental premium is thus derived from the difference in feasible production costs, not from the machine's purchase price.
+
+This example assumes that each technique can be implemented immediately. In practice, training, setup, maintenance and compatibility may make switching expensive. A manager should distinguish the cost of using a technique from the cost of changing techniques. If B saves $42 per day relative to A at ordinary prices but requires a one-time $840 training expense, twenty operating days are needed to recover that expense before discounting. A temporary order lasting ten days would not justify the switch on these assumptions alone. A longer contract might.
+
+Discrete technique choice helps explain why observed input proportions sometimes remain unchanged as wages rise gradually. A firm may continue using the same method until a relative-price threshold is crossed or a replacement becomes feasible. The resulting demand for inputs may change in steps rather than smoothly. This is consistent with purposeful cost minimization and does not require the assumption that managers ignore prices.
+
+## 7.14 — Measuring multifactor productivity and separating input growth from efficiency
+
+An increase in output per worker does not necessarily establish that a production process has become more efficient. Workers may have access to more equipment, better materials or more hours of machine operation. A measure that uses labor alone attributes all output growth relative to labor to labor productivity, regardless of its origin. Multifactor productivity attempts to compare output with a combination of measured inputs. Its interpretation depends on the production model, the quality of the data and the assumptions used to aggregate resources that have different physical units.
+
+Consider a fictional workshop that produces standardized replacement parts. In the first year it produces 1,000 acceptable parts using 400 labor hours and 100 machine hours. In the second year it produces 1,320 parts using 440 labor hours and 144 machine hours. Labor productivity increases from 2.5 to 3 parts per hour, a twenty percent increase. Machine productivity, by contrast, falls from ten to approximately 9.17 parts per machine hour. Neither partial measure alone establishes whether the workshop has improved its combined use of inputs. More capital services per worker could explain part of the increase in labor productivity.
+
+For a simplified illustration, suppose the production relationship is Q = A L^0.6 K^0.4, where L denotes labor hours, K denotes machine hours and A is a productivity parameter. The exponents are assumptions for this example rather than estimates. If A remains unchanged, the ratio of second-year to first-year output predicted by input growth is (440/400)^0.6 × (144/100)^0.4. This is approximately 1.2251. Actual output rises by a factor of 1.32. The implied productivity ratio is therefore 1.32 divided by the predicted input-growth factor, or approximately 1.077. Under this model, measured productivity increases by about eight percent rather than the twenty percent indicated by labor productivity alone.
+
+A useful way to express the same decomposition is in logarithms. Taking natural logarithms of the production relationship gives ln Q = ln A + 0.6 ln L + 0.4 ln K. Subtracting the initial observation from the later observation produces a growth accounting equation. The change in log output equals the change in log productivity plus the weighted changes in log inputs. This equality is exact for the specified functional form. Ordinary percentage changes can approximate log changes for small movements, but the approximation becomes less accurate for larger changes. Students should distinguish the exact multiplicative calculation from the convenient additive approximation.
+
+The residual labeled productivity is not a direct observation of technological progress. If the second year's workers have more training, but labor is measured only in hours, the residual may include improvements in labor quality. If the workshop purchases better raw materials and those materials are omitted from the model, the residual may reflect that change. Changes in capacity utilization, weather, scheduling, measurement practices and the mix of products can also influence the residual. A researcher who calls the entire residual innovation would be making a stronger claim than the data support.
+
+The boundary of the production process matters as well. Suppose a workshop stops manufacturing a component internally and buys it from an outside supplier. Its recorded labor hours may fall even if the same amount of work is now performed elsewhere. If output is measured as gross finished units and purchased components are omitted from the input measure, apparent productivity can rise without an improvement in the efficiency of the combined production chain. A comparison using value added or a broader input measure may be more informative, depending on the question. The analyst must avoid comparing a narrow measure for one organization with a broad measure for another.
+
+Consider an educational service that introduces automated scheduling. Its staff may spend fewer hours arranging appointments, allowing more sessions to take place. Counting completed sessions per staff hour is a reasonable starting point, but it does not reveal whether sessions are equally useful to students. If appointment length falls or difficult cases are excluded, the measured increase may overstate the improvement in educational service. Conversely, if the same number of sessions produces better learning outcomes, an unadjusted count may miss a genuine improvement. Measurement should reflect the service objective without claiming that every valuable outcome can be expressed in one index.
+
+A practical investigation would first define a consistent output unit and record labor, equipment services, purchased inputs and relevant quality indicators. It would then compare periods with similar operating conditions or explicitly account for changes in conditions. Where possible, the analyst would examine the introduction of a new process against a credible comparison group rather than assuming that every change following the introduction was caused by it. A productivity calculation is descriptive unless the research design supports a causal interpretation.
+
+Finally, productivity growth and profitability are distinct. An organization can use fewer inputs per unit yet experience lower profit if output prices fall or if the cost of an essential input rises. It can also increase profit without improving physical productivity, for example when demand raises the price it receives. Production theory identifies the technological relationship between inputs and outputs. Cost and revenue analysis adds the prices and opportunity costs needed to evaluate financial decisions. Keeping these concepts separate prepares us for the next chapter.
+
+## 7.15 — Technical efficiency, input waste and benchmarking
+
+A production function describes attainable output, not necessarily the output observed in a particular organization. The distinction matters when managers compare plants, schools or service providers. A facility may operate below its feasible frontier because equipment is idle, materials are wasted, workers lack training, or production is poorly coordinated. Technical efficiency concerns whether a feasible improvement can be made using the available inputs and technology. It does not establish whether the organization has chosen the least expensive input combination or the socially desirable output level.
+
+Suppose two document digitization centers each use forty labor hours and twenty scanner hours per week. Center A produces 480 accepted pages and Center B produces 600 accepted pages. Assume that the pages are equally difficult, quality standards are identical, and both centers have access to the same technology. The observed performance of B establishes that 600 pages are attainable with that input bundle. A's output relative to this benchmark is 480 divided by 600, or 80 percent. Raising A's output to the benchmark would add 120 pages, a 25 percent increase relative to its current output. The two percentages answer different questions: the first measures performance relative to the benchmark; the second measures the improvement relative to current performance.
+
+The observed benchmark is not proof that 600 pages is the maximum technically possible. If another feasible method produces 750 pages with the same inputs, A's efficiency relative to that frontier is only 64 percent. Consequently, a comparison against the best observed peer can overstate absolute efficiency. The analyst should distinguish a demonstrated attainable outcome from an estimated frontier. This distinction is especially important when the sample of comparable organizations is small.
+
+An input-oriented comparison instead asks how much input use could fall while preserving output. Suppose a validated process can produce 480 accepted pages using thirty labor hours and fifteen scanner hours. Relative to A's current input bundle, both inputs could fall by one quarter. This is a feasible proportional input reduction, not necessarily the largest possible reduction. Nor does it follow from the output comparison alone: the relationship between input savings and output gains depends on the shape of the production technology. If returns to scale are not constant, the two orientations can give different efficiency measures.
+
+Now consider the economic consequences. Labor costs twenty dollars per hour and scanner time has an avoidable cost of eight dollars per hour. Current weekly resource expenditure is 960 dollars; the validated alternative costs 720 dollars. The saving is 240 dollars per week if all the relevant input reductions are genuinely avoidable. If scanner rental is prepaid and cannot be reduced this week, the immediate cash saving may instead be only 200 dollars. The technical improvement remains meaningful, but its short-run financial effect differs from the longer-run opportunity cost saving.
+
+Benchmarking requires careful measurement before interpreting differences as waste. Center A may handle damaged documents requiring manual restoration, while B scans standardized sheets. Counting raw pages would then compare different products. A defensible investigation records document condition, accepted output, rework, downtime, staffing and equipment specifications. It might stratify jobs by difficulty or run both processes on a randomized sample of similar documents. The comparison should also include error rates and worker safety; a faster process that produces unusable images is not an improvement in accepted output.
+
+Finally, technical efficiency is not a mandate to maximize utilization at all times. A center facing unpredictable urgent requests may deliberately retain spare capacity. If that reserve provides a valuable service, the relevant output includes responsiveness as well as routine pages. An analyst who excludes responsiveness can misclassify a rational operational choice as inefficiency. Production measurement must therefore begin by specifying the output, the time horizon and the constraints before recommending a change.
+
+| Process | Labor hours | Scanner hours | Accepted pages |
+| --- | --- | --- | --- |
+| Current A | 40 | 20 | 480 |
+| Observed B | 40 | 20 | 600 |
+| Validated input-saving method | 30 | 15 | 480 |
+
 ## Worked-data table
 
 | Workers | Total product | Marginal product | Average product |
@@ -1837,6 +2350,10 @@ A useful operational study would define the outputs, record hours of each input,
 | 4 | 68 | 17 | 17.00 |
 | 5 | 80 | 12 | 16.00 |
 | 6 | 87 | 7 | 14.50 |
+
+## Chapter summary
+
+Production theory distinguishes feasible output, marginal and average products, input substitution, returns to scale and productivity. Operational constraints, learning, quality and indivisible resources affect feasible production. Partial productivity measures and multifactor productivity answer different questions; neither alone establishes causality or profitability.
 
 ## Assessment and solutions
 
@@ -1880,6 +2397,96 @@ A useful operational study would define the outputs, record hours of each input,
 
 **Answer:** It ignores quality, mastery, accessibility and other outcomes.
 
+### 11. Bottleneck
+
+Find throughput capacity with stages of 48, 30 and 40 kits per hour.
+
+**Answer:** 30 kits per hour.
+
+### 12. Inventory accumulation
+
+If cutting produces 48 and assembly processes 30 per hour for four hours, how much inventory accumulates?
+
+**Answer:** (48 − 30) × 4 = 72 kits.
+
+### 13. Flow time
+
+A stable system has 36 kits in process and throughput of 24 per hour. Find average flow time.
+
+**Answer:** 36/24 = 1.5 hours.
+
+### 14. Learning rate
+
+What is the modeled labor requirement at cumulative unit 32?
+
+**Answer:** 10 × 0.8^5 = 3.2768 hours.
+
+### 15. Direct labor cost
+
+At $25 per hour, what is direct labor cost for unit four?
+
+**Answer:** 6.4 × 25 = $160.
+
+### 16. Measurement
+
+Why is sixteen times the labor requirement of unit sixteen not total labor for the first sixteen units?
+
+**Answer:** Earlier units have higher modeled requirements; total labor is the sum of individual requirements.
+
+### 17. Quality adjustment
+
+Calculate usable output per hour for process B before repairs.
+
+**Answer:** 376/32 = 11.75.
+
+### 18. Rework
+
+How many additional labor hours does A require for repairs?
+
+**Answer:** 20 × 0.25 = 5 hours.
+
+### 19. Measurement boundaries
+
+Why does including repair labor reverse the ranking?
+
+**Answer:** A uses substantially more repair labor; final output per total hour is lower.
+
+### 20. Technique costs
+
+At w = 24 and r = 18, calculate the cost of technique C.
+
+**Answer:** 6(24) + 11(18) = $342.
+
+### 21. Relative input prices
+
+At w = 36 and r = 12, which technique minimizes cost?
+
+**Answer:** C: $348, compared with B at $372 and A at $480.
+
+### 22. Capacity premium
+
+What maximum extra rental premium makes B no more expensive than A at the original prices?
+
+**Answer:** $360 − $318 = $42.
+
+### 23. Labor productivity
+
+Find second-year labor productivity in section 7.14.
+
+**Answer:** 1,320/440 = 3 parts per labor hour.
+
+### 24. Input growth
+
+Why can labor productivity rise even with unchanged technology?
+
+**Answer:** Capital services per worker may increase, raising output per labor hour.
+
+### 25. Productivity residual
+
+Why is an estimated productivity residual not necessarily technological progress?
+
+**Answer:** Omitted inputs, quality changes, utilization and measurement errors may also affect it.
+
 ## Glossary
 
 - **Production function:** Maximum attainable output given specified inputs and technology.
@@ -1894,7 +2501,7 @@ A useful operational study would define the outputs, record hours of each input,
 - [OpenStax, Principles of Economics 3e — related chapter](https://openstax.org/books/principles-economics-3e/pages/7-introduction-to-production-costs-and-industry-structure)
 - [CORE Econ, The Economy 2.0: Microeconomics](https://books.core-econ.org/the-economy/microeconomics/index.html)
 
-Exposition word count (whitespace): 2169; assessment and glossary: 233.
+Exposition word count (whitespace): 5042; assessment and glossary: 575.
 
 
 # Chapter 8 — Costs, revenue and profit
@@ -1991,6 +2598,108 @@ The room might nevertheless have an opportunity cost. If the center could rent i
 
 This example distinguishes accounting allocation, avoidable cost, opportunity cost and organizational objectives. The most useful analysis states what decision is being considered, which costs change with that decision, how uncertain revenue is, and whether important nonfinancial benefits or harms are omitted.
 
+## 8.10 — Relevant costs, capacity and special orders
+
+A cost report prepared for financial reporting may allocate overhead to products using a rule such as labor hours or machine hours. Such allocations can help describe the full cost of operating an organization, but they do not necessarily identify the costs that change when a particular decision is made. A special order, temporary shutdown or change in product mix requires comparing the future consequences of feasible alternatives. A relevant cost is a cost that differs between those alternatives. The distinction is particularly important when an organization has unused capacity.
+
+Consider a fictional printing workshop with monthly capacity of 1,000 manuals. It normally sells 800 manuals at $25 each. Variable production cost is $14 per manual and monthly fixed operating cost is $6,000. A customer offers to buy 150 additional manuals for $18 each, with no effect on regular sales and no additional fixed cost. The incremental revenue is 150 × 18 = $2,700. Incremental variable cost is 150 × 14 = $2,100. Accepting the order increases operating profit by $600 under the assumptions. The existing fixed cost is unchanged, so allocating part of it to the special order does not alter the incremental comparison.
+
+Before the order, operating profit is 800(25 − 14) − 6,000 = $2,800. After accepting, operating profit is $3,400. The order price is below the initial average total cost of $21.50 per manual, calculated as (800 × 14 + 6,000)/800. Rejecting solely because the price falls below that average would sacrifice a positive contribution. This conclusion is limited to the stated short-run situation; a business cannot generally sustain prices below the costs necessary to maintain its operations indefinitely.
+
+Now suppose regular demand rises to 950 manuals and the same special order is offered. Only 50 units of unused capacity remain. If accepting the entire order requires displacing 100 regular sales, the forgone contribution is 100 × (25 − 14) = $1,100. The special order still contributes $600 before displacement, but its net effect is now a loss of $500. If the customer accepts a partial order of 50 units, that alternative contributes $200 without displacement. If the order is indivisible, rejection is preferable to acceptance under these assumptions. The opportunity cost of capacity changes with the available alternatives.
+
+A manager might also consider overtime or outsourcing. Suppose outsourcing 100 manuals costs $20 each, with equivalent quality and delivery, and the workshop produces the remaining 50 at $14. Incremental cost is 100(20) + 50(14) = $2,700, exactly equal to special-order revenue. This alternative preserves regular sales but adds no operating profit. If coordination costs or quality risks are material, the actual comparison may be less favorable. The calculation illustrates why an alternative should be evaluated as a complete arrangement rather than by its headline unit price.
+
+The same reasoning applies to an educational institution deciding whether to offer an additional workshop. An empty classroom does not make the workshop free: instructors, materials and administrative effort may still have alternative uses. Conversely, an allocated share of a building's existing rent may not be avoidable if the workshop is canceled. A decision report should distinguish monetary payments, forgone contributions, avoidable commitments and unchanged allocations. It should also specify whether the decision affects future demand, contractual obligations or the institution's mission. A positive incremental profit is a useful result, not a complete evaluation of every possible consequence.
+
+## 8.11 — Joint production and the limits of allocated costs
+
+Some production processes yield more than one saleable output from a common input. A sawmill may produce boards and wood residues, while a food processor may produce several grades of a product from the same raw material. Costs incurred before outputs become separately identifiable are called joint costs. Assigning those costs to individual products may be necessary for accounting or reporting, but an allocation is not automatically a measure of the incremental economic cost of producing one more unit of a particular output.
+
+Consider a fictional processor that incurs $900 in joint costs for a batch yielding sixty units of product A and forty units of product B. At the separation point, A can be sold for $15 per unit and B for $10 per unit. Total revenue from immediate sale is $900 + $400 = $1,300. Suppose there are no other costs associated with immediate sale. Batch profit is $400. Allocating joint costs according to physical quantities assigns $540 to A and $360 to B, producing reported product margins of $360 and $40. Allocating costs according to relative sales values instead assigns approximately $623.08 to A and $276.92 to B. Reported margins become approximately $276.92 and $123.08. Total profit remains $400 under either allocation.
+
+Now suppose B can be processed further at an additional batch cost of $180, raising its sale price to $16 per unit without changing its quantity or affecting A. Additional revenue is forty times six dollars, or $240. Further processing therefore increases batch profit by $60, provided the additional cost includes all relevant resource sacrifices. The $900 joint cost is unchanged between the immediate-sale and further-processing alternatives and does not belong in their incremental comparison. A manager who rejects further processing because B appears unprofitable after an arbitrary allocation could forgo a beneficial opportunity.
+
+The analysis changes if further processing occupies equipment that could be rented to another business for $90 during the same period. The forgone rental income is an opportunity cost. The incremental economic gain becomes $240 minus $180 minus $90, or negative $30. Under these assumptions, renting the equipment and selling B immediately is preferable. The relevant cost depends on the alternatives available, not just on the invoices generated by the chosen activity.
+
+The initial decision to operate the joint process is different from the later decision to process B further. Before committing to the batch, the joint cost may be avoidable and should be included in the comparison with not operating. After it has been irreversibly incurred, it is sunk for decisions that cannot change it. Analysts must identify the decision date and the feasible alternatives before classifying costs.
+
+Joint production also complicates the interpretation of product-level profitability. Discontinuing one output may not eliminate its allocated share of common costs, and disposal of the unwanted output may itself require resources. A decision to discontinue should therefore examine changes in total revenue, avoidable costs, disposal obligations and alternative uses of capacity. Accounting allocations can support reporting and internal coordination, but economic decisions require a separate analysis of consequences.
+
+## 8.12 — Discounted costs and the choice of equipment
+
+A firm choosing equipment often faces a tradeoff between an initial investment and future operating expenditure. Comparing purchase prices alone ignores later costs, while adding payments across years without adjustment ignores the opportunity cost of funds. Present value expresses future monetary amounts in equivalent current dollars under a specified discount rate. The appropriate rate depends on the decision context and the risks represented in the cash flows.
+
+Consider a fictional printing workshop that needs a machine for three years. Machine A costs $12,000 today and requires $5,000 in operating expenditure at the end of each year. Machine B costs $18,000 today and requires $2,500 at the end of each year. Assume both deliver identical output and quality, have no resale value, and require no additional payments. At a discount rate of ten percent, the present value factor for three equal annual payments is 1/1.1 + 1/1.1² + 1/1.1³, approximately 2.48685.
+
+The present value of A's costs is $12,000 + $5,000(2.48685), approximately $24,434.26. For B it is $18,000 + $2,500(2.48685), approximately $24,217.13. B has the lower discounted cost by about $217.13. The undiscounted savings of B are $1,500 over three years, but the discounted savings are smaller because the extra purchase expenditure occurs immediately while the operating savings arrive later.
+
+The decision is sensitive to the assumptions. The additional purchase price of B is $6,000, and its annual operating savings are $2,500. At a ten percent discount rate, annual savings must exceed $6,000/2.48685, approximately $2,412.69, to justify the higher initial expenditure. If annual savings are only $2,300, the present value of those savings is approximately $5,719.76, less than the initial premium. A would then have the lower present value of costs.
+
+A workshop with limited cash might be unable to purchase B even when it has the lower discounted cost. This is a financing constraint rather than a contradiction in the calculation. Borrowing may introduce fees, repayment obligations or risks that require additional analysis. The analyst must also avoid double-counting financing costs when using a discount rate that already reflects the relevant cost of capital.
+
+If the machines have different useful lives, comparing their lifetime costs directly may be misleading because they provide different durations of service. One approach is to compare costs over a common planning horizon, accounting for replacements and remaining asset values. Another is to calculate equivalent annual costs under assumptions about repeated service provision. Neither method removes uncertainty about future demand or technological change.
+
+Finally, the comparison assumes equal revenues. If B can produce higher-quality output or reduce downtime, those benefits should enter an incremental cash-flow analysis rather than being ignored. Conversely, a machine that is expensive to maintain may create risks not captured by its average operating expenditure. Sensitivity analysis helps identify which assumptions could reverse the recommendation. The economic objective is to compare feasible alternatives on a consistent basis, not to select the machine with the lowest sticker price.
+
+## 8.13 — Profit under uncertain demand and the value of flexibility
+
+A profit calculation based on a single sales forecast can hide the financial consequences of demand uncertainty. A firm may commit to capacity before knowing how many customers will arrive. In that situation, the best capacity decision depends on the distribution of possible sales, the costs that are committed in advance and the costs incurred only when a sale occurs. The expected value of profit is a useful starting point, although it is not a complete description of risk.
+
+Suppose a fictional training provider must choose between a small classroom with forty seats and a large classroom with eighty seats for a one-day workshop. The respective room charges are $400 and $900, payable regardless of attendance. Each registration generates $30 in revenue and incurs $10 in avoidable materials and service costs. Assume potential demand is thirty registrations with probability 0.4 and seventy registrations with probability 0.6. Customers cannot be served beyond room capacity, and there is no additional income from people turned away.
+
+With the small classroom, profit in the low-demand state is 30(30 − 10) − 400 = $200. In the high-demand state, only forty registrations can be served, so profit is $400. Expected profit is 0.4(200) + 0.6(400) = $320. With the large classroom, profit is −$300 in the low-demand state and $500 in the high-demand state. Expected profit is 0.4(−300) + 0.6(500) = $180. Under these assumptions a decision maker maximizing expected profit selects the small classroom, despite the larger room's greater potential revenue.
+
+The comparison can be expressed using the probability p of high demand. Expected small-room profit is 200 + 200p, while expected large-room profit is −300 + 800p. The large room becomes preferable when 600p exceeds 500, or p exceeds 5/6. This threshold makes the decision sensitive to the credibility of the demand forecast. If the probability estimate is uncertain, it is useful to show the range of probabilities under which the preferred option changes rather than presenting one recommendation as universally valid.
+
+Now imagine that the provider can reserve the small room and purchase an upgrade option for $50. After demand becomes known, the provider may pay an additional $500 to obtain the large room. The option fee is paid in both states. In the low-demand state the provider keeps the small room and earns $150. In the high-demand state, upgrading permits seventy registrations and yields 70(20) − 400 − 500 − 50 = $450. This exceeds the $350 obtainable by retaining the small room after paying the option fee. Expected profit with flexibility is 0.4(150) + 0.6(450) = $330, ten dollars more than the best fixed-capacity decision.
+
+The gross value of the option before its fee is $60: it improves profit by $100 in the high-demand state and provides no incremental benefit in the low-demand state. The provider should therefore pay no more than $60 for the option under expected-profit maximization. This result assumes demand is observed accurately before the upgrade deadline and the larger room is genuinely guaranteed. If the upgrade is subject to availability or if registrations arrive too late, the value of flexibility may be smaller.
+
+Expected profit also differs from financial feasibility. The large room exposes the provider to a $300 loss in the low-demand state, which may be unacceptable if cash reserves are limited. A nonprofit provider might instead value access for additional learners and accept lower expected profit, provided funding covers the difference. An analyst should report state-specific outcomes alongside expected values so that the decision maker can evaluate both financial risk and the organization's broader objectives.
+
+## 8.14 — Cost behavior over a relevant range and the economics of step costs
+
+A fixed cost is fixed with respect to a specified output decision over a specified period. It is not necessarily constant at every possible scale of operation. A business may be able to serve additional customers without renting another facility until it reaches a capacity threshold. Crossing that threshold can require a substantial increase in expenditure. Such a cost is often described as a step cost. A model that assumes a single fixed cost for all quantities may conceal the economic consequences of crossing the threshold.
+
+Consider a fictional training organization selling identical workshop places for $50 each. It can accommodate up to sixty participants in one room, rented for $600 for the day. A second room adds sixty places and requires another $600 rental payment. Materials and other avoidable expenses cost $20 per participant. Assume instructors are included in the room rental, participants receive equivalent service in either room, and both rooms are available if needed. If the organization can cancel both rooms without penalty before deciding whether to operate, the cost of producing zero places is zero. For positive quantities through sixty, total cost is 600 + 20Q. For quantities above sixty through 120, total cost is 1,200 + 20Q.
+
+The contribution per participant before room rental is thirty dollars. Within the first capacity range, profit equals 30Q − 600. Break-even occurs at twenty participants. At sixty participants, profit is $1,200. Serving a sixty-first participant requires the second room, so profit at sixty-one is 30(61) − 1,200 = $630. Profit falls by $570 despite the additional sale. The discrete incremental cost of moving from sixty to sixty-one is $620, including the additional rental and materials. This is much larger than the twenty-dollar incremental cost of moving from fifty-nine to sixty.
+
+At eighty participants, profit is $1,200, equal to the profit from serving sixty. At eighty-one, profit is $1,230, which exceeds the single-room maximum. If demand is seventy participants and the organization can turn away excess demand without other consequences, serving sixty in one room yields more immediate profit than serving all seventy in two rooms. If demand is ninety, serving all ninety in two rooms yields $1,500, exceeding the single-room alternative. These comparisons depend on the ability to limit sales and on the absence of reputational, contractual or other costs from refusing service.
+
+A graph of profit against output has two upward-sloping segments separated by a downward jump at the capacity threshold. With whole participants, the relevant graph consists of discrete points. The first segment ends at (60, 1200); the second begins at (61, 630). The second segment reaches (80, 1200) and ends at (120, 2400). Connecting the two segments as though profit were smooth would obscure the discontinuity. A derivative calculated within either segment cannot identify the best overall output because it does not account for the discrete room decision.
+
+The distinction between average and incremental cost is equally important. At sixty participants, average cost is (600 + 1,200)/60 = $30. At sixty-one, average cost is (1,200 + 1,220)/61, approximately $39.67. The extra participant does not individually consume $620 of materials. Rather, serving that participant under the assumed arrangement triggers a capacity commitment that also creates space for additional customers. Assigning the entire incremental cost to one customer can be useful for evaluating the threshold decision, but it is not a description of the resources physically consumed by that individual.
+
+Timing can change the analysis. If the second room has already been rented and its payment is nonrefundable, the additional rental is sunk for the later decision about whether to admit a participant. Provided space remains available and there are no other relevant costs, accepting another customer at fifty dollars creates thirty dollars of additional contribution. The same rental payment was relevant before the booking commitment and irrelevant to the later marginal admission decision. The decision date determines which alternatives remain feasible and which costs can still be avoided.
+
+Managers can use the example to design a booking policy. Advance reservations might reveal whether demand is likely to exceed the threshold at which the second room becomes worthwhile. A flexible rental contract might allow the organization to postpone its commitment, but the flexibility may carry a fee. A waitlist could reveal unmet demand without requiring immediate expansion. Each arrangement changes either the information available at the decision date or the cost of changing capacity. Its value should be compared with its price rather than assumed to be free.
+
+This model also clarifies why break-even analysis should identify its relevant output range. The equation for the second room has a formal zero-profit solution at forty participants, but forty lies outside the range in which two rooms are required. It is not the relevant break-even threshold for choosing expansion. The appropriate comparison is between feasible alternatives: the maximum profit available with one room and the profit attainable with two rooms. A complete cost analysis checks the domain of each formula, the timing of commitments and the possibility of alternative uses of scarce capacity.
+
+## 8.15 — Economic depreciation, resale value and replacement decisions
+
+Durable assets complicate cost measurement because the purchase payment occurs at one date while productive services extend over many periods. Accounting depreciation allocates a recorded asset cost according to an accounting convention. Economic depreciation instead concerns the change in the asset's economic value over time. The two concepts may differ substantially when equipment becomes obsolete, used asset prices fluctuate or an asset's remaining productive life changes. Neither concept should be confused with the original cash payment when evaluating a decision made after that payment is irreversible.
+
+Consider a workshop that already owns a machine purchased several years ago. It can sell the machine today for 12,000 dollars, or retain it for one year and sell it for an expected 9,000 dollars at year end. Assume certainty for this example, no transaction costs and an annual opportunity cost of funds of five percent. Keeping the machine sacrifices the ability to invest the current sale proceeds. Those proceeds would grow to 12,600 dollars by year end. The year-end equivalent capital cost of keeping the machine is therefore 12,600 minus 9,000, or 3,600 dollars. This includes a 3,000 dollar decline in resale value and a 600 dollar financing opportunity cost.
+
+If the machine also requires 4,400 dollars of operating expenditure paid at year end, its total one-year economic cost is 8,000 dollars in year-end units. A rental alternative supplying exactly the same productive services costs 7,500 dollars at year end, including operation. Renting is cheaper by 500 dollars in this model. The original purchase price is irrelevant to this comparison except insofar as it affects current taxes, contractual obligations or other future consequences. The current resale opportunity, by contrast, is relevant because the decision determines whether it is realized.
+
+Present-value analysis produces the same ranking. Discounting the 8,000 dollar year-end equivalent cost gives approximately 7,619.05 dollars today. Discounting the rental gives approximately 7,142.86 dollars. The difference is approximately 476.19 dollars in present value. A common error is to compare a current payment directly with a future payment without converting them to a common date. Another is to add the entire historical purchase price to the opportunity cost of the current asset, thereby counting a cost that the present choice cannot change.
+
+The replacement decision becomes more complicated if the alternative changes output quality or productive capacity. Suppose retaining the machine permits 1,000 accepted units, while the rental permits 1,100. If the extra hundred units can be sold at an incremental net contribution of six dollars each, the rental yields an additional 600 dollars of year-end benefit beyond its 500 dollar cost advantage. The combined advantage is 1,100 dollars, provided the contribution estimate excludes costs already included in the rental comparison. If demand is limited to 1,000 units, the additional capacity may have no immediate sales value, although it could reduce delays or support future flexibility.
+
+A useful sensitivity analysis asks what resale value would reverse the decision. With operating costs of 4,400 dollars, retaining costs 17,000 dollars minus the year-end resale value. Setting this equal to the 7,500 dollar rental cost gives a threshold resale value of 9,500 dollars. Above that threshold, retaining is cheaper under the original equal-output assumptions; below it, renting is cheaper. This threshold is more informative than a single forecast when resale markets are uncertain. It tells the manager which estimate deserves further investigation.
+
+Real replacement studies should also consider maintenance risk, downtime, installation, taxes, disposal costs and the timing of payments. If the alternatives have different useful lives, a one-year comparison may be inadequate. A common planning horizon or an equivalent annual cost method can help, but only under clearly stated assumptions about replacement opportunities and discount rates. The objective is to compare the future consequences of feasible alternatives, not to defend past purchases or mechanically minimize reported accounting expense.
+
+| Year-end equivalent cost | Retain | Rent |
+| --- | --- | --- |
+| Capital opportunity cost | $3,600 | Included |
+| Operating expenditure | $4,400 | Included |
+| Total | $8,000 | $7,500 |
+
 ## Worked-data table
 
 | Output | Total cost | Average total cost | Marginal cost |
@@ -1999,6 +2708,10 @@ This example distinguishes accounting allocation, avoidable cost, opportunity co
 | 10 | 320 | 32.00 | 30 |
 | 15 | 495 | 33.00 | 40 |
 | 20 | 720 | 36.00 | 50 |
+
+## Chapter summary
+
+Economic profit subtracts explicit and implicit opportunity costs from revenue. Fixed, variable, average and marginal costs depend on the relevant decision and period. Contribution analysis, joint production, discounting, uncertainty and capacity steps require comparing feasible alternatives rather than relying mechanically on a single average cost or marginal condition.
 
 ## Assessment and solutions
 
@@ -2042,6 +2755,96 @@ This example distinguishes accounting allocation, avoidable cost, opportunity co
 
 **Answer:** Scope concerns joint products; scale concerns increasing the amount of production.
 
+### 11. Incremental contribution
+
+Calculate the contribution of 150 manuals priced at $18 with variable cost $14.
+
+**Answer:** 150(18 − 14) = $600.
+
+### 12. Displacement
+
+Find net contribution if 100 regular sales with $11 contribution each are displaced.
+
+**Answer:** 600 − 1,100 = −$500.
+
+### 13. Outsourcing
+
+Calculate incremental profit when 100 units cost $20 and 50 cost $14, with revenue $2,700.
+
+**Answer:** 2,700 − 2,000 − 700 = $0.
+
+### 14. Joint profit
+
+Find batch profit before further processing.
+
+**Answer:** 1,300 − 900 = $400.
+
+### 15. Incremental processing
+
+If further processing costs $250 instead of $180, what is its incremental gain?
+
+**Answer:** 240 − 250 = −$10.
+
+### 16. Opportunity cost
+
+Why does a forgone $90 rental change the processing decision?
+
+**Answer:** It is a benefit sacrificed by using the equipment for processing; net incremental gain becomes −$30.
+
+### 17. Discounted cost
+
+What is the three-year present value factor at ten percent?
+
+**Answer:** Approximately 2.48685.
+
+### 18. Investment premium
+
+What annual savings justify a $6,000 premium over three years at ten percent?
+
+**Answer:** Approximately $2,412.69 per year.
+
+### 19. Financing
+
+Why might the lower present-value-cost machine be infeasible?
+
+**Answer:** An initial cash or borrowing constraint can prevent purchase.
+
+### 20. Expected profit
+
+Calculate expected profit from the small classroom.
+
+**Answer:** 0.4(200) + 0.6(400) = $320.
+
+### 21. Probability threshold
+
+At what high-demand probability do the two fixed rooms tie?
+
+**Answer:** 5/6, approximately 83.33%.
+
+### 22. Option value
+
+What is the maximum option fee at the original probabilities?
+
+**Answer:** 0.6($100) = $60.
+
+### 23. Step cost
+
+Calculate incremental cost of moving from sixty to sixty-one participants.
+
+**Answer:** $600 additional rental + $20 materials = $620.
+
+### 24. Expansion threshold
+
+What minimum whole-number attendance makes two rooms strictly more profitable than sixty participants in one room?
+
+**Answer:** 81 participants: 30(81) − 1,200 = $1,230, above $1,200.
+
+### 25. Sunk rental
+
+If the second room is already rented and nonrefundable, what contribution does another $50 sale generate with $20 avoidable cost?
+
+**Answer:** $30, assuming spare capacity and no other relevant costs.
+
 ## Glossary
 
 - **Explicit cost:** Monetary payment or obligation.
@@ -2056,7 +2859,7 @@ This example distinguishes accounting allocation, avoidable cost, opportunity co
 - [OpenStax, Principles of Economics 3e — related chapter](https://openstax.org/books/principles-economics-3e/pages/7-introduction-to-production-costs-and-industry-structure)
 - [CORE Econ, The Economy 2.0: Microeconomics](https://books.core-econ.org/the-economy/microeconomics/index.html)
 
-Exposition word count (whitespace): 2097; assessment and glossary: 218.
+Exposition word count (whitespace): 5070; assessment and glossary: 529.
 
 
 # Chapter 9 — Perfect competition
@@ -2143,6 +2946,100 @@ Data on entry, exit and cost changes can help distinguish short-run from long-ru
 
 The competitive model is best understood as a benchmark against which evidence can be compared. It produces precise conditional predictions that help organize research. When those predictions fail, the next step is to examine which assumptions are inadequate and whether an alternative market structure offers a better explanation.
 
+## 9.9 — Heterogeneous firms and the allocation of production
+
+Identical firms are a useful teaching assumption, but competition does not require identical technologies. A producer near a railway terminal may have lower delivery costs than a producer farther away. Another may have more efficient machinery. If both sell an interchangeable product in a common market and cannot influence its price, both can behave as price takers despite their different costs.
+
+Suppose ten firms of type A have variable cost 4q + q² and ten firms of type B have variable cost 10q + q². Fixed costs are unavoidable in the short run. Each firm maximizes revenue less variable cost by producing where price equals marginal cost, provided positive production is worthwhile. The resulting individual supply functions are max(0, (P − 4)/2) and max(0, (P − 10)/2), respectively. At prices between four and ten dollars only type A supplies positive output. Above ten dollars both types produce.
+
+Market supply is therefore piecewise: zero below four dollars, 5P − 20 between four and ten dollars, and 10P − 70 above ten dollars. At the boundary price of ten dollars both formulas give thirty units. This continuity matters because the entry of an additional type into active production changes the slope rather than creating an arbitrary jump in output. The aggregate curve is obtained by adding quantities at a common price, not by adding prices at a common quantity.
+
+Let market demand be 330 − 10P. Equating demand with the upper supply segment gives P = 20 and market output of 130. The solution is indeed above ten dollars, so the selected segment is valid. Each A firm supplies eight units and each B firm supplies five. At these quantities both types have marginal cost of twenty dollars. The lower-cost firms produce more, but the cost of the last unit is the same across active firms.
+
+Why is this allocation important? Imagine transferring one unit of output from an A firm producing eight units to a B firm producing five. Before the transfer, their combined variable cost is 96 + 75 = 171 dollars. After the transfer, their combined variable cost is 77 + 96 = 173 dollars. The total quantity remains thirteen, but costs rise by two dollars. Equalizing marginal costs minimizes total variable cost in this convex example. For a finite transfer, the marginal costs change as output changes, so equal initial marginal costs do not imply that moving an entire unit is costless.
+
+This reasoning also clarifies the role of inactive firms. A firm with a marginal cost of the first unit above the market price should not be forced to produce merely to equalize output shares. Efficiency concerns the cost of satisfying demand, not the equal division of production among suppliers. Distributional concerns may justify separate policies, but they should not be confused with the technical cost-minimization result.
+
+An empirical analyst must distinguish a genuine cost advantage from a difference in product quality. If customers pay different prices because one product is more durable, treating the products as interchangeable may misrepresent demand. If prices differ because shipping costs are substantial, the relevant market may be regional rather than national. A useful competitive model specifies the product, location, time period and transaction conditions before estimating supply.
+
+## 9.10 — Capacity constraints and the marginal value of expansion
+
+The ability to increase production is often limited by physical capacity. A warehouse has a finite number of loading bays, a machine has a maximum operating speed, and a farm cannot instantly acquire additional irrigated acreage. These limits can bind even when the producer has no market power. A competitive firm facing a high price may wish to sell more than its existing equipment permits.
+
+Return to the chapter's firm with total cost 100 + 4q + q², but impose a maximum output of twelve units. The unconstrained optimum at a price above four dollars is (P − 4)/2. The constrained optimum is the smaller of that quantity and twelve, with zero output at prices at or below four dollars. At a price of twenty-four dollars the firm produces ten units and earns zero economic profit. At twenty-eight dollars it produces twelve units and earns forty-four dollars. At thirty-four dollars it still produces twelve units, but profit rises to 116 dollars.
+
+At the last price, marginal cost at capacity is twenty-eight dollars. The difference between price and marginal cost is six dollars. This is the local marginal value of relaxing the capacity constraint: a sufficiently small increase in feasible output increases optimized profit at approximately six dollars per additional unit of capacity. If capacity is expanded by exactly one unit, however, the variable cost of that unit is twenty-nine dollars, so the actual additional profit is five dollars. The distinction between a derivative and a finite change is useful whenever costs are nonlinear.
+
+A manager should not interpret this marginal value as an unconditional recommendation to purchase equipment. The equipment might cost more than the additional operating surplus, and the market price might decline before the investment is recovered. A capacity expansion is a long-run investment decision involving expected future cash flows, maintenance, installation time and the opportunity cost of capital. The short-run shadow value provides one input into that decision rather than a complete investment appraisal.
+
+At the industry level, simultaneous capacity limits can make supply highly inelastic over a short period. A demand increase may then raise prices substantially with little change in output. This outcome can occur even when each producer independently accepts the market price. Evidence of rising prices alone cannot distinguish capacity scarcity from strategic restriction of output. Analysts need information about utilization, inventories, costs, entry conditions and the availability of substitutes.
+
+Capacity is also time dependent. A factory might add an overtime shift next week but need a year to construct another building. Supply responsiveness therefore depends on the adjustment horizon. When comparing markets, specify whether the quantity response refers to a day, a month or several years. A policy that assumes immediate expansion may underestimate temporary price increases, while a policy that assumes permanently fixed capacity may overestimate long-run scarcity.
+
+## 9.11 — Production commitments and uncertain prices
+
+A price taker need not know the price at which its future output will sell. A grower chooses acreage before harvest, and a manufacturer may commit to a production run before orders arrive. The relevant decision is then based on the distribution of possible prices rather than a single observed price. The distinction between choosing output before and after uncertainty is resolved changes the economic problem even if the technology and competitive market structure remain unchanged.
+
+Suppose a producer has unavoidable fixed costs of 100 dollars and variable costs of 4q + q². Its selling price will be 12, 24 or 36 dollars with probabilities one quarter, one half and one quarter respectively. Assume the producer can sell all output at the realized price, has no influence over that price and evaluates decisions by expected monetary profit. Expected price is 24 dollars. Since output must be chosen before price is observed, expected revenue is 24q and expected profit is 24q − 100 − 4q − q². Maximizing this expression gives ten units. The resulting profits in the three states are −120, zero and 120 dollars. Expected profit is zero, but a loss is possible.
+
+Now suppose the producer can observe price before committing variable inputs, while fixed costs remain unavoidable. Optimal output is four, ten or sixteen units in the respective states. Profit becomes −84, zero or 156 dollars. Expected profit is 18 dollars. Perfect advance information combined with the ability to respond is worth 18 dollars per period relative to the original commitment. This is an upper bound on the value of imperfect information under these assumptions, not a guarantee that a forecasting subscription will pay for itself.
+
+The source of the gain is that a flexible producer avoids some expensive output in weak markets and exploits profitable opportunities in strong markets. A forecast arriving after production is irreversible cannot deliver this particular benefit. Similarly, an accurate forecast may have little value if equipment is already operating at its maximum capacity in every relevant state. Information and flexibility are complementary inputs: the usefulness of one depends on the availability of the other.
+
+Risk neutrality is an explicit assumption, not a universal description of business behavior. A small producer with limited cash reserves may be unable to survive a large loss even when expected profit is positive. Insurance, forward contracts and diversification may change the distribution of outcomes. A forward sale fixes a price for a specified quantity but can introduce obligations that become costly if actual production falls short. Comparing contracts requires considering both the selling price and the obligations attached to it.
+
+## 9.12 — Inventory and competition across time
+
+A producer holding a storable commodity faces a choice between selling now and retaining inventory for later sale. The opportunity cost of storage includes the return that could have been earned on immediate sale proceeds. Suppose a grain producer holds 1,000 units worth twenty dollars each today. Annual storage costs are eighty cents per original unit, payable at the end of the year, and the annual opportunity cost of capital is five percent. Assume no deterioration initially. Selling immediately and investing the proceeds yields 21,000 dollars after one year. Storage must yield at least that amount after paying 800 dollars in storage expenses. The break-even future price is therefore 21.80 dollars.
+
+If two percent of the grain deteriorates, only 980 units can be sold. The break-even price rises to 21,800 divided by 980, or approximately 22.24 dollars. At a future price of 23 dollars, the net proceeds are 21,740 dollars, giving an advantage of 740 dollars over immediate sale. These comparisons are made at a common future date; comparing undiscounted receipts at different dates would omit a relevant opportunity cost.
+
+Storage can shift supply between periods. If many competitive producers anticipate higher future prices, their independent decisions to retain inventory can reduce current availability and increase future availability. This response can moderate price differences across time, although storage limits, financing constraints and uncertainty prevent complete equalization. Perishable products have much less scope for this adjustment than durable commodities. A temporary supply disruption can therefore produce very different price patterns across otherwise similar markets.
+
+The existence of inventory does not establish that sellers are manipulating prices. To distinguish ordinary intertemporal allocation from strategic withholding, an analyst would need evidence about market power, storage costs, expected prices, contractual commitments and feasible alternative sales. The competitive benchmark supplies a reason why withholding some output may be individually rational even for a seller that cannot influence price.
+
+## 9.13 — Spatial arbitrage and delivered prices
+
+A market price is meaningful only when the terms of delivery are specified. A quotation at a farm gate is not directly comparable with a quotation at a distant processing facility. Even if the physical commodity is identical, the buyer at the processing facility receives a different bundle of services: the commodity has been transported, handled and made available at a particular location. Competitive analysis must compare prices after accounting for these services.
+
+Suppose a grain merchant can purchase a standardized commodity for 42 dollars per unit in region A and sell it for 49 dollars in region B. Freight costs four dollars and inspection and handling cost 1.50 dollars per unit. The merchant's contribution before shipment-level fixed costs is 49 − 42 − 4 − 1.50 = 1.50 dollars per unit. A shipment of 200 units contributes 300 dollars. If arranging the shipment requires an additional 180 dollars that can be avoided by not shipping, the net gain is 120 dollars. The minimum shipment size for a nonnegative gain is 120 units, assuming the quoted prices and per-unit costs remain unchanged.
+
+The incentive to purchase in a low-price region and resell in a high-price region is called spatial arbitrage. When many merchants act on this incentive, their purchases increase demand in the source region and their deliveries increase supply in the destination region. The price difference may narrow, but competition does not require it to disappear. A price difference equal to the marginal transfer cost can persist without providing a profitable opportunity for additional trade.
+
+The direction of trade matters. If the cost of moving goods from A to B is 5.50 dollars and the reverse movement costs eight dollars, the no-arbitrage conditions are that the B price cannot exceed the A price by more than 5.50 dollars and the A price cannot exceed the B price by more than eight dollars, assuming unconstrained trade and no other costs. A price difference inside this interval does not justify a shipment in either direction. The interval is asymmetric because the transportation technology is asymmetric.
+
+Consider what happens when a bridge closure raises the cost of delivery from A to B. Before the closure, merchants may have been earning no economic profit on the marginal shipment. The higher freight cost makes that shipment unprofitable at the old prices. Some merchants reduce shipments, leaving more goods in A and fewer in B. Other things equal, the source price falls and the destination price rises until the remaining trade is consistent with the new costs. The size of each price change depends on local demand and supply responsiveness; it cannot be inferred from the freight change alone.
+
+An empirical investigation should use comparable grades, contract dates, delivery terms and units. A researcher who compares a wholesale price with a retail price without subtracting distribution services may mistakenly attribute the difference to market power. Conversely, a persistent price difference larger than measured transfer costs is a reason to investigate capacity limits, quality differences, contractual restrictions or barriers to entry. It is not conclusive evidence of any single explanation.
+
+The model also explains why a small local producer can be a price taker without receiving the same price as a producer elsewhere. If the destination price is effectively given and the producer must pay freight, the relevant marginal revenue is the destination price less the marginal delivery cost. Production decisions should be based on this net price rather than the headline quotation. A producer choosing between two destinations should compare the net returns and account for any limits on shipment volume or contractual commitments.
+
+## 9.14 — Discrete production and nonconvex operating costs
+
+The familiar condition that price equals marginal cost assumes that output can vary continuously and that the candidate solution is a maximum. Many actual producers operate in batches, shifts or other indivisible increments. A bakery may need to run an entire oven cycle, while a processor may need to activate a complete production line. In these settings, comparing total profit across feasible alternatives is more reliable than mechanically solving a smooth equation.
+
+Suppose a price-taking workshop can produce zero, one, two or three batches per day, with each batch containing ten units. Unavoidable daily fixed cost is 90 dollars. Variable costs at the four feasible outputs are respectively zero, 70, 160 and 300 dollars. At a market price of 11 dollars per unit, revenues are zero, 110, 220 and 330 dollars. The corresponding economic profits are −90, −50, −30 and −60 dollars. Two batches are optimal even though the firm loses money. The first batch adds 40 dollars to contribution, the second adds 20 dollars, and the third subtracts 30 dollars.
+
+The incremental costs per unit for successive batches are seven, nine and fourteen dollars. At a price between nine and fourteen dollars, the firm chooses two batches. At exactly nine dollars, one and two batches yield equal profit. At exactly fourteen dollars, two and three batches yield equal profit. At prices below seven dollars, zero production is optimal. Thus the firm's supply is a step function, and at threshold prices more than one quantity can be optimal. This is not a failure of profit maximization; it is a consequence of the feasible production set.
+
+Now introduce an avoidable startup cost of 60 dollars whenever the workshop operates. This cost is additional to the variable costs and is not incurred at zero output. At a price of 11 dollars, the best positive output remains two batches, but its profit falls to −90 dollars. Shutdown and two batches now tie. At a price of ten dollars, two batches contribute only 40 dollars before startup, so shutdown is preferable. A comparison of price with the incremental cost of the last batch alone would miss the startup decision.
+
+This distinction is important when constructing a supply curve. A cost that is fixed with respect to positive output is not necessarily unavoidable. An operating permit already paid for the day is sunk for the current decision, whereas an activation fee payable only if a line starts is avoidable. Both may look like fixed costs in an accounting table, but only the second changes the comparison between operating and shutting down. The relevant cost classification depends on the decision horizon and the available alternatives.
+
+The same principle applies to a firm considering an additional shift. The wage of a supervisor required only when the shift opens may be fixed across all positive output levels during that shift. A firm should compare the contribution of the entire additional shift with that supervisor cost, not allocate the cost arbitrarily to the final unit. If the shift is opened, subsequent output choices may depend on different marginal costs. Separating the activation decision from the conditional output decision makes the analysis transparent.
+
+At the industry level, many firms with different batch sizes and activation thresholds may generate a smoother aggregate supply curve than any individual firm. However, if firms share similar technologies and face the same activation costs, their responses may be concentrated around common price thresholds. A small price change can then produce a large change in aggregate output. Analysts should avoid assuming that a smooth fitted supply curve accurately predicts behavior near such thresholds without checking the underlying production arrangements.
+
+## 9.15 — Tax incidence across time horizons
+
+A competitive market can transmit a tax through prices even when the legal obligation to remit it falls entirely on sellers. To see this, return to the industry with twenty identical firms and demand Qd = 440 − 10P. Suppose a tax of six dollars applies to each unit sold. Write Pb for the price paid by buyers and Ps for the net price retained by sellers. The tax requires Pb = Ps + 6, while market clearing requires 440 − 10Pb = 10Ps − 40. Substitution gives Ps = 21, Pb = 27 and quantity 170. Each of the twenty firms produces 8.5 units, compared with ten before the tax. This is a short-run calculation with the number of firms held fixed.
+
+The government collects 6 × 170 = 1,020 dollars. Consumer surplus falls from 2,000 to 1,445 dollars, and producer surplus falls by the same amount. Total surplus, including government receipts, declines by 90 dollars. The lost gains from trade form a triangle with base thirty units and height six dollars. This welfare calculation assumes that the original market has no external costs or benefits and that collecting the tax uses no additional resources. It does not establish that the tax is undesirable when revenue finances valuable public services or when production causes environmental damage.
+
+The distinction between short-run and long-run adjustment matters here. At the net price of 21 dollars, each firm earns an economic loss of 27.75 dollars: its contribution toward fixed cost is 8.5 squared, or 72.25 dollars, against fixed cost of 100. If the tax persists and firms can exit, a constant-cost industry with free entry and exit eventually requires a net price of 24 dollars to cover minimum average total cost. The buyer price then becomes 30 dollars, and demand falls to 140 units. Fourteen identical firms producing ten units each can supply this quantity. In this particular model, buyers ultimately bear the full price increase, whereas the short-run price increase was only three dollars. The change in incidence arises from the ability of capital and other resources to leave the industry, not from a change in the legal tax obligation.
+
+This example also illustrates why a policy evaluation must identify the relevant time horizon. A survey conducted immediately after a tax takes effect may capture losses among existing businesses that do not persist after entry and exit have adjusted. Conversely, a long-run equilibrium comparison can conceal transition costs borne by workers and owners. Neither comparison alone measures the entire adjustment path.
+
 ## Worked-data table
 
 | Price | Firm output | Revenue | Profit |
@@ -2193,6 +3090,96 @@ The competitive model is best understood as a benchmark against which evidence c
 
 **Answer:** Private marginal cost does not equal social marginal opportunity cost.
 
+### 11. Heterogeneous supply
+
+At P = 16, find each A and B firm's output.
+
+**Answer:** A produces six and B produces three.
+
+### 12. Aggregate supply
+
+Find total output at P = 16 with ten firms of each type.
+
+**Answer:** 10 × 6 + 10 × 3 = 90.
+
+### 13. Inactive producers
+
+Find total supply at P = 8.
+
+**Answer:** Each A firm produces two and B produces zero, giving twenty units.
+
+### 14. Capacity threshold
+
+At what price does the twelve-unit limit first bind?
+
+**Answer:** P = 4 + 2 × 12 = 28.
+
+### 15. Finite expansion
+
+At P = 34, find the profit gain from expanding capacity from twelve to thirteen.
+
+**Answer:** Revenue rises by 34 and variable cost by 4 + 169 − 144 = 29; profit rises by five dollars.
+
+### 16. Scarcity and market power
+
+Does a binding capacity limit prove that a firm has market power?
+
+**Answer:** No. A price taker may face a physical production constraint.
+
+### 17. Expected price
+
+Find expected price in section 9.11.
+
+**Answer:** 0.25 × 12 + 0.5 × 24 + 0.25 × 36 = 24 dollars.
+
+### 18. Committed production
+
+Find optimal output before price is observed.
+
+**Answer:** Set expected price equal to marginal cost: 24 = 4 + 2q, so q = 10.
+
+### 19. Value of flexibility
+
+Find expected profit with flexible production.
+
+**Answer:** 0.25 × (−84) + 0.5 × 0 + 0.25 × 156 = 18 dollars.
+
+### 20. Storage threshold
+
+Find the break-even future price without deterioration.
+
+**Answer:** (21,000 + 800) / 1,000 = 21.80 dollars.
+
+### 21. Storage losses
+
+Find the advantage of storage at a future price of 23 dollars with two percent deterioration.
+
+**Answer:** 980 × 23 − 800 − 21,000 = 740 dollars.
+
+### 22. Delivered price
+
+At the original regional prices, find the net gain on 200 units after the 180 dollar shipment cost.
+
+**Answer:** 200 × (49 − 42 − 5.50) − 180 = 120 dollars.
+
+### 23. Reverse trade
+
+If A costs 42 and B costs 36, is reverse trade profitable at an eight dollar transfer cost?
+
+**Answer:** No. The price difference is six dollars, less than eight.
+
+### 24. Batch production
+
+At a price of 13 dollars without startup costs, find the optimal batch count.
+
+**Answer:** Profits at zero through three batches are −90, −30, 10 and 0 dollars. Two batches maximize profit.
+
+### 25. Startup decision
+
+At a price of ten dollars with a 60 dollar startup cost, compare shutdown and two batches.
+
+**Answer:** Shutdown loses 90 dollars; two batches yield 200 − 160 − 60 − 90 = −110 dollars. Shutdown is better, and the other positive quantities also yield less.
+
 ## Glossary
 
 - **Price taker:** Agent treating the market price as given.
@@ -2207,4 +3194,4 @@ The competitive model is best understood as a benchmark against which evidence c
 - [OpenStax, Principles of Economics 3e — related chapter](https://openstax.org/books/principles-economics-3e/pages/8-introduction-to-perfect-competition)
 - [CORE Econ, The Economy 2.0: Microeconomics](https://books.core-econ.org/the-economy/microeconomics/index.html)
 
-Exposition word count (whitespace): 1825; assessment and glossary: 261.
+Exposition word count (whitespace, excluding headings and table rows; includes inline mathematical notation): 5208; assessment and glossary: recount pending.
