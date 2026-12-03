@@ -1641,6 +1641,14 @@ Distinguish an extensive margin, such as whether a person purchases at all, from
 
 A clear research report states its outcome measure, population, price definition and comparison method before giving an elasticity estimate. It explains whether the estimate describes a short-run change, a long-run adjustment, or a purely hypothetical model. These practices are essential when transferring numerical estimates between markets. A precise number attached to an unsuitable outcome definition is less useful than a carefully qualified estimate attached to the right question.
 
+## 5.17 — Elasticity when a bill includes fixed charges
+
+A price elasticity describes a response to a specified price, not necessarily to the average amount paid per unit. Many services combine a fixed access charge with a usage charge. A household deciding whether to consume another unit of electricity faces the usage charge, provided that consumption does not move it into another tariff tier. Dividing the entire bill by consumption instead produces an average price that changes mechanically when consumption changes. Treating this average as the causal price can therefore distort estimates of responsiveness.
+
+Consider a fictional household paying a monthly access charge of twenty dollars plus fifteen cents per kilowatt-hour. At one thousand kilowatt-hours its bill is 170 dollars. The supplier raises the access charge to forty dollars but leaves the usage charge unchanged. At the original consumption level the bill rises to 190 dollars, yet the marginal cost of another kilowatt-hour remains fifteen cents. The household may still reduce consumption because its disposable income has fallen, but that is not the same experiment as raising the usage charge. A household that can disconnect entirely also faces a participation decision that an already connected household does not face on each additional unit.
+
+Now hold the access charge at twenty dollars and raise the usage charge to eighteen cents. If the initial local usage elasticity is negative 0.4, a first-order approximation predicts an eight percent reduction in consumption, to 920 kilowatt-hours. The resulting bill is 185.60 dollars. This estimate is conditional on the household remaining connected and other relevant factors being unchanged. It is not an exact forecast for a finite price change. Analysts evaluating affordability should report the fixed charge, marginal charge, consumption and total bill separately. A policy that lowers the usage charge while raising the fixed charge can improve incentives for additional consumption while making access less affordable for low-use households. The distributional consequences cannot be inferred from a single average elasticity.
+
 ## Worked-data table
 
 | Price | Quantity | Revenue | Point elasticity |
@@ -3040,6 +3048,14 @@ The distinction between short-run and long-run adjustment matters here. At the n
 
 This example also illustrates why a policy evaluation must identify the relevant time horizon. A survey conducted immediately after a tax takes effect may capture losses among existing businesses that do not persist after entry and exit have adjusted. Conversely, a long-run equilibrium comparison can conceal transition costs borne by workers and owners. Neither comparison alone measures the entire adjustment path.
 
+## 9.16 — Competitive supply and avoidable maintenance
+
+A competitive producer may face maintenance decisions that affect both current output and future productive capacity. A cost that is avoidable today is not necessarily costless to avoid over the full planning horizon. Deferring maintenance can release resources immediately while increasing the probability of a breakdown later. The relevant economic comparison includes expected future losses as well as current expenses. This extends the static shutdown rule without contradicting it: the producer still compares incremental benefits and opportunity costs, but the consequences span multiple periods.
+
+Consider a fictional grain processing firm that takes the market price as given. Preventive maintenance costs 600 dollars today and reduces the probability of a breakdown next month from twenty percent to five percent. A breakdown would cause 5,000 dollars in lost contribution margin and repair costs combined, measured relative to uninterrupted operation. Assume risk neutrality, no other effects, and a monthly discount rate of one percent. The expected avoided loss next month is 750 dollars, and its present value is approximately 742.57 dollars. Maintenance therefore yields an expected net present benefit of approximately 142.57 dollars. If the potential breakdown loss were only 3,000 dollars, the present value of the expected avoided loss would instead be approximately 445.54 dollars, below the maintenance cost.
+
+The firm does not need market power for this investment to be worthwhile. Its incentive comes from reducing expected costs at the prevailing price. A higher expected market price can increase the contribution margin lost during a breakdown and thereby increase the value of reliability. Conversely, an anticipated seasonal closure may reduce that value. An industry supply forecast that ignores maintenance schedules may consequently overstate output during peak periods. When firms share a common maintenance season or depend on the same repair contractors, their capacity interruptions can be correlated. The aggregate supply response then depends not merely on the number of firms but on the timing and dependence of their production constraints.
+
 ## Worked-data table
 
 | Price | Firm output | Revenue | Profit |
@@ -3047,6 +3063,10 @@ This example also illustrates why a policy evaluation must identify the relevant
 | 14 | 5 | 70 | -75 |
 | 24 | 10 | 240 | 0 |
 | 34 | 15 | 510 | 125 |
+
+## Chapter summary
+
+Competitive firms take market prices as given and compare incremental revenue with incremental opportunity cost. Shutdown depends on avoidable costs, whereas exit depends on longer-run alternatives. Industry supply aggregates feasible firm choices; entry, exit, capacity, technology and uncertainty shape adjustment. Welfare conclusions require attention to external costs and other departures from the competitive benchmark.
 
 ## Assessment and solutions
 
