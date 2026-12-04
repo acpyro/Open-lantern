@@ -3235,3 +3235,66 @@ At a price of ten dollars with a 60 dollar startup cost, compare shutdown and tw
 - [CORE Econ, The Economy 2.0: Microeconomics](https://books.core-econ.org/the-economy/microeconomics/index.html)
 
 Exposition word count (whitespace, excluding headings and table rows; includes inline mathematical notation): 5208; assessment and glossary: recount pending.
+
+# Chapter 10 — Monopoly and market power
+
+Draft in progress — independent academic review pending.
+
+## 10.1 — Market power and the relevant market
+
+Market power is the ability to influence the terms on which exchange occurs rather than accepting a price determined independently of one's own decisions. A monopoly is the limiting case in which one supplier serves a defined market. The definition requires care: a sole seller in a neighborhood may face competition from sellers elsewhere, delivery services, or alternative products. A market definition is therefore a hypothesis about substitution, not simply a count of business names.
+
+Suppose a town has one supplier of laboratory-grade ice. Restaurants can substitute ordinary ice, but a laboratory may require a certified product with documented purity. A price increase might cause restaurants to switch immediately while laboratories continue purchasing. The appropriate market for analyzing the laboratory service could be narrower than the market for frozen water. Evidence about switching costs, transport, certification and available capacity helps determine whether that distinction matters. The analyst must also specify the time horizon, because buyers who cannot switch this week may qualify another supplier next year.
+
+Barriers to entry can arise from economies of scale, exclusive legal rights, control of scarce inputs, or the cost of developing a trusted distribution system. A patent can temporarily protect an invention, but it need not eliminate competition from different technologies. Likewise, a large sunk investment may deter entry without making it impossible. Distinguish the cost of entering from the cost of operating after entry: an incumbent may continue selling at a price that would not justify a new entrant's initial investment. Persistent profits are evidence worth investigating, not proof of a particular barrier or of unlawful conduct.
+
+## 10.2 — Marginal revenue and the output decision
+
+A single-price monopolist that faces downward-sloping demand must ordinarily lower the price to sell additional units. The extra revenue from the new unit is partly offset by the lower revenue on units that would otherwise have sold at the old price. This is why marginal revenue lies below price for a differentiable downward-sloping inverse demand curve.
+
+Let inverse demand be P = 100 − 2Q and total cost be TC = 200 + 20Q. Revenue is 100Q − 2Q², so marginal revenue is 100 − 4Q. Marginal cost is 20. Equating marginal revenue and marginal cost yields Q = 20; substituting into demand gives P = 60. Profit is 1,200 − 600 = 600. The second derivative of profit is −4, confirming a maximum in the feasible interval. If the fixed cost is avoidable, the firm also compares this profit with zero from not operating. If the fixed cost is sunk, the shutdown comparison instead concerns avoidable operating costs.
+
+At Q = 19, profit is 598; at Q = 21, profit is also 598. These checks show that the first-order condition identifies the peak rather than merely a point where two curves cross. The demand curve determines the selling price after output is selected. Setting price equal to marginal revenue would incorrectly imply a price of 20 at output 20, even though buyers would pay 60 at that quantity.
+
+A monopoly has no supply curve independent of demand in the usual competitive sense. Two demand curves can intersect at the same price but have different slopes, and therefore different marginal revenues. The firm's optimal quantity depends on both the willingness to pay and the rate at which price must fall to expand sales.
+
+## 10.3 — Welfare and the fixed-cost qualification
+
+In the preceding model, the efficient positive output is 40 because willingness to pay equals marginal cost there. Consumer surplus at monopoly output is one half times 20 times 40, or 400. Producer surplus before fixed cost is 800, so total surplus after the fixed cost is 1,000. At efficient output, consumer surplus is 1,600 and producer surplus before fixed cost is zero; subtracting the same fixed cost gives total surplus of 1,400. The difference of 400 is the deadweight loss from restricted output.
+
+The fixed cost matters when deciding whether the market should operate at all. A marginal-cost pricing rule can identify the efficient quantity conditional on operation while failing to cover the cost of establishing the service. If the fixed cost exceeded the total gross gains from exchange, opening the market would not be efficient under these assumptions. The welfare comparison also assumes no externalities and treats monetary willingness to pay as the measure of benefits. It does not establish that the resulting distribution is fair.
+
+A transfer of surplus from consumers to producers is distinct from a loss of total surplus. When a price increase changes who receives money without changing production or resource use, the transfer itself does not destroy resources. However, excluded transactions, costly efforts to preserve exclusive privileges, and inefficient production can reduce total surplus. These mechanisms should be identified separately rather than added together without evidence.
+
+# Chapter 11 — Monopolistic competition and oligopoly
+
+Draft in progress — independent academic review pending.
+
+## 11.1 — Differentiation and substitution
+
+Many markets contain multiple sellers whose products are similar but not identical. A bakery may distinguish itself through location, opening hours, ingredients, reliability or customer service. Buyers can switch to another bakery, but switching may involve sacrificing a valued attribute. The seller consequently faces a downward-sloping demand curve even when entry is relatively easy.
+
+Monopolistic competition describes a benchmark with many differentiated sellers and relatively free entry. In the short run, a firm may earn positive economic profit. Entry can reduce the demand facing existing firms as buyers distribute their purchases among more alternatives. In a symmetric long-run equilibrium with free entry, economic profit tends toward zero. This is a conditional model result, not a claim that every actual differentiated seller earns exactly zero.
+
+Consider a firm with inverse demand P = 50 − Q and cost TC = 100 + 10Q + Q². Marginal revenue is 50 − 2Q and marginal cost is 10 + 2Q. Equating them gives Q = 10, P = 40, revenue 400 and cost 300, yielding profit 100. If entry shifts inverse demand to P = a − Q, the optimal positive quantity is (a − 10)/4. Substituting this into profit gives (a − 10)²/8 − 100. Zero profit occurs when a = 10 + √800, approximately 38.28, and Q is approximately 7.07. At that point price equals average total cost but exceeds marginal cost. Minimum average cost occurs at Q = 10. The firm therefore operates below its minimum-average-cost scale in this example.
+
+The apparent excess capacity is not automatically a reason to eliminate differentiated products. Consumers may value variety enough to justify the duplication of fixed costs. Evaluating the number of varieties requires comparing those benefits with the resources used to provide them, not merely observing that each firm could produce more cheaply at a larger scale.
+
+## 11.2 — Cournot quantity competition
+
+Oligopoly models focus on strategic interdependence. When a few firms account for a substantial share of sales, each firm's decision may materially change the payoff of its rivals. A best response is the action that maximizes a firm's payoff given the actions of other firms. A Nash equilibrium is a set of actions in which each is a best response to the others.
+
+Consider two firms with market inverse demand P = 120 − q1 − q2 and constant marginal cost 30. Firm one's profit is (90 − q1 − q2)q1, assuming no fixed costs. Differentiating with respect to its own output while holding rival output constant yields 90 − 2q1 − q2. Its best response is q1 = max(0, (90 − q2)/2). Firm two has the symmetric best response. Solving both equations gives q1 = q2 = 30. Total output is 60, price is 60, and each firm's profit is 900.
+
+If firm two produces 30, firm one would earn 875 at output 25 and 875 at output 35. Neither deviation improves on 900. If the firms instead jointly maximized total profit, total output would be 45 and price 75. Equal division would give each 1,012.50, but a firm facing rival output 22.5 would prefer output 33.75. This illustrates why joint profit maximization is not generally a Nash equilibrium of the one-period quantity game.
+
+The model assumes simultaneous quantity commitments, identical products, known demand and costs, and no capacity constraint. Changing the timing or the strategic variable can change the prediction. A market with advance production commitments may resemble quantity competition more closely than a market in which firms can instantly adjust output after posting prices.
+
+## 11.3 — Price competition and capacity
+
+In the simplest Bertrand model, two firms sell identical goods, have equal constant marginal costs, and can supply all buyers at their posted prices. Buyers purchase from the cheaper firm, splitting demand at equal prices. Any common price above marginal cost can be undercut by a small amount, allowing one firm to capture the market. Under these assumptions the equilibrium price equals marginal cost.
+
+This conclusion does not contradict the Cournot result. The models specify different decisions and different consequences of unilateral deviations. If capacity is limited, a firm that undercuts its rival may be unable to serve all customers. If products differ, a price reduction may attract only some rival customers. If prices are costly to change or buyers lack information, the immediate switching assumption may also fail.
+
+A useful applied investigation starts with the institutional details: when prices are set, when production is committed, whether customers can compare offers, and how quickly suppliers can expand capacity. These observations guide the choice of model. A concentration measure by itself cannot tell the analyst whether quantity competition, price competition, bargaining or another mechanism is most appropriate.
+
