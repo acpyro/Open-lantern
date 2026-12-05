@@ -3401,6 +3401,113 @@ Financial net present value should not be confused with social net present value
 
 The example illustrates why monopoly regulation must consider the dynamic incentives created by its rules. Low current prices, efficient operation, adequate investment and fair access are distinct objectives. A defensible regulatory decision identifies the trade-offs explicitly and tests whether its conclusions survive plausible changes in costs, demand and the discount rate.
 
+
+
+## Chapter 10 — Practice questions and solutions
+
+Attempt each question before reading the solution. Monetary values are hypothetical; assume continuous quantities unless stated otherwise.
+
+1. Demand is P = 100 − Q and marginal cost is 20. Find monopoly output and price.
+
+   **Solution:** MR = 100 − 2Q; Q = 40, P = 60.
+
+2. For question 1, find efficient output.
+
+   **Solution:** P = MC gives Q = 80.
+
+3. Calculate monopoly deadweight loss in question 1.
+
+   **Solution:** 0.5 × 40 × 40 = 800.
+
+4. Find consumer surplus at the monopoly outcome.
+
+   **Solution:** 0.5 × 40 × 40 = 800.
+
+5. Find operating profit before fixed costs.
+
+   **Solution:** (60 − 20) × 40 = 1,600.
+
+6. If fixed cost is 1,800 and avoidable only on exit, should the firm enter?
+
+   **Solution:** No; economic profit is −200.
+
+7. If that fixed cost is already sunk, should it produce this period?
+
+   **Solution:** Yes; operating contribution is positive.
+
+8. Demand elasticity is −4 and marginal cost is 30. Find the interior monopoly price using the Lerner condition.
+
+   **Solution:** (P − 30)/P = 1/4, so P = 40.
+
+9. Why is a monopoly supply curve generally not independent of demand?
+
+   **Solution:** Optimal output depends on marginal revenue, which depends on demand.
+
+10. A utility has cost C = 600 + 10Q. Find average cost at Q = 100.
+
+   **Solution:** 16.
+
+11. At marginal-cost pricing and Q = 100, what deficit arises?
+
+   **Solution:** 600, the fixed cost.
+
+12. Two customer groups have different elasticities. What conditions permit separate prices?
+
+   **Solution:** Identifiable groups, market power and limited resale or arbitrage.
+
+13. A buyer values two products at 12 and 3; another at 3 and 12. With zero marginal costs, compare a bundle priced at 15 with separate prices of 12.
+
+   **Solution:** Bundle revenue 30 versus separate revenue 24, assuming purchase at indifference.
+
+14. Individual demand is P = 50 − Q, MC = 10. Find maximum access fee at usage price 10.
+
+   **Solution:** Consumer surplus = 0.5 × 40 × 40 = 800.
+
+15. Why might that fee exclude other consumers?
+
+   **Solution:** Their surplus at the usage price may be below 800.
+
+16. A license yields 90,000 before allocation costs; applicants waste 30,000 in real resources. Find remaining producer surplus net of those costs.
+
+   **Solution:** 60,000, excluding consumer effects.
+
+17. Instead the winner pays government 70,000. Is that payment itself a real resource cost?
+
+   **Solution:** No; it is a transfer, though administration and financing can have costs.
+
+18. A maintenance cut saves 40,000 but raises outage probability by 0.03; outage damage is 2 million. Find expected net social effect.
+
+   **Solution:** 40,000 − 60,000 = −20,000.
+
+19. A project costs 100 today and returns 110 next year. Find NPV at 10%.
+
+   **Solution:** Zero.
+
+20. At 5%, find NPV of the same project.
+
+   **Solution:** 110/1.05 − 100 ≈ 4.76.
+
+21. Why can a credible regulatory rule increase investment?
+
+   **Solution:** It reduces uncertainty about future recovery of sunk expenditures.
+
+22. Does a patent imply monopoly over all substitutes?
+
+   **Solution:** No; competing technologies can constrain pricing.
+
+23. A network service has many users. What evidence would distinguish network benefits from switching costs?
+
+   **Solution:** Compare value from additional users with costs incurred when migrating while controlling for quality.
+
+24. Why can a price cap reduce service quality?
+
+   **Solution:** If quality is costly and poorly monitored, the firm may save money by reducing it.
+
+25. Explain why positive economic profit alone does not establish illegal conduct.
+
+   **Solution:** Profit may reflect innovation, scarcity or temporary advantages; conduct and market evidence must be examined separately.
+
+
 # Chapter 11 — Monopolistic competition and oligopoly
 
 Draft in progress — independent academic review pending.
@@ -3577,3 +3684,108 @@ Consider a practical illustration involving manufacturers of industrial sensors.
 Intellectual property protection can allow innovators to recover research expenditure by limiting certain forms of imitation. The resulting market power can also raise prices or delay adoption. The economic trade-off is between incentives to create knowledge and opportunities to use knowledge once it exists. The appropriate balance depends on the cost of innovation, the ease of imitation, the availability of substitutes and the duration of protection. Public research, prizes and grants offer alternative or complementary mechanisms, each with different information requirements and risks.
 
 Market concentration alone cannot determine the strength of innovation incentives. An incumbent may have the financial resources to undertake expensive research, while a smaller rival may have a stronger incentive to develop a disruptive alternative. An empirical assessment should distinguish research spending from successful innovation and examine consumer outcomes, entry conditions and the diffusion of useful knowledge. Higher spending is an input, not proof of greater social benefit.
+
+
+## Chapter 11 — Practice questions and solutions
+
+Attempt each question before reading the solution. Monetary values are hypothetical; assume continuous quantities unless stated otherwise.
+
+1. Three firms have shares 50%, 30%, 20%. Compute HHI on the 0–10,000 scale.
+
+   **Solution:** 2500 + 900 + 400 = 3800.
+
+2. If the smaller firms merge, compute the new HHI.
+
+   **Solution:** 5000; increase 1200.
+
+3. Why does HHI depend on market definition?
+
+   **Solution:** Changing included substitutes changes the firms and their shares.
+
+4. In Cournot duopoly P = 90 − Q, MC = 30. Find symmetric output per firm.
+
+   **Solution:** (90 − 30)/3 = 20.
+
+5. Find price and each firm's operating profit in question 4.
+
+   **Solution:** P = 50; profit = 400.
+
+6. Find competitive total output for question 4.
+
+   **Solution:** 60.
+
+7. With a Stackelberg leader under the same demand and costs, find leader and follower quantities.
+
+   **Solution:** Leader 30, follower 15.
+
+8. Find Stackelberg price.
+
+   **Solution:** 45.
+
+9. Under homogeneous Bertrand competition with identical MC = 30 and unlimited capacity, find standard equilibrium price.
+
+   **Solution:** 30.
+
+10. Why might capacity constraints invalidate question 9?
+
+   **Solution:** A low-priced firm may be unable to serve all demand.
+
+11. A firm sells 40 units at price 20, MC 10, capacity 40. What happens to contribution if it cuts price to 19 with unchanged sales?
+
+   **Solution:** Falls from 400 to 360.
+
+12. A consumer can buy now for 30 or search for a 22 offer with probability 0.5. What is the maximum risk-neutral search cost?
+
+   **Solution:** 4.
+
+13. At search cost 3, what is expected total expenditure?
+
+   **Solution:** 29.
+
+14. Two stores at opposite ends of a unit interval charge 10 and 12; travel cost is 4 per unit distance. Find store A share under uniform full coverage.
+
+   **Solution:** (12 − 10 + 4)/8 = 0.75.
+
+15. A differentiated product loses 100 sales; 30 switch to a rival. Find diversion ratio.
+
+   **Solution:** 0.30.
+
+16. If the rival margin is 20, find gross upward pricing pressure per lost unit after merger.
+
+   **Solution:** 6.
+
+17. If marginal cost falls by 4, find simplified net pressure.
+
+   **Solution:** 2; not a predicted price increase.
+
+18. Market demand Q = 200 − 2P and fringe supply Q = P. Find residual demand.
+
+   **Solution:** Qr = 200 − 3P.
+
+19. With dominant firm MC = 20, find its optimal output.
+
+   **Solution:** 70.
+
+20. If fringe capacity is 30, find dominant output and price in the binding region.
+
+   **Solution:** 65 and 52.50; check the boundary and other region.
+
+21. Research costs 100, succeeds with probability 0.6 and yields 200 if successful. Find expected net private return.
+
+   **Solution:** 20.
+
+22. If success also yields external benefits of 50, find expected net social return assuming no transfers or double counting.
+
+   **Solution:** 50.
+
+23. An entrant earns 30 if accommodated and −20 if fought; incumbent earns 60 if accommodating and 10 if fighting. What is the backward-induction outcome?
+
+   **Solution:** Entry and accommodation.
+
+24. Why can identical prices arise without coordination?
+
+   **Solution:** Common costs, demand shocks and independent competitive responses.
+
+25. Why can free entry yield zero economic profit but positive markup?
+
+   **Solution:** Differentiated firms can charge above marginal cost while revenue just covers total economic cost.
