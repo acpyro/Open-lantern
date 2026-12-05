@@ -3306,6 +3306,24 @@ Consider a utility allowed revenue of 100,000 for a year, with expected cost of 
 
 Regulatory evaluation should distinguish accounting expenditure from opportunity cost. A network may need to replace an aging asset even when its historical book value is small. Conversely, an expensive asset already installed does not justify every proposed future expenditure. Analysts can compare alternative maintenance and replacement schedules using discounted expected resource costs and reliability benefits. Uncertainty about failures makes sensitivity analysis important: a plan that appears cheapest under one assumed failure probability may be costly under another. Public reporting of assumptions helps consumers and regulators understand the trade-offs without requiring them to accept a single forecast as certain.
 
+## 10.8 — Elasticity, markups and profitability
+
+For differentiable downward-sloping demand, signed elasticity is ε = (dQ/dP)(P/Q). Differentiating revenue with respect to output gives MR = P + Q(dP/dQ), or P(1 + 1/ε). At an interior single-price profit maximum, marginal revenue equals marginal cost. Rearranging gives (P − MC)/P = 1/|ε|, the Lerner index. This measures the margin relative to price, not the percentage markup on cost. The distinction matters when comparing businesses or interpreting financial statements.
+
+Consider a subscription service facing demand Q = 160000/P² and constant marginal cost 20. Elasticity is −2, so the optimal price is 40, quantity is 100 and contribution above variable costs is 2000. At price 30, quantity is approximately 177.78 and contribution is approximately 1777.78. At price 50, quantity is 64 and contribution is 1920. The derivative of contribution, 160000(P−20)/P², has the sign of 40−P for positive prices, confirming the global maximum. If avoidable fixed costs are 2400, the firm should not enter because even the best operating price produces a loss of 400.
+
+A substantial price-cost margin therefore does not establish substantial economic profit. Research expenses, capital costs and other fixed expenditures may absorb the contribution from sales. Conversely, a modest margin may generate substantial profit when volume is high and fixed expenses are small. Estimating marginal cost from average accounting expenditure can also be misleading because the latter includes expenses that do not change with incremental output.
+
+With linear demand Q = 100 − P, absolute elasticity is P/(100−P). At price 20 it is 0.25; at price 80 it is 4. A single-price seller with positive marginal cost cannot maximize profit at an interior point in the inelastic region, since a small price increase raises revenue while reducing variable cost. However, contractual constraints, complementary products and future customer acquisition may change the objective or restrict the available choices.
+
+Estimating elasticity empirically requires separating movements along demand from shifts of demand. If a seller raises its price during a holiday and sales increase, this does not establish upward-sloping demand. The holiday may increase willingness to pay independently of price. Randomized experiments or credible externally generated price variation can help identify the causal effect, provided their assumptions and ethical constraints are addressed.
+
+## 10.9 — Durable goods and purchase timing
+
+A durable-goods seller must consider how anticipated future prices affect current demand. Suppose one buyer values an item at 100 and another at 60, production cost is 20, resale is impossible, and both buyers discount future utility by 0.9. If the high-valuation buyer expects a second-period price of 60, waiting yields discounted surplus of 36. Immediate purchase requires a first-period price no greater than 64. At exactly 64 the buyer is indifferent; a slightly lower price makes immediate purchase strictly preferable.
+
+If the second buyer purchases later at 60 and the seller also discounts by 0.9, discounted contribution is approximately 44 + 36 = 80. A credible uniform price of 60 yields contribution of 80 if both buy immediately. This comparison illustrates how anticipated discounts can constrain current pricing; it does not establish an optimal dynamic policy. Commitment, information and tie-breaking assumptions matter. Rental contracts and subscriptions change the timing of payments and ownership, but their welfare consequences depend on service quality, maintenance, access and switching costs rather than the payment schedule alone.
+
 # Chapter 11 — Monopolistic competition and oligopoly
 
 Draft in progress — independent academic review pending.
@@ -3384,3 +3402,22 @@ Suppose a prospective entrant expects to sell 2,000 units annually at a contribu
 
 The example illustrates why observed accounting margins need not reveal whether entry is profitable. An entrant must recover the opportunity cost of capital and bear the risk of irreversible expenditure. An incumbent that has already incurred the same investment may rationally continue operating at a price that would not justify new entry. This asymmetry can persist without any unlawful conduct. Analysts should examine the timing of costs, the availability of financing, asset resale markets and the credibility of demand forecasts before drawing conclusions about barriers to entry.
 
+## 11.9 — Spatial differentiation and price competition
+
+Imagine two stores at opposite ends of a unit-length street. Consumers are uniformly distributed, each purchases one unit, and travel along the full street costs 4. A consumer at location x faces generalized costs pA + 4x and pB + 4(1−x). Equating them gives the indifferent location x = (pB−pA+4)/8. When this lies between zero and one, it is store A's market share; otherwise the share must be truncated at zero or one. At prices 10 and 12, store A serves 75 percent of the market. Raising its price to 11 while the rival holds its price fixed reduces that share to 62.5 percent.
+
+Assume a unit mass of consumers, marginal cost 6 at both stores and valuations high enough for full market coverage. Store A's interior profit is (pA−6)(pB−pA+4)/8. Its derivative with respect to its own price is (pB+10−2pA)/8, and its second derivative is −1/4. Symmetry gives equilibrium prices of 10, with each store serving half the market and earning contribution of 2. Against a rival price of 10, charging 6 or less captures the entire market but earns no positive contribution; charging 14 or more attracts no customers. The interior optimum therefore also survives deviations into these corner regions.
+
+More generally, with full-street travel cost t and common marginal cost c, the symmetric interior price is c+t. Higher mismatch costs soften competition in this particular model. Distance may represent differences in design or functionality rather than physical travel. This does not establish that all differentiation harms consumers: greater variety may improve the match between products and preferences.
+
+The full-coverage assumption is consequential. At equal prices of 10, a consumer in the middle incurs generalized cost 12. If that consumer values the product at only 11, neither store is attractive. The two firms' shares of the potential market then need not sum to one. A model that assumes universal purchase cannot explain exclusion or market expansion without incorporating an outside option.
+
+## 11.10 — Product variety and entry
+
+Monopolistic competition combines differentiated products with entry. Profitable opportunities may attract additional varieties, reducing demand facing incumbents. The long-run zero-economic-profit benchmark concerns the return to entry, not whether every firm charges marginal cost or reports zero accounting income.
+
+Consider a differentiated producer with inverse demand P = 30 − Q and cost C = 100 + 10Q. Marginal revenue is 30 − 2Q, giving optimal output 10 and price 20. Revenue and total cost both equal 200, so economic profit is zero despite a positive margin over marginal cost. Average cost declines throughout the positive-output range in this example; it illustrates zero profit with a markup rather than the conventional U-shaped average-cost diagram.
+
+If entry shifts inverse demand to P = 26 − Q, the best positive output is 8, price is 18 and contribution is 64. Economic profit is −36. If fixed costs are avoidable before the next period, exit is preferable. If they are already sunk for the current period, production contributes 64 toward those costs. This distinction connects entry and exit to the short-run shutdown rule.
+
+The social value of a new variety need not equal private profit. A new bakery may reduce travel for customers who prefer its products, creating genuine matching benefits. It may also divert sales from an incumbent without increasing total consumption. The entrant counts revenue from both sources, whereas a social evaluation must include changes in consumer surplus, incumbent profit and real resource costs. Whether entry is excessive or insufficient depends on the specified model and evidence.
