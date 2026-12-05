@@ -3403,6 +3403,19 @@ The example illustrates why monopoly regulation must consider the dynamic incent
 
 
 
+## 10.16 — Applied case study — Financing a municipal water network
+
+A fictional town must choose a tariff for a water network with annual fixed economic costs of $24,000 and constant marginal cost of $2 per cubic meter. Annual demand is Q = 18,000 − 2,000P. Assume all households remain connected and there are 1,000 identical accounts. These assumptions deliberately isolate the financing problem from distributional differences.
+
+Marginal-cost pricing gives Q = 14,000 and revenue of $28,000, which covers variable costs but leaves a $24,000 deficit. A uniform annual connection fee of $24 per account would cover the deficit if participation remains unchanged. A single volumetric tariff cannot recover the full cost: the maximum contribution toward fixed costs is (P − 2)(18,000 − 2,000P), attained at P = $5.50, yielding only $24,500. Thus cost recovery is possible but leaves little margin for demand uncertainty. Solving the break-even equation gives P = $5 or $6, with quantities 8,000 or 6,000 respectively. The lower tariff produces greater total surplus.
+
+The town should examine whether the connection fee would exclude low-income households, whether demand changes seasonally, and whether the fixed-cost estimate includes maintenance and capital replacement. The two-part tariff is not automatically equitable merely because its marginal price is efficient. A targeted connection subsidy could preserve access but requires financing and eligibility rules. The example is hypothetical, not evidence about an actual utility.
+
+## Chapter 10 — References and further study
+
+- [Federal Trade Commission — Monopolization Defined](https://www.ftc.gov/advice-guidance/competition-guidance/guide-antitrust-laws/single-firm-conduct/monopolization-defined) (accessed December 5, 2026).
+- [Federal Trade Commission — Single Firm Conduct](https://www.ftc.gov/advice-guidance/competition-guidance/guide-antitrust-laws/single-firm-conduct) (accessed December 5, 2026).
+
 ## Chapter 10 — Summary
 
 Monopoly power depends on substitution, entry barriers and the ability to influence trading conditions. For an interior optimum with differentiable demand and costs, marginal revenue equals marginal cost; boundary choices and shutdown must also be considered. A markup can reduce total surplus, but fixed costs and scale economies complicate the choice of market structure. Price discrimination and two-part tariffs affect participation as well as surplus distribution. Regulation must account for investment incentives, service quality and information asymmetry. Economic rent can motivate costly efforts to secure exclusive rights.
@@ -3703,6 +3716,19 @@ Intellectual property protection can allow innovators to recover research expend
 
 Market concentration alone cannot determine the strength of innovation incentives. An incumbent may have the financial resources to undertake expensive research, while a smaller rival may have a stronger incentive to develop a disruptive alternative. An empirical assessment should distinguish research spending from successful innovation and examine consumer outcomes, entry conditions and the diffusion of useful knowledge. Higher spending is an input, not proof of greater social benefit.
 
+
+## 11.17 — Applied case study — A regional delivery merger
+
+Suppose four fictional delivery firms have market shares of 35, 25, 20 and 20 percent. The two smallest firms propose merging. The pre-merger HHI is 35² + 25² + 20² + 20² = 2,650. The post-merger HHI is 35² + 25² + 40² = 3,450, an increase of 800 points. Under the published 2023 US merger guidelines, these figures exceed the structural screening thresholds of 1,800 for post-merger HHI and 100 for the increase. This is a rebuttable presumption under that framework, not an automatic legal verdict.
+
+Suppose the merging firms claim that combining routes reduces marginal delivery costs by $1 per parcel. Before the merger, each charges $10 and has marginal cost $6. If 30 percent of customers lost by one firm would switch to the other, a simple gross upward pricing pressure calculation gives 0.30 × $4 = $1.20 per parcel. Subtracting the assumed $1 cost saving gives $0.20 of simplified net pressure. This is not a forecast of the actual price change; demand curvature, rival reactions and the credibility of efficiencies matter.
+
+An analyst would request customer switching data, route-level capacity, evidence of entry and documentation of the claimed savings. National market shares could obscure local competition where customers need rapid delivery. Students should distinguish the concentration screen from the incentive calculation and from the final legal assessment. All firm data in this example are invented.
+
+## Chapter 11 — References and further study
+
+- [US Department of Justice — Herfindahl-Hirschman Index](https://www.justice.gov/atr/herfindahl-hirschman-index) (accessed December 5, 2026).
+- [US Department of Justice — 2023 Merger Guidelines, Guideline 1](https://www.justice.gov/atr/merger-guidelines/applying-merger-guidelines/guideline-1) (accessed December 5, 2026).
 
 ## Chapter 11 — Summary
 
