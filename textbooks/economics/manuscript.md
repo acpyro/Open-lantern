@@ -3365,6 +3365,22 @@ The comparison is not a complete social optimization because output is restricte
 
 A regulator considering a minimum quality standard must also consider whether consumers differ in their willingness to pay. A mandatory premium specification can exclude buyers who would prefer a less expensive product. The appropriate comparison includes the value of options that disappear, not merely the improvement experienced by buyers who remain in the market. In markets where quality is difficult to observe before purchase, warranties, independent testing and disclosure can sometimes improve decisions without requiring a uniform product specification. Their effectiveness depends on enforcement, measurement accuracy and the cost of obtaining reliable information.
 
+
+
+## 10.14 — Economic rent and the allocation of exclusive rights
+
+A barrier to entry can create a valuable entitlement even before its owner begins producing. Economic rent is the return above the opportunity cost of retaining a resource in its current use. When firms spend resources solely to acquire or preserve an entitlement, rather than to create additional value, the resulting activity is called rent-seeking. This is distinct from the ordinary investment required to develop a product or demonstrate compliance with safety standards.
+
+Consider a municipality issuing one annual operating license. The license yields operating profit of $120,000 before allocation expenses. Three applicants spend $35,000, $25,000 and $20,000 on activities that merely influence the allocation decision. Their combined expenditure is $80,000. Assuming these expenditures represent real resources with no offsetting benefits, the net contribution from operating profit is $40,000. Consumer surplus and other external effects must be added separately to calculate total welfare.
+
+Alternatively, the municipality auctions the license for $100,000. The winning operator retains $20,000 and the municipality receives $100,000. The payment is a transfer, not itself a consumption of resources. Ignoring administration and bidding expenses, the combined contribution remains $120,000. The comparison does not imply that every auction is efficient: the highest bidder may anticipate greater monopoly profits rather than lower production costs.
+
+A license can also be allocated through a competition for the lowest consumer fare, subject to minimum service requirements. This mechanism changes what applicants compete over. If service quality is difficult to observe, however, a low fare may conceal inadequate maintenance or inconvenient schedules. The public authority must specify measurable performance standards and account for the cost of enforcement.
+
+The distinction between transfers and resource costs is especially important when analyzing compensation for changes in regulation. A payment to an incumbent may affect distribution and public finances without directly changing current production. Raising the funds through distortionary taxation can nevertheless impose additional social costs. An analysis should identify these effects separately rather than classify every financial payment as a welfare loss.
+
+In practice, researchers cannot assume that all lobbying expenses are wasteful. Providing technical information to regulators may improve decisions, and competing applications may reveal useful information about costs. The relevant counterfactual is an alternative allocation mechanism that achieves the same legitimate objectives with fewer real resources or better service. This comparison requires evidence about the actual institutional process, not simply the amount of money spent.
+
 # Chapter 11 — Monopolistic competition and oligopoly
 
 Draft in progress — independent academic review pending.
@@ -3509,3 +3525,18 @@ An applied investigation might use customer switching records, bidding data or c
 
 Efficiencies also require careful interpretation. Eliminating duplicate headquarters expenses may reduce fixed costs without directly reducing the marginal cost of an additional sale. Such savings can matter for investment and long-run viability, but they do not enter the simple marginal pricing calculation in the same way as a reduction in per-unit distribution expense. An economic assessment should distinguish these channels and avoid treating a screening calculation as a legal conclusion or a complete welfare analysis.
 
+
+
+## 11.15 — Dominant firms and competitive fringe capacity
+
+A dominant firm may face competition from smaller suppliers that take the market price as given. Its residual demand equals total market demand minus the quantity supplied by those competitors. The dominant firm chooses output using the marginal revenue associated with residual demand, not the marginal revenue associated with total market demand.
+
+Suppose market demand is Qd = 200 − 2P and fringe supply is Qf = P. The dominant firm's residual demand is Qr = 200 − 3P, so inverse residual demand is P = (200 − Qr)/3. With constant marginal cost of $20, marginal revenue equals (200 − 2Qr)/3. Equating marginal revenue and marginal cost gives Qr = 70 and P = $43.33 approximately. Fringe production is 43.33 and total output is 113.33. Operating profit before fixed costs is approximately $1,633.33.
+
+Now suppose the fringe cannot produce more than 30 units. Its supply is the smaller of P and 30. When price exceeds $30, residual demand becomes Qr = 170 − 2P. In this region inverse residual demand is P = 85 − Qr/2, and marginal revenue is 85 − Qr. Equating marginal revenue to marginal cost gives Qr = 65 and P = $52.50. Fringe output is 30, total output is 95 and operating profit is $2,112.50.
+
+A piecewise demand curve requires checking the other region and the boundary. At prices below $30, the original residual demand applies, corresponding to dominant output above 110 units. Marginal revenue in that region is already below marginal cost, so increasing output beyond the boundary cannot improve profit. At the boundary, operating profit is $1,100, below the candidate optimum. Zero output yields zero operating profit. Thus the candidate at 65 units is the global operating optimum under the stated assumptions.
+
+The comparison demonstrates why the number of competitors is not enough to establish the strength of competition. A supplier with spare capacity can expand when the dominant firm raises its price; a supplier operating at its physical limit cannot. Capacity can also change over time. A short-run constraint may disappear after new facilities are built, but investment delays, financing constraints and uncertainty can make that adjustment slow.
+
+The model assumes a homogeneous product and price-taking fringe suppliers. Differentiated products, strategic fringe pricing or contractual commitments would require a different model. Analysts should examine evidence about capacity utilization, expansion costs and customer substitution before drawing conclusions about actual market power.
