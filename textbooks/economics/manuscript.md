@@ -3403,6 +3403,18 @@ The example illustrates why monopoly regulation must consider the dynamic incent
 
 
 
+## Chapter 10 — Summary
+
+Monopoly power depends on substitution, entry barriers and the ability to influence trading conditions. For an interior optimum with differentiable demand and costs, marginal revenue equals marginal cost; boundary choices and shutdown must also be considered. A markup can reduce total surplus, but fixed costs and scale economies complicate the choice of market structure. Price discrimination and two-part tariffs affect participation as well as surplus distribution. Regulation must account for investment incentives, service quality and information asymmetry. Economic rent can motivate costly efforts to secure exclusive rights.
+
+## Chapter 10 — Formal assessment
+
+A hypothetical infrastructure provider faces inverse demand P = 120 − Q and total cost TC = 400 + 20Q for positive output. Assume the fixed cost is incurred during the period, no externalities, and continuous output. Find monopoly quantity, price, profit, consumer surplus, efficient quantity, deadweight loss and profit at marginal-cost pricing. Explain the financing problem.
+
+**Answer key:** MR = 120 − 2Q and MC = 20. Setting them equal gives Q = 50 and P = 70. Profit = (70 − 20) × 50 − 400 = 2,100. Consumer surplus = (120 − 70) × 50 / 2 = 1,250. Efficient output is 100; deadweight loss = (100 − 50) × (70 − 20) / 2 = 1,250. At P = 20, profit is −400. Marginal-cost pricing does not recover fixed costs; a subsidy or access charge may finance them, but participation and funding costs matter.
+
+**Scoring rubric:** 20 points: output and price (4), profit and consumer surplus (4), efficient output and deadweight loss (4), marginal-cost pricing profit (4), financing explanation (4).
+
 ## Chapter 10 — Practice questions and solutions
 
 Attempt each question before reading the solution. Monetary values are hypothetical; assume continuous quantities unless stated otherwise.
@@ -3685,6 +3697,18 @@ Intellectual property protection can allow innovators to recover research expend
 
 Market concentration alone cannot determine the strength of innovation incentives. An incumbent may have the financial resources to undertake expensive research, while a smaller rival may have a stronger incentive to develop a disruptive alternative. An empirical assessment should distinguish research spending from successful innovation and examine consumer outcomes, entry conditions and the diffusion of useful knowledge. Higher spending is an input, not proof of greater social benefit.
 
+
+## Chapter 11 — Summary
+
+Monopolistic competition combines differentiation and relatively open entry; zero economic profit need not imply price equals marginal cost. Oligopoly involves strategic interdependence. Cournot, Bertrand and Stackelberg models differ in decision variables and timing, and their predictions depend on capacity, information and product characteristics. Concentration is a screening measure rather than proof of market power. Entry, consumer search, advertising, mergers and innovation can change competitive outcomes. Knowledge spillovers can cause private and social research returns to diverge.
+
+## Chapter 11 — Formal assessment
+
+Market inverse demand is P = 150 − Q and each producer has constant marginal cost 30, no fixed costs and no capacity constraint. Compare monopoly, symmetric Cournot duopoly, Stackelberg duopoly with observable leader output, and homogeneous-product Bertrand duopoly. Find total output, price, industry profit and deadweight loss. Explain why these results are conditional.
+
+**Answer key:** Efficient output is 120. Monopoly: Q = 60, P = 90, profit = 3,600, DWL = 1,800. Cournot: each produces 40, total 80, P = 70, profit = 3,200, DWL = 800. Stackelberg: leader produces 60 and follower 30, total 90, P = 60, profit = 2,700, DWL = 450. Bertrand: P = 30, total Q = 120, profit and DWL both zero. DWL = (120 − Q)(P − 30)/2. Differentiation, capacity limits, repeated interaction or imperfect information can change these predictions.
+
+**Scoring rubric:** 20 points: four market outcomes (4 points each), explanation of assumptions and limitations (4).
 
 ## Chapter 11 — Practice questions and solutions
 
