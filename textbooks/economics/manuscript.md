@@ -3411,6 +3411,8 @@ Marginal-cost pricing gives Q = 14,000 and revenue of $28,000, which covers vari
 
 The town should examine whether the connection fee would exclude low-income households, whether demand changes seasonally, and whether the fixed-cost estimate includes maintenance and capital replacement. The two-part tariff is not automatically equitable merely because its marginal price is efficient. A targeted connection subsidy could preserve access but requires financing and eligibility rules. The example is hypothetical, not evidence about an actual utility.
 
+To compare the tariffs on welfare grounds, write inverse demand as P = 9 − Q/2,000. The loss from reducing consumption below 14,000 cubic meters is the area between inverse demand and marginal cost over the units no longer purchased. At a price of $5, this area is 0.5 × 6,000 × $3 = $9,000 per year. At $5.50 it is 0.5 × 7,000 × $3.50 = $12,250; at $6 it is 0.5 × 8,000 × $4 = $16,000. These comparisons hold fixed costs constant and assume continued service. The two break-even prices therefore have identical financial outcomes but different welfare consequences. A connection fee can avoid the consumption distortion only if customers remain connected; if some disconnect, the demand and cost-recovery calculations must be revisited.
+
 ## Chapter 10 — References and further study
 
 - [Federal Trade Commission — Monopolization Defined](https://www.ftc.gov/advice-guidance/competition-guidance/guide-antitrust-laws/single-firm-conduct/monopolization-defined) (accessed December 5, 2026).
@@ -3724,6 +3726,8 @@ Suppose four fictional delivery firms have market shares of 35, 25, 20 and 20 pe
 Suppose the merging firms claim that combining routes reduces marginal delivery costs by $1 per parcel. Before the merger, each charges $10 and has marginal cost $6. If 30 percent of customers lost by one firm would switch to the other, a simple gross upward pricing pressure calculation gives 0.30 × $4 = $1.20 per parcel. Subtracting the assumed $1 cost saving gives $0.20 of simplified net pressure. This is not a forecast of the actual price change; demand curvature, rival reactions and the credibility of efficiencies matter.
 
 An analyst would request customer switching data, route-level capacity, evidence of entry and documentation of the claimed savings. National market shares could obscure local competition where customers need rapid delivery. Students should distinguish the concentration screen from the incentive calculation and from the final legal assessment. All firm data in this example are invented.
+
+The diversion ratio measures units gained by the second product relative to units lost by the first following a small price increase. It is not the second firm's market share. For example, if diversion were 15 percent instead of 30 percent, the gross pricing pressure would be $0.60 per parcel at the same $4 margin. With the assumed $1 marginal-cost saving, simplified net pressure would be negative $0.40. At 50 percent diversion, gross pressure would be $2 and net pressure $1. The break-even diversion ratio is 25 percent under these assumptions. This sensitivity analysis shows why analysts should examine the quality of switching evidence and distinguish marginal-cost efficiencies from fixed-cost savings. A negative screening measure does not guarantee lower equilibrium prices, because the calculation does not solve the full post-merger pricing game.
 
 ## Chapter 11 — References and further study
 
