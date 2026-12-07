@@ -3881,3 +3881,75 @@ Attempt each question before reading the solution. Monetary values are hypotheti
 25. Why can free entry yield zero economic profit but positive markup?
 
    **Solution:** Differentiated firms can charge above marginal cost while revenue just covers total economic cost.
+
+
+# Chapter 12 — Game theory and strategic behavior
+
+Draft in progress — further exposition, practice, assessment and references required.
+
+## 12.1 — Strategic interdependence and coordination
+
+A decision problem becomes strategic when the consequences of one person's choice depend on the choices of others. A retailer choosing a delivery fee must anticipate competing retailers' responses, whereas a household choosing between two fixed-price products can often treat prices as given. The distinction is not that one decision is more difficult than the other. It is that the strategic decision requires a model of mutually dependent behavior.
+
+A normal-form game specifies players, available strategies and payoffs for every combination of strategies. Payoffs represent the objectives of the players, which need not be monetary profit. A public agency may value service reliability and a household may value leisure. The analyst should specify whether numerical payoffs represent money or utility before calculating expected values.
+
+Consider two workshops choosing whether to adopt a shared technical standard. If both adopt, each earns 90 thousand dollars; if both retain their old systems, each earns 50. If only one adopts, the adopter earns 20 and the other earns 60. Adoption is a best response to adoption because 90 exceeds 60. Retention is a best response to retention because 50 exceeds 20. Neither strategy is dominant. Both mutual adoption and mutual retention are Nash equilibria: no player can improve its payoff through a unilateral change.
+
+The equilibrium concept does not predict which outcome must occur. Mutual adoption is better for both workshops, but an individual workshop cannot obtain that outcome alone. If it assigns probability p to adoption by the other workshop, its expected adoption payoff is 20 + 70p, while retention yields 50 + 10p. The threshold is p = 0.5. Above that probability adoption is preferable; below it retention is preferable. At equality the player is indifferent.
+
+A standards organization could reduce uncertainty by publishing verified adoption commitments. Alternatively, a supplier could reduce the cost of unilateral adoption through compatibility tools. These interventions work through different mechanisms: the former changes beliefs, while the latter changes payoffs. A policy evaluation should distinguish them and consider the cost of the intervention. A coordination failure does not imply that every intervention is worthwhile.
+
+## 12.2 — Sequential decisions and credible commitments
+
+In an extensive-form game, the order of decisions and the information available at each decision point are explicit. A strategy is a complete contingent plan, including actions at decision points that might never be reached. For finite games of perfect information, backward induction begins with the final decision and works toward the initial choice.
+
+Suppose a manufacturer can invest in specialized equipment before a distributor chooses whether to offer a contract. After investment, a contract produces payoffs of 80 and 60 thousand dollars for manufacturer and distributor; declining produces −40 and zero. Without investment, a contract produces 20 and −10, while declining produces zero for both. The distributor prefers contracting after investment and declining otherwise. Anticipating these responses, the manufacturer invests because 80 exceeds zero. The contingent distributor strategy matters even though only one branch is reached.
+
+A promise to offer a contract regardless of investment is not credible in this model: if investment does not occur, the distributor would lose money by honoring it. A legally enforceable agreement or a reputational consequence could alter that incentive. Such mechanisms are not free. Contract enforcement, monitoring and the loss of flexibility should be included in the economic comparison.
+
+Backward induction relies on the assumed information structure and objectives. If the distributor cannot observe investment, it cannot condition its decision on that action directly. If the equipment's quality is uncertain, a single payoff number may conceal important risks. Changing the information structure changes the game rather than merely changing its solution. Subgame-perfect equilibrium requires Nash equilibrium behavior in every subgame, ruling out certain threats that ordinary Nash equilibrium can permit.
+
+## 12.3 — Mixed strategies and collective action
+
+A mixed strategy assigns probabilities to pure strategies. In a two-player game where one player benefits from matching the other's choice and the other benefits from differing, no pure strategy pair is stable. Suppose matching gives player A −1 and player B +1, and differing reverses those payoffs. If B chooses the first action with probability q, A's expected payoff from the first action is 1 − 2q and from the second is 2q − 1. Indifference requires q = 0.5. The analogous condition for B requires A to randomize equally. Both expected payoffs are zero.
+
+Randomization is not necessarily evidence of confusion. In this model predictable behavior creates an opportunity for the other player to improve its payoff. The equilibrium probabilities depend on the payoff matrix, so equal probabilities should not be assumed in asymmetric games.
+
+Strategic interaction also explains underprovision of collective benefits. Suppose four households can each contribute ten dollars to a neighborhood project. Each contribution creates six dollars of benefit for every household, including the contributor. Holding others' choices fixed, contributing reduces the contributor's own net payoff by four dollars but increases total net benefit by fourteen dollars. Noncontribution is individually dominant under narrowly self-interested preferences. If all contribute, total benefits are 96 dollars, total costs are 40 and net social benefit is 56. If nobody contributes, net benefit is zero.
+
+A binding contribution agreement might improve welfare if its enforcement and administrative costs are below the gains it creates. Repeated interaction, social preferences and reputational incentives can also change behavior. These mechanisms should be modeled explicitly rather than assumed to eliminate the dilemma. The example is a hypothetical illustration, not evidence about how actual households behave.
+
+
+# Chapter 13 — Labor markets and wages
+
+Draft in progress — further exposition, practice, assessment and references required.
+
+## 13.1 — Derived demand and marginal revenue product
+
+Labor demand is derived from the demand for the goods and services that workers help produce. A firm compares the additional revenue attributable to an extra unit of labor with the additional economic cost of employing it. The marginal revenue product of labor equals marginal product multiplied by marginal revenue, provided other relevant inputs are held fixed. In a competitive product market marginal revenue equals price; a firm with product market power may face marginal revenue below price.
+
+Consider a workshop whose daily output with zero through six workers is respectively 0, 12, 23, 33, 41, 47 and 51 units. At a constant selling price of 25 dollars, successive workers generate additional revenue of 300, 275, 250, 200, 150 and 100 dollars. At a daily wage of 180 dollars, four workers maximize daily revenue minus labor cost. The fourth worker adds 20 dollars to that objective, whereas the fifth reduces it by 30 dollars. This comparison assumes that other costs do not change with the hiring decision and that all output can be sold at the stated price.
+
+The firm's labor demand can shift even when wages remain unchanged. A rise in product demand can increase marginal revenue, while complementary equipment can increase labor productivity. Automation can substitute for some tasks and complement others. The direction of the employment response therefore depends on the production technology, output demand and the cost of alternative inputs.
+
+The marginal product of a worker is not a measure of that person's intrinsic worth. It depends on the equipment, organization, coworkers and market conditions in which production takes place. A comparison of wages across workplaces cannot isolate individual productivity without accounting for these differences. Economic analysis should also distinguish the employer's marginal hiring cost from take-home pay, because benefits, payroll taxes and other employment costs can create a wedge between them.
+
+## 13.2 — Employer market power and monopsony
+
+An employer with wage-setting power may face an upward-sloping labor supply curve even when several other employers operate in the region. Workers may have limited mobility, incomplete information about vacancies or preferences for particular schedules. The relevant supply curve describes the workers available to the employer at different compensation levels, holding other conditions fixed.
+
+Suppose the wage needed to employ L units of labor is w = 10 + L and marginal revenue product is 70 − L. If the employer pays a uniform wage to all workers, total labor expenditure is 10L + L squared. Marginal expenditure is 10 + 2L. Equating marginal expenditure with marginal revenue product yields L = 20 and a wage of 30. The competitive benchmark equates labor supply with marginal revenue product, yielding L = 30 and a wage of 40. The monopsony outcome has lower employment and lower wages under these assumptions.
+
+The welfare loss can be calculated by integrating the difference between marginal revenue product and the labor supply curve over the missing ten units of employment. The difference falls linearly from 20 at L = 20 to zero at L = 30, so the triangular loss is 100 monetary units. This calculation assumes that the supply curve represents marginal opportunity cost and that there are no additional external effects.
+
+A minimum wage of 40 in this particular model allows the employer to hire up to 30 units at a constant wage. Marginal revenue product equals 40 at L = 30, and expanding beyond that point requires raising the uniform wage. Employment therefore rises to the competitive benchmark. A sufficiently high minimum wage can instead reduce employment. The result is conditional on the model, not a universal empirical prediction. Actual policy evaluation requires evidence about employer market power, compliance, hours, benefits, prices and changes in the composition of employment.
+
+## 13.3 — Human capital and purchasing power
+
+Training can be analyzed as an investment that exchanges present resources for uncertain future benefits. Suppose a worker spends 4,000 dollars on tuition and forgone earnings and expects additional earnings of 2,000 dollars at the end of each of the next three years. At a five percent annual discount rate, the present value of those earnings is 2,000/1.05 + 2,000/1.05 squared + 2,000/1.05 cubed, approximately 5,446.50 dollars. Net present value is approximately 1,446.50 dollars. This calculation uses expected incremental earnings rather than total earnings.
+
+A positive net present value does not establish that the worker can finance the investment or bear its risks. The probability of completing training, the availability of jobs and the portability of credentials can affect returns. Education may increase productivity and may also signal preexisting abilities to employers. Observed wage differences between graduates and nongraduates do not by themselves identify the causal return to education, because the groups may differ before training begins.
+
+Nominal compensation must also be distinguished from purchasing power. If nominal wages rise four percent while consumer prices rise six percent, exact real wage growth is 1.04/1.06 − 1, approximately −1.89 percent. Subtracting inflation from nominal growth gives a useful approximation of −2 percent, but the exact ratio is preferable for large changes. A general consumer price index represents a basket of expenditures and may differ from the spending pattern of a particular household.
+
+Nonwage job characteristics matter as well. A position paying 4,200 dollars monthly may be less attractive than a remote position paying 3,600 if commuting costs 400 dollars and consumes twenty hours valued at fifteen dollars each. The higher salary's adjusted advantage is 600 − 400 − 300 = −100 dollars before taxes and other differences. The valuation of time is individual and context dependent. The example illustrates a comparison method, not a universal ranking of remote and office work.
