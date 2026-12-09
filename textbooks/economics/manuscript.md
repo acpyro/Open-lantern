@@ -4029,6 +4029,28 @@ The experiment identifies an effect of the assigned communication opportunity un
 
 Institutional applications require particular care. Communication among households sharing irrigation water can help coordinate maintenance, whereas communication among competing sellers about prices can harm consumers and violate competition law. The economic consequences depend on the decisions being coordinated, the affected parties and the legal environment. Experimental evidence is most useful when it clarifies a mechanism and identifies the conditions under which that mechanism is likely to operate.
 
+## 12.11 — Strategic flexibility under uncertain demand
+
+A decision that can be postponed until relevant information arrives may be more valuable than an irreversible commitment. The value of flexibility depends on what can be learned, the cost of waiting and whether other participants can respond during the delay. Consider a supplier that must choose a production technology before receiving a demand forecast. Large-scale production yields a profit of $140,000 under high demand and a loss of $20,000 under low demand. Small-scale production yields $80,000 and $40,000 respectively. With equally likely demand states, either fixed choice has an expected profit of $60,000.
+
+If demand can be observed perfectly before the technology is chosen, the supplier chooses large-scale production in the high state and small-scale production in the low state. Expected profit becomes $90,000, so perfect information is worth $30,000 before acquisition costs. This is an upper bound on the value of an imperfect signal about demand in this fixed decision problem.
+
+Suppose instead that a forecast correctly identifies either state with probability 75 percent, with symmetric errors. Because the prior probabilities are equal, a high forecast implies a 75 percent posterior probability of high demand. Conditional expected profits are $100,000 for large-scale production and $70,000 for small-scale production. After a low forecast, the corresponding profits are $20,000 and $50,000. Choosing the better technology after each forecast yields an expected profit of $75,000. The forecast is worth $15,000 before its cost. A forecast costing $12,000 would therefore generate an expected net gain of $3,000.
+
+These calculations assume risk neutrality and that competitors do not change their behavior in response to the forecast. If a rival observes the supplier's decision and adjusts its own capacity, the original payoff estimates may no longer apply. A strategic model must specify the timing of information, which participants observe it and how their subsequent actions affect profits. The value of information is not a universal property of a data set; it is a property of the decisions that the information makes possible.
+
+## Chapter 12 — Summary
+
+Strategic analysis links each participant's best response to the actions and information of others. Nash equilibrium describes mutually consistent best responses, while backward induction evaluates sequential choices. Repeated interaction, bargaining rules, private information and institutional design can change incentives. Equilibrium predictions must be distinguished from welfare judgments and tested against evidence.
+
+## Chapter 12 — Practice questions and solutions (partial set)
+
+1. A project pays 80 if demand is high and loses 20 otherwise. High demand has probability 0.4. Find expected profit. **Solution:** 0.4 × 80 − 0.6 × 20 = 20.
+2. A safe project pays 25 in either state. Which project should a risk-neutral decision-maker select in question 1? **Solution:** The safe project, because 25 exceeds 20.
+3. If perfect information arrives before the choice, what is its value? **Solution:** Choose the risky project in the high state and the safe project otherwise: 0.4 × 80 + 0.6 × 25 = 47. Subtract 25 to obtain 22.
+4. Why might a rival's response invalidate that calculation? **Solution:** The assumed state-contingent payoffs may change when the rival observes and responds to the decision.
+5. Two parties divide 100 with disagreement payoffs 20 and 10. Find the symmetric Nash bargaining allocation. **Solution:** Split the incremental surplus of 70 equally; final payoffs are 55 and 45.
+
 # Chapter 13 — Labor markets and wages
 
 Draft in progress — further exposition, practice, assessment and references required.
@@ -4180,4 +4202,26 @@ A callback gap can affect economic outcomes through search costs. If each applic
 Economic theories distinguish several mechanisms that can produce unequal treatment. Preference-based discrimination describes decisions influenced by a willingness to incur costs to avoid interacting with particular groups. Statistical discrimination describes decisions based on beliefs about group averages when individual information is incomplete. Such beliefs may be inaccurate, and reliance on them can perpetuate inequalities by reducing opportunities to acquire experience. Neither mechanism provides a legal or ethical justification for discriminatory hiring. An experiment that detects unequal callbacks does not necessarily distinguish between these mechanisms.
 
 Policy evaluation should therefore measure multiple outcomes. Standardized screening may reduce the influence of irrelevant application characteristics, but its effects depend on the quality of the screening criteria. Monitoring interview invitations, job offers, retention and promotion can reveal whether an improvement at one stage is offset by barriers at another. The central analytical principle is to match the empirical design to the question being asked and avoid treating a single observed gap as a complete explanation of labor-market inequality.
+
+## 13.11 — Hiring costs and the duration of demand
+
+A firm facing a temporary increase in demand can often expand hours before expanding headcount. Hiring entails recruitment, screening and training costs that are incurred before a new employee becomes fully productive. The duration of additional demand therefore matters even when the hourly cost of a new worker is lower than the cost of overtime.
+
+Consider a firm requiring twenty additional labor hours per week. Existing employees can supply those hours at a total incremental compensation cost of $30 per hour. A new part-time employee costs $20 per hour and requires $1,600 in initial recruitment and training expenditure. Assume equal productivity per hour, no additional benefit costs and no discounting over the short planning horizon. Overtime costs $600 per week, while hiring costs $1,600 plus $400 per week. The two options have equal cumulative cost after eight weeks. At four weeks overtime costs $2,400 compared with $3,200 for hiring; at twelve weeks the respective costs are $7,200 and $6,400.
+
+If demand duration is uncertain, the firm must compare expected costs rather than treating a forecast as certain. Suppose demand lasts four weeks with probability 0.6 and twelve weeks with probability 0.4. Expected duration is 7.2 weeks. Expected overtime cost is $4,320 and expected hiring cost is $4,480, so overtime is cheaper by $160 under the stated assumptions. If the firm can learn about demand persistence after four weeks, a contingent hiring strategy may be worth considering. Its value depends on the remaining demand duration, hiring lead time and whether the recruitment cost can still be avoided.
+
+The comparison is not a general recommendation to use overtime. Fatigue may lower productivity or increase errors, and legal overtime requirements, employee preferences and benefit costs can alter the relevant schedules. The correct unit of comparison is the incremental cost of producing the required output, not simply the wage per hour. This framework helps explain why hours and headcount may respond differently to demand shocks.
+
+## Chapter 13 — Summary
+
+Labor demand is derived from the value of output produced by workers. Labor supply reflects compensation, time constraints and alternatives. Employer market power, search frictions, taxes, amenities and human capital affect wages and employment. Productivity and compensation must be measured consistently, and observed wage differences alone do not identify their causes.
+
+## Chapter 13 — Practice questions and solutions (partial set)
+
+1. A worker produces four additional units per hour sold at $12 each in a competitive output market. Find marginal revenue product. **Solution:** $48 per hour.
+2. If incremental employment cost is $35 per hour, find the net contribution. **Solution:** $13 per hour, assuming no other incremental costs.
+3. Nominal wages rise 6 percent and prices rise 4 percent. Find exact real wage growth. **Solution:** 1.06 / 1.04 − 1 = approximately 1.92 percent.
+4. Using the hiring example, find the cost difference at ten weeks. **Solution:** Overtime costs $6,000 and hiring costs $5,600; hiring saves $400.
+5. If recruitment cost rises to $2,400 with other assumptions unchanged, find the break-even duration. **Solution:** $2,400 / ($600 − $400) = twelve weeks.
 
