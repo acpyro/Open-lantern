@@ -4050,6 +4050,16 @@ Strategic analysis links each participant's best response to the actions and inf
 3. If perfect information arrives before the choice, what is its value? **Solution:** Choose the risky project in the high state and the safe project otherwise: 0.4 × 80 + 0.6 × 25 = 47. Subtract 25 to obtain 22.
 4. Why might a rival's response invalidate that calculation? **Solution:** The assumed state-contingent payoffs may change when the rival observes and responds to the decision.
 5. Two parties divide 100 with disagreement payoffs 20 and 10. Find the symmetric Nash bargaining allocation. **Solution:** Split the incremental surplus of 70 equally; final payoffs are 55 and 45.
+6. A zero-sum game has row payoffs (4, −2) and (−2, 2). Find both players’ equilibrium probability of choosing their first strategy. **Solution:** Equating 6p − 2 and 2 − 4p gives p = 0.4 for each player; the game value is 0.4.
+7. A forecast raises expected profit from $60,000 to $75,000 and costs $12,000. Find its net value. **Solution:** $3,000.
+8. An incumbent earns 60 by accommodating entry and 20 by fighting. The entrant earns 30 under accommodation and −10 under fighting, versus zero outside. Predict entry. **Solution:** Backward induction implies accommodation and entry.
+9. Three independent private-value bidders value an item at 120, 95 and 70. Under truthful second-price bidding, find payment and winner surplus. **Solution:** Payment 95; surplus 25.
+10. A platform yields net benefit 80s − 40, where s is expected adoption share. Find the adoption threshold. **Solution:** At s = 0.5 the consumer is indifferent; above it adoption is profitable.
+11. A cooperative relationship yields 80 annually, breakdown yields 30, and discount factor is 0.8. Find the discounted future loss from permanent breakdown. **Solution:** 0.8 × 50 / 0.2 = 200.
+12. If cheating gains 20 immediately and detection triggers the breakdown in question 11, find the minimum detection probability that deters cheating. **Solution:** 20 / 200 = 0.10, assuming risk neutrality and credible punishment.
+13. Two parties can jointly earn 150 or separately earn 40 and 20. Find symmetric bargaining payoffs. **Solution:** Incremental surplus 90; payoffs 85 and 65.
+14. Raise the first party’s disagreement payoff in question 13 to 60. Recalculate. **Solution:** Surplus 70; payoffs 95 and 55.
+15. Flexible production pays 100 or 40; irreversible expansion pays 160 or −20. Find the high-demand probability at which expected profits coincide. **Solution:** 40 + 60p = −20 + 180p, so p = 0.5.
 
 # Chapter 13 — Labor markets and wages
 
@@ -4224,4 +4234,14 @@ Labor demand is derived from the value of output produced by workers. Labor supp
 3. Nominal wages rise 6 percent and prices rise 4 percent. Find exact real wage growth. **Solution:** 1.06 / 1.04 − 1 = approximately 1.92 percent.
 4. Using the hiring example, find the cost difference at ten weeks. **Solution:** Overtime costs $6,000 and hiring costs $5,600; hiring saves $400.
 5. If recruitment cost rises to $2,400 with other assumptions unchanged, find the break-even duration. **Solution:** $2,400 / ($600 − $400) = twelve weeks.
+6. A population of 2,000 includes 1,200 employed and 100 unemployed people. Calculate participation and unemployment rates. **Solution:** Participation 65%; unemployment 100 / 1,300 ≈ 7.69%.
+7. Hourly compensation rises from 24 to 30 while output per hour rises from eight to twelve. Find the change in unit labor cost. **Solution:** It falls from 3 to 2.5, or 16.67%.
+8. Training costs 6,000 and yields 2,000 annually for five years. Find undiscounted net benefit and simple payback. **Solution:** 4,000 and three years.
+9. A six-dollar hourly subsidy reduces employer labor cost by two dollars. Assuming full incidence through wages and employer cost, find worker gain. **Solution:** Four dollars per hour.
+10. Productivity rises 20% while output rises 8%. Find the change in required hours. **Solution:** 1.08 / 1.20 − 1 = −10%.
+11. A firm employs 100 workers at $40,000 each. Turnover is 30% and replacement costs $12,000 per departure. Find annual replacement cost. **Solution:** 30 × $12,000 = $360,000.
+12. In question 11, a $2,000 raise per worker reduces turnover to 10%. Find the change in combined payroll and replacement cost. **Solution:** Payroll rises $200,000; replacement costs fall $240,000; combined costs fall $40,000.
+13. A training course costs $8,000 and yields $2,500 at each year-end for five years. At 5%, find NPV. **Solution:** −8,000 + 2,500 × (1 − 1.05^−5)/0.05 ≈ $2,823.69.
+14. Four employers have employment shares 40%, 30%, 20%, 10%. Find HHI and the change if the middle two merge. **Solution:** Initial HHI 3,000; merged HHI 4,200; increase 1,200.
+15. Labor supply is w = 10 + 0.5L and marginal revenue product is 40 − 0.5L. Find uniform-wage monopsony employment and wage. **Solution:** Marginal expenditure is 10 + L. Equating to marginal revenue product yields L = 20 and w = 20.
 
