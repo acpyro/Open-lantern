@@ -4043,7 +4043,7 @@ These calculations assume risk neutrality and that competitors do not change the
 
 Strategic analysis links each participant's best response to the actions and information of others. Nash equilibrium describes mutually consistent best responses, while backward induction evaluates sequential choices. Repeated interaction, bargaining rules, private information and institutional design can change incentives. Equilibrium predictions must be distinguished from welfare judgments and tested against evidence.
 
-## Chapter 12 — Practice questions and solutions (partial set)
+## Chapter 12 — Practice questions and solutions
 
 1. A project pays 80 if demand is high and loses 20 otherwise. High demand has probability 0.4. Find expected profit. **Solution:** 0.4 × 80 − 0.6 × 20 = 20.
 2. A safe project pays 25 in either state. Which project should a risk-neutral decision-maker select in question 1? **Solution:** The safe project, because 25 exceeds 20.
@@ -4060,6 +4060,17 @@ Strategic analysis links each participant's best response to the actions and inf
 13. Two parties can jointly earn 150 or separately earn 40 and 20. Find symmetric bargaining payoffs. **Solution:** Incremental surplus 90; payoffs 85 and 65.
 14. Raise the first party’s disagreement payoff in question 13 to 60. Recalculate. **Solution:** Surplus 70; payoffs 95 and 55.
 15. Flexible production pays 100 or 40; irreversible expansion pays 160 or −20. Find the high-demand probability at which expected profits coincide. **Solution:** 40 + 60p = −20 + 180p, so p = 0.5.
+16. A competitor has a 30% probability of low costs. An aggressive announcement occurs with probability 0.8 for low-cost firms and 0.2 otherwise. Find the posterior probability of low costs. **Solution:** 0.24/(0.24+0.14) = 63.16%.
+17. High effort raises success probability from 0.4 to 0.8 and costs an agent $1,200. Find the minimum success bonus for weak incentive compatibility under risk neutrality. **Solution:** $1,200/0.4 = $3,000.
+18. Compare a certain $45,000 today with $50,000 in one year at a 10% discount rate. **Solution:** The delayed payment has present value $45,454.55, higher by $454.55.
+19. An entrant expects revenue of 180, operating costs of 120 and annualized entry costs of 70. Find economic profit. **Solution:** −10; entry is unattractive under these assumptions.
+20. Compare a guaranteed 50 with an equal chance of 100 or zero. **Solution:** Both have expected payoff 50; a strictly risk-averse agent prefers the guarantee.
+21. In a coordination game, matching on A yields (8,8), matching on B yields (5,5), and mismatching yields (0,0). Find the pure Nash equilibria. **Solution:** Both matching outcomes are equilibria; neither player gains by deviating alone.
+22. In question 21, find the probability of A by the other player that makes a player indifferent. **Solution:** 8p = 5(1−p), so p = 5/13.
+23. A buyer values a service at 90 and a seller incurs cost 50. Their disagreement payoffs are zero. If the buyer receives three quarters of the surplus, find the price. **Solution:** Surplus is 40; buyer receives 30, so price is 60.
+24. Cooperation yields 12 per period, deviation yields 18 immediately, and permanent punishment yields 4 per period. Find the minimum discount factor supporting cooperation under grim trigger. **Solution:** 6 ≤ 8δ/(1−δ), so δ ≥ 3/7, assuming credible punishment.
+25. A bidder values an item at 100 and faces a highest rival bid of 80 in a second-price auction. Compare bidding 100 and 70. **Solution:** Bidding 100 wins at 80, yielding surplus 20; bidding 70 loses and yields zero.
+
 
 # Chapter 13 — Labor markets and wages
 
@@ -4227,7 +4238,7 @@ The comparison is not a general recommendation to use overtime. Fatigue may lowe
 
 Labor demand is derived from the value of output produced by workers. Labor supply reflects compensation, time constraints and alternatives. Employer market power, search frictions, taxes, amenities and human capital affect wages and employment. Productivity and compensation must be measured consistently, and observed wage differences alone do not identify their causes.
 
-## Chapter 13 — Practice questions and solutions (partial set)
+## Chapter 13 — Practice questions and solutions
 
 1. A worker produces four additional units per hour sold at $12 each in a competitive output market. Find marginal revenue product. **Solution:** $48 per hour.
 2. If incremental employment cost is $35 per hour, find the net contribution. **Solution:** $13 per hour, assuming no other incremental costs.
@@ -4244,4 +4255,14 @@ Labor demand is derived from the value of output produced by workers. Labor supp
 13. A training course costs $8,000 and yields $2,500 at each year-end for five years. At 5%, find NPV. **Solution:** −8,000 + 2,500 × (1 − 1.05^−5)/0.05 ≈ $2,823.69.
 14. Four employers have employment shares 40%, 30%, 20%, 10%. Find HHI and the change if the middle two merge. **Solution:** Initial HHI 3,000; merged HHI 4,200; increase 1,200.
 15. Labor supply is w = 10 + 0.5L and marginal revenue product is 40 − 0.5L. Find uniform-wage monopsony employment and wage. **Solution:** Marginal expenditure is 10 + L. Equating to marginal revenue product yields L = 20 and w = 20.
+16. Job A pays $48,000 with $3,000 in annual monetary and estimated nonmonetary costs. Job B pays $54,000 with $10,000 in costs. Compare adjusted values. **Solution:** A yields $45,000 and B $44,000.
+17. A worker produces eight extra units per hour, each generating $5 in marginal revenue. If the hourly employment cost is $42, should the firm add that worker? **Solution:** Marginal revenue product is $40, below cost; no, holding other factors constant.
+18. Nominal wages fall 2% while prices fall 5%. Find exact real wage growth. **Solution:** 0.98/0.95−1 ≈ 3.16%.
+19. A 10% wage increase produces a 4% increase in labor supplied. Calculate elasticity using the stated percentage changes. **Solution:** 0.4; supply is relatively inelastic.
+20. A negotiated hourly wage rises from $25 to $27.50 with 2,000 annual hours unchanged. Find the gross annual earnings increase. **Solution:** $5,000.
+21. A worker earns $24 hourly for 35 hours per week and receives $140 in weekly benefits. Find total hourly compensation. **Solution:** ($840+$140)/35 = $28.
+22. A labor force of 1,000 contains 80 unemployed workers. Twenty unemployed workers stop searching and leave the labor force. Find the new unemployment rate. **Solution:** 60/980 ≈ 6.12%; employment has not increased.
+23. A worker chooses between 30 hours at $20 and 40 hours at $20 per week. Find the opportunity cost in gross earnings of choosing ten additional leisure hours. **Solution:** $200.
+24. A firm has labor demand L = 100−2w and faces competitive supply L = 3w. Find equilibrium. **Solution:** 100 = 5w, so w = 20 and L = 60.
+25. In question 24, a binding minimum wage of 25 is introduced. Find labor demanded and supplied under the competitive model. **Solution:** Demand is 50, supply is 75, and excess supply is 25; this is a model prediction, not an empirical estimate.
 
