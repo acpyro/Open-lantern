@@ -4372,6 +4372,28 @@ Capital stock measurement also requires separating price changes from changes in
 
 An applied example is a municipal bus fleet. Replacing ten unreliable buses with ten efficient buses leaves the vehicle count unchanged, yet may increase the number of reliable passenger trips and reduce fuel consumption. The relevant output is transportation service, not simply the number of vehicles. Evaluating the investment requires accounting for operating expenses, passenger time, service reliability and the opportunity cost of public funds. A narrow comparison of vehicle counts would miss these changes. Similarly, a rising measured capital stock does not guarantee improved welfare if assets are poorly located, underused or costly to operate.
 
+## 14.10 — Capacity utilization and operational flexibility
+
+Productive capacity is a measure of feasible output under specified operating conditions, not a guarantee of sales. A factory may be capable of producing ten thousand units monthly while receiving orders for only eight thousand. Its utilization rate is then eighty percent. The denominator matters: theoretical engineering capacity can exceed sustainable capacity once maintenance, staffing and ordinary interruptions are considered. Comparisons across plants therefore require consistent definitions.
+
+Consider a hypothetical factory with sustainable monthly capacity of 10,000 units, fixed costs of $120,000 and constant variable cost of $18 per unit. At output Q, average total cost is 18 + 120000/Q. At 4,000 units it is $48; at 8,000 units it is $33; at 10,000 units it is $30. These declining averages do not mean that producing unwanted inventory is profitable. Fixed expenditure is spread over more units, but each additional unit still consumes resources and must generate sufficient incremental value.
+
+| Output | Utilization | Average cost |
+|---:|---:|---:|
+| 4000 | 40% | $48 |
+| 8000 | 80% | $33 |
+| 10000 | 100% | $30 |
+
+Suppose the plant operating at eighty percent capacity receives an unexpected order for 1,500 units at $32 each. If existing sales are unaffected and no additional fixed expenditure is required, the order contributes 1500 × (32 − 18) = $21,000 toward profit. Rejecting it merely because the offered price falls below the current average total cost would confuse an allocation of existing expenditure with the incremental cost of the decision.
+
+The conclusion changes if the plant is already fully occupied. Accepting a special order could displace ordinary customers. If ordinary units sell for $42, their contribution is $24 each. Replacing them with units contributing $14 sacrifices $10 per unit. The opportunity cost of scarce capacity is then central to the calculation. A price that is attractive during a quiet period can be unattractive during a busy period without any change in the engineering cost of production.
+
+Spare capacity consequently has an option value. A firm pays for resources today that permit a response to uncertain opportunities tomorrow. This benefit is particularly important when expanding capacity takes months or when customers cannot wait for delivery. Yet maintaining redundant machinery is not automatically efficient: insurance against interruptions must be compared with maintenance, financing and alternative uses of the invested funds.
+
+A hypothetical municipal water utility illustrates the distinction between commercial revenue and social value. Reserve pumping capacity may rarely operate, but it can reduce the probability of service interruption during repairs. An appraisal should compare the annualized cost of reserve equipment with expected avoided interruption losses, including costs borne by households and businesses. These losses are not necessarily reflected in utility revenue. Analysts should report the assumed frequency and severity of interruptions separately rather than presenting an uncertain expected benefit as a guaranteed saving.
+
+Capacity decisions also have different time horizons. A manager can adjust shifts within weeks but may require years to build another facility. In the short run, existing capacity constrains output; in the long run, the firm can change its capital stock. Distinguishing these horizons prevents a temporary shortage from being mistaken for permanent scarcity and helps explain why firms sometimes tolerate higher short-run costs rather than immediately expanding.
+
 # Chapter 15 — Risk, uncertainty and information
 
 ## 15.1 — Outcomes, probabilities and expected value
@@ -4484,4 +4506,28 @@ An agricultural insurance cooperative illustrates the practical significance. In
 Reinsurance transfers part of an insurer's contractual exposure to another institution in exchange for a premium. It can distribute risk across a wider capital base, although it cannot eliminate the real resource losses caused by a disaster. Reserves, contingent financing and contractual coverage limits are other ways of managing the timing and magnitude of payments. Each has costs: holding reserves ties up resources, financing may be expensive during crises, and coverage limits leave some losses with households or businesses.
 
 A useful risk assessment therefore examines both the expected claim and the distribution of aggregate claims. Two portfolios with identical expected losses can require very different financial buffers. Analysts should test scenarios involving simultaneous losses rather than extrapolating exclusively from ordinary years. The objective is to design institutions that can honor obligations when protection is most valuable, not merely to minimize average expenses in normal conditions.
+
+## 15.10 — Forecast calibration and economic decisions
+
+A probability forecast is calibrated when events assigned a given probability occur at approximately that frequency across comparable observations. Calibration is a property of a collection of predictions, not a verdict on a single event. A forecast assigning a twenty percent probability to a recession is not necessarily wrong if a recession occurs. Evaluating it requires repeated forecasts, a consistent definition of the event and an appropriate observation period.
+
+Consider a hypothetical inventory forecasting system evaluated on five groups of 200 independent observations. Each group receives a different predicted probability that demand will exceed available inventory. The observed outcomes are shown below.
+
+| Predicted probability | Observations | Shortages | Observed frequency |
+|---:|---:|---:|---:|
+| 10% | 200 | 30 | 15% |
+| 30% | 200 | 80 | 40% |
+| 50% | 200 | 100 | 50% |
+| 70% | 200 | 120 | 60% |
+| 90% | 200 | 170 | 85% |
+
+The system underestimates the frequency of shortages in the first two groups and overestimates it in the last two. A calibration diagram places predicted probability on the horizontal axis and observed frequency on the vertical axis, both running from zero to one hundred percent. Perfect calibration corresponds to the diagonal joining the origin and the upper right corner. The five observations should be plotted at (10,15), (30,40), (50,50), (70,60) and (90,85).
+
+The Brier score measures the mean squared difference between a forecast probability and a binary outcome. If p is the forecast and y equals one for a shortage and zero otherwise, the loss is (p − y)^2. For the first group, the total loss is 30 × 0.9² + 170 × 0.1² = 26. The five group losses are 26, 50, 50, 50 and 26. Dividing their sum by 1,000 gives a Brier score of 0.202. A constant forecast of one half has a score of 0.25 regardless of the observed outcomes. The varying forecasts improve on this benchmark despite imperfect calibration.
+
+Calibration differs from discrimination, which concerns the ability to distinguish observations with different risks. A constant forecast equal to the overall event frequency may be well calibrated in a stable population but cannot distinguish high-risk from low-risk cases. Conversely, a model that correctly ranks cases may systematically exaggerate their probabilities. Economic decisions often require both accurate ranking and credible probability levels.
+
+Suppose an inventory manager can purchase an emergency supply arrangement for $120. If a shortage occurs, the arrangement avoids a loss of $400; otherwise it provides no benefit. Under risk neutrality, purchasing the arrangement is worthwhile when the probability of shortage exceeds 120/400 = 0.30. A poorly calibrated forecast near this threshold can change the decision even if its ranking of customers is accurate. The manager should also consider whether the arrangement actually eliminates the entire loss and whether shortages occur together across locations.
+
+Forecast quality should be tested on observations not used to fit or recalibrate the model. Reusing training observations can exaggerate performance. Changing demand patterns may also make historical calibration unreliable. A firm should compare forecasts with simple benchmarks, monitor outcomes over time and report uncertainty around observed frequencies. A group of two hundred observations provides evidence about calibration, but its observed frequency is still a sample estimate rather than the exact underlying probability.
 
