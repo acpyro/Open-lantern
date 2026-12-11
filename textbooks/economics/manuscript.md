@@ -4266,3 +4266,55 @@ Labor demand is derived from the value of output produced by workers. Labor supp
 24. A firm has labor demand L = 100−2w and faces competitive supply L = 3w. Find equilibrium. **Solution:** 100 = 5w, so w = 20 and L = 60.
 25. In question 24, a binding minimum wage of 25 is introduced. Find labor demanded and supplied under the competitive model. **Solution:** Demand is 50, supply is 75, and excess supply is 25; this is a model prediction, not an empirical estimate.
 
+
+# Chapter 14 — Capital, land and entrepreneurship
+
+## 14.1 — Capital as a productive resource
+
+A bakery can increase its output by employing additional workers, installing a larger oven, or reorganizing the production schedule. The oven is an example of produced capital: a durable resource created through earlier production and used to produce goods or services in later periods. Capital is not identical to money. Money can finance the acquisition of an oven, but it cannot bake bread. Financial claims represent rights to payments or ownership; physical capital provides productive services. Software and other intellectual property can also provide productive services over multiple periods.
+
+Economists distinguish a stock from a flow. The number of ovens owned on January 1 is a stock, while the number installed during January is a flow. Capital services are the productive contributions obtained from assets during a period. Two firms with identical equipment stocks may obtain different service flows because of maintenance, operating hours, or complementary worker skills. Consequently, measuring the value of assets is not the same as measuring their productive contribution.
+
+Gross investment adds to the capital stock, while depreciation reduces its economic value through wear, aging or obsolescence. In a simplified constant-price accounting model, a firm beginning with $200,000 of capital, adding $35,000 of investment and experiencing $20,000 of depreciation ends with $215,000. Net investment is $15,000. A firm can therefore invest a substantial amount without expanding its productive stock if replacement requirements are equally large. This simplified identity omits asset disposals and other changes in volume or valuation.
+
+## 14.2 — Discounting and investment decisions
+
+An investment requires resources today in exchange for anticipated future benefits. Comparing cash flows at different dates requires a common valuation date. At a positive discount rate, a dollar received next year has a lower present value than a dollar received today, because today's dollar could be used in another productive opportunity. For a payment C received t years from now, present value is C/(1+r)^t, where r is the annual discount rate expressed as a decimal.
+
+Suppose a machine costs $10,000 today and produces incremental net cash receipts of $6,000 at the end of each of the next two years. At a discount rate of 10%, its net present value is 6000/1.10 + 6000/1.10² − 10000, approximately $413.22. Under these assumptions the investment creates value relative to the specified alternative. At 20%, the same calculation gives approximately −$833.33. The physical machine has not changed; the opportunity cost of committing resources has changed.
+
+The cash flows must be incremental. Revenue earned regardless of the purchase does not belong in the investment calculation. Additional maintenance, installation, working capital and eventual disposal proceeds may matter. A nominal discount rate should be paired with nominal cash flows, and a real rate with real cash flows. Mixing them can systematically distort the decision. A positive calculated net present value is conditional on the assumptions, not a guarantee of future success.
+
+## 14.3 — Land and economic rent
+
+Land differs from produced capital because its underlying physical supply cannot generally be increased by manufacturing more of it. Nevertheless, the supply of land suitable for a particular use can change through infrastructure, zoning, reclamation or conversion. The distinction between total physical area and economically available sites is essential when interpreting land prices.
+
+Economic rent is a payment above the minimum required to keep a resource in its current use. Suppose a parcel yields $18,000 annually to a warehouse operator after paying all nonland costs, while its best alternative use yields $12,000 on the same basis. The difference of $6,000 is the surplus over that alternative. A payment called rent in a lease is not necessarily all economic rent: it may compensate for buildings, maintenance or other services.
+
+Location creates differences in willingness to pay. A retailer near customers may save delivery costs or attract additional visits. Competition for a limited number of well-connected sites can capitalize those advantages into land prices. A transport improvement can therefore benefit landowners as well as travelers. How much of the benefit is captured by each group depends on market conditions, ownership and the availability of substitute locations.
+
+# Chapter 15 — Risk, uncertainty and information
+
+## 15.1 — Outcomes, probabilities and expected value
+
+Many economic decisions must be made before their consequences are known. A farmer chooses crops before observing the weather, an employer hires before fully observing a worker's productivity, and a household purchases insurance before knowing whether a loss will occur. A useful model describes possible outcomes, their probabilities and the consequences of each available action.
+
+Expected monetary value is the probability-weighted average of monetary outcomes. Consider a project that produces a net gain of $900 with probability 0.7 and a net loss of $600 with probability 0.3. Its expected gain is 0.7 × 900 + 0.3 × (−600) = $450. This does not mean that the project will produce $450; neither possible outcome equals that amount. Expected value describes the mean of the specified probability distribution.
+
+Probabilities can come from repeated observations, statistical models or informed judgments. Their reliability depends on whether the observations represent the situation being analyzed. Historical failure rates for a mature technology may not describe a newly introduced design. In such circumstances, sensitivity analysis can reveal how strongly a decision depends on uncertain assumptions. For the project above, the break-even success probability p satisfies 900p − 600(1−p)=0, giving p=0.4. A decision maker can therefore compare plausible success probabilities with this threshold rather than treating a single estimate as certain.
+
+## 15.2 — Risk aversion and insurance
+
+A person may prefer a certain payment to a risky payment with the same expected monetary value. Expected utility theory represents this preference using a concave utility function over wealth. Concavity means that an additional dollar contributes less utility at higher wealth than at lower wealth. The utility loss from an unfavorable outcome can therefore outweigh the utility gain from an equally large favorable outcome.
+
+Consider a household with wealth of $10,000 facing a 10% probability of a $4,000 loss. Its expected uninsured wealth is $9,600. With utility U(W)=√W, expected utility is 0.9√10000 + 0.1√6000, approximately 97.746. The certainty equivalent is the square of this quantity, approximately $9,554.03. The household would be indifferent between the uninsured gamble and that certain wealth level under the assumed utility function. The maximum premium for full insurance is consequently about $445.97, exceeding the expected loss of $400. The difference is the risk premium.
+
+Insurance transfers specified financial risks rather than eliminating the underlying physical hazard. An insurer must finance claims, administration and other costs. Pooling many independent risks can reduce uncertainty about average claims, but common shocks such as regional disasters can cause many claims simultaneously. Diversification is less effective when losses are strongly correlated.
+
+## 15.3 — Information asymmetry and market design
+
+A market participant may know something relevant that another participant cannot observe at reasonable cost. Adverse selection concerns hidden characteristics before an agreement; moral hazard concerns hidden actions or changes in incentives after an agreement. These problems can coexist but require different responses.
+
+Imagine a used-equipment market with two equally common quality levels. Buyers value reliable machines at $8,000 and unreliable machines at $3,000. If buyers cannot distinguish quality and are risk neutral, their initial expected valuation is $5,500. Suppose reliable-machine owners require at least $7,000, while unreliable-machine owners accept $2,500. At the pooled valuation, reliable owners withdraw. Buyers who understand this response revise their willingness to pay downward toward $3,000. Mutually beneficial trades in reliable machines may disappear even though buyers value them above sellers' reservation prices.
+
+Inspection, credible warranties and reputation systems can help restore trade by making quality more observable or by imposing costs on false claims. Such mechanisms are not free. An inspection may be expensive or imperfect; a warranty is valuable only if its provider can honor it. Market design must compare the gains from improved information with the resources required to obtain and enforce it.
