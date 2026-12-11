@@ -4293,6 +4293,24 @@ Economic rent is a payment above the minimum required to keep a resource in its 
 
 Location creates differences in willingness to pay. A retailer near customers may save delivery costs or attract additional visits. Competition for a limited number of well-connected sites can capitalize those advantages into land prices. A transport improvement can therefore benefit landowners as well as travelers. How much of the benefit is captured by each group depends on market conditions, ownership and the availability of substitute locations.
 
+## 14.4 — Capital replacement and the cost of waiting
+
+A replacement decision compares future consequences of keeping an existing asset with those of acquiring a substitute. The historical purchase price is sunk, but the amount obtainable by selling the existing asset today is relevant. Keeping it means giving up that sale. A useful comparison also includes installation downtime, differences in maintenance, changes in output quality, and the resale values of both alternatives at the end of the planning horizon.
+
+Consider a workshop whose existing machine costs $70,000 annually to operate. A replacement would cost $41,000 annually to operate, require a purchase payment of $100,000 today, and permit the old machine to be sold immediately for $10,000. Assume both alternatives can provide identical output for five years, neither has residual value after five years, and all operating costs occur at year-end. The net initial expenditure is $90,000 and annual savings are $29,000. At an 8 percent discount rate, the incremental net present value is 29000 × (1 − 1.08^−5)/0.08 − 90000, approximately $25788.59.
+
+The decision is sensitive to utilization. If the new machine saves energy only while operating, a decline in orders may reduce the expected savings. A firm should distinguish savings that occur regardless of output from savings proportional to output. It should also consider whether the existing machine can actually provide the assumed five years of service. If it cannot, the comparison needs to include the cost of an alternative replacement later.
+
+Waiting may have value when new information will arrive before an irreversible purchase. For example, a manufacturer might learn whether a large customer will renew a contract. Deferring investment preserves flexibility but sacrifices any operating savings available during the waiting period. The correct comparison is between feasible strategies, including contingent decisions, rather than between an immediate purchase and an assumption that nothing will ever change.
+
+## 14.5 — Entrepreneurship and the opportunity cost of ownership
+
+An owner-managed enterprise combines several economic roles. Its owner may supply labor, financial capital, managerial services and a willingness to bear residual uncertainty. Accounting profit does not necessarily separate compensation for these contributions. Economic profit deducts the opportunity costs of resources supplied by the owner as well as explicit expenses.
+
+Suppose annual revenue is $300,000 and explicit expenses are $210,000. The owner could earn $65,000 in comparable employment and obtain $5,000 annually from an alternative use of the capital committed to the enterprise. Accounting profit is $90,000, but economic profit is $20,000. The alternative capital return must be appropriate to the risk and liquidity of the comparison; a guaranteed deposit and an uncertain business investment are not automatically equivalent.
+
+Zero economic profit does not mean that an enterprise generates no income for its owner. It means that the measured receipts cover all economic costs, including the owner's normal compensation. Positive economic profit may attract entry, but entry requires access to resources, knowledge and customers. Patents, reputation, contractual restrictions or scarce locations can limit the speed of competitive adjustment. Conversely, an innovative firm may earn temporary profits even when entry is relatively easy, because competitors need time to learn and implement its methods.
+
 # Chapter 15 — Risk, uncertainty and information
 
 ## 15.1 — Outcomes, probabilities and expected value
@@ -4307,7 +4325,7 @@ Probabilities can come from repeated observations, statistical models or informe
 
 A person may prefer a certain payment to a risky payment with the same expected monetary value. Expected utility theory represents this preference using a concave utility function over wealth. Concavity means that an additional dollar contributes less utility at higher wealth than at lower wealth. The utility loss from an unfavorable outcome can therefore outweigh the utility gain from an equally large favorable outcome.
 
-Consider a household with wealth of $10,000 facing a 10% probability of a $4,000 loss. Its expected uninsured wealth is $9,600. With utility U(W)=√W, expected utility is 0.9√10000 + 0.1√6000, approximately 97.746. The certainty equivalent is the square of this quantity, approximately $9,554.03. The household would be indifferent between the uninsured gamble and that certain wealth level under the assumed utility function. The maximum premium for full insurance is consequently about $445.97, exceeding the expected loss of $400. The difference is the risk premium.
+Consider a household with wealth of $10,000 facing a 10% probability of a $4,000 loss. Its expected uninsured wealth is $9,600. With utility U(W)=√W, expected utility is 0.9√10000 + 0.1√6000, approximately 97.746. The certainty equivalent is the square of this quantity, approximately $9,554.27. The household would be indifferent between the uninsured gamble and that certain wealth level under the assumed utility function. The maximum premium for full insurance is consequently about $445.73, exceeding the expected loss of $400. The difference is the risk premium.
 
 Insurance transfers specified financial risks rather than eliminating the underlying physical hazard. An insurer must finance claims, administration and other costs. Pooling many independent risks can reduce uncertainty about average claims, but common shocks such as regional disasters can cause many claims simultaneously. Diversification is less effective when losses are strongly correlated.
 
@@ -4318,3 +4336,22 @@ A market participant may know something relevant that another participant cannot
 Imagine a used-equipment market with two equally common quality levels. Buyers value reliable machines at $8,000 and unreliable machines at $3,000. If buyers cannot distinguish quality and are risk neutral, their initial expected valuation is $5,500. Suppose reliable-machine owners require at least $7,000, while unreliable-machine owners accept $2,500. At the pooled valuation, reliable owners withdraw. Buyers who understand this response revise their willingness to pay downward toward $3,000. Mutually beneficial trades in reliable machines may disappear even though buyers value them above sellers' reservation prices.
 
 Inspection, credible warranties and reputation systems can help restore trade by making quality more observable or by imposing costs on false claims. Such mechanisms are not free. An inspection may be expensive or imperfect; a warranty is valuable only if its provider can honor it. Market design must compare the gains from improved information with the resources required to obtain and enforce it.
+
+## 15.4 — The value of information and imperfect signals
+
+Information is valuable when it changes a decision in a way that improves expected outcomes. Consider a product launch yielding $60,000 if demand is strong and losing $30,000 if demand is weak. Each condition has probability one half. Not launching yields zero in either condition. A risk-neutral decision maker would launch without further information because expected profit is $15,000. Perfect information would allow launching only in the strong-demand state, producing expected profit of $30,000. The expected value of perfect information is therefore $15,000 before information acquisition costs.
+
+Real research seldom resolves uncertainty completely. Suppose instead that strong demand has prior probability 0.4 and a survey produces a favorable signal with probability 0.8 under strong demand and 0.3 under weak demand. The probability of a favorable signal is 0.4 × 0.8 + 0.6 × 0.3 = 0.5. Conditional on a favorable signal, the probability of strong demand is 0.32/0.5 = 0.64. Conditional on an unfavorable signal it is 0.08/0.5 = 0.16.
+
+With the same launch payoffs, launching after a favorable signal yields conditional expected profit of 0.64 × 60000 − 0.36 × 30000 = $27,600. Launching after an unfavorable signal yields −$15,600, so the firm declines. Before observing the survey, the expected payoff of this contingent strategy is $13,800. Without the survey, using the new prior of 0.4, expected launch profit is $6,000. The expected value of the imperfect survey is $7,800. This is the maximum research expenditure justified by expected monetary value under these assumptions.
+
+The calculation distinguishes the accuracy of a signal from its economic usefulness. Even a highly accurate signal has little decision value if every plausible result leads to the same action. Conversely, modest improvements in information may be valuable when a decision is near its break-even threshold. The analysis assumes that research arrives before the decision and does not itself change demand.
+
+## 15.5 — Insurance deductibles and incentives
+
+A deductible is the portion of a covered loss retained by the policyholder before insurance payments begin. Consider annual losses of zero, $2,000 and $10,000 with probabilities 0.8, 0.15 and 0.05 respectively. Expected loss is $800. With a $1,000 deductible and no other coverage limits, insurer payments in the three states are zero, $1,000 and $9,000. Expected insurer payments are $600, leaving expected retained losses of $200 before premiums.
+
+A deductible can preserve incentives to prevent losses because policyholders continue to bear some consequences of their actions. It can also reduce administrative costs by eliminating claims below the deductible. However, a large deductible can expose households with limited liquid resources to financial hardship. Expected cost alone does not measure the welfare consequences of such exposure.
+
+Moral hazard is not synonymous with fraud. It refers to changes in behavior or incentives when an agreement changes who bears the consequences of an action. An insured household might rationally spend less on prevention even without making a false claim. Contract design must balance the benefit of risk transfer against the cost of weakened incentives. Monitoring, deductibles and experience-based premiums are possible responses, but each can impose costs or reduce protection for people whose losses are outside their control.
+
