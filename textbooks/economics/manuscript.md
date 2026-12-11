@@ -4340,6 +4340,20 @@ A new railway station might raise the net rent of a nearby parcel by reducing tr
 
 The distribution of benefits depends on timing and contractual arrangements. An owner who holds the parcel before the improvement is anticipated may receive a capital gain. A buyer who purchases after the improvement is fully reflected in the price pays for the expected advantage. A tenant with a fixed long-term lease may temporarily retain some benefits through lower effective occupancy costs relative to comparable locations. When the lease expires, renegotiation may shift some of those benefits to the owner. Thus the person who uses an improved location need not be the person who captures its full economic value.
 
+## 14.8 — Complementary assets and coordination
+
+A capital budget can give misleading results when projects are evaluated separately even though their returns depend on one another. A warehouse may need both automated handling equipment and a redesigned loading area. Installing the equipment without changing the loading area leaves trucks waiting; redesigning the loading area without improving internal handling leaves goods waiting inside the building. The relevant comparison is between complete feasible production arrangements, not simply between individual purchases.
+
+Suppose equipment costs $120,000 and generates annual net savings of $25,000 when installed alone. A loading-area redesign costs $40,000 and generates annual net savings of $5,000 alone. Together the two investments generate $48,000 in annual savings. Assume five years of end-of-year savings, no residual value, and an annual discount rate of 8 percent. The annuity factor is (1 − 1.08^−5)/0.08, approximately 3.99271. The equipment alone has a negative net present value, as does the redesign alone. The combined project has positive net present value. The interaction creates $18,000 in additional annual savings beyond the sum of the independent savings.
+
+This example illustrates the difference between a technological complement and a financing arrangement. Borrowing to buy the equipment does not itself create the extra physical savings. The savings arise because the production process changes. Financing determines whether the business can implement that process and how its returns are distributed between creditors and owners.
+
+Complementarity can also exist across organizational boundaries. A supplier may hesitate to establish a specialized component factory until a manufacturer commits to buying its output. The manufacturer may hesitate to establish an assembly plant until the component supply is reliable. Both parties could benefit from coordinated investment even when neither finds unilateral investment attractive. Long-term purchase contracts, shared facilities and joint ventures can sometimes resolve this problem. These arrangements introduce enforcement costs and expose participants to the risk that their partners fail to perform.
+
+Public infrastructure can create similar interactions. A road connecting a remote industrial site to a port may raise the productivity of private factories, but the benefits need not justify every proposed road. A social evaluation should compare incremental transportation savings and other benefits with construction, maintenance, environmental costs and the opportunity cost of public funds. Increases in nearby land prices may reflect some of the same benefits; adding both the full land-price increase and the underlying transportation savings can double count them.
+
+A practical capital-budgeting procedure is to identify the feasible combinations, estimate cash flows for each combination against a common baseline, and discount them consistently. If funds are limited, the firm must compare feasible portfolios rather than automatically accepting every positive-value project. A project with the largest standalone return may crowd out a more valuable combination of smaller investments. The decision therefore depends on both the production technology and the constraints under which capital is allocated.
+
 # Chapter 15 — Risk, uncertainty and information
 
 ## 15.1 — Outcomes, probabilities and expected value
@@ -4413,4 +4427,24 @@ If a successful repair creates $250 more value than a failed repair, intensive e
 If the technician is risk averse, a larger performance bonus exposes the technician to additional income variability. A fixed wage provides insurance but may weaken incentives when effort cannot be monitored. A mixed contract can balance these considerations. The appropriate design depends on how informative the performance measure is, how costly monitoring is, and how much risk each party can bear.
 
 Performance measures can also redirect effort toward the wrong activity. Rewarding a technician solely for the number of completed repairs may encourage rushed diagnoses or avoidance of difficult cases. Measuring customer satisfaction may help, but customers may not immediately observe whether a repair is durable. Multiple measures, random quality inspections and delayed warranty-based evaluation can reduce some distortions while introducing administrative costs. The economic question is not whether monitoring or bonuses are inherently desirable, but whether their incremental benefits exceed their costs in the particular institutional setting.
+
+## 15.8 — Contract menus and self-selection
+
+An insurer that cannot directly observe the probability of a customer's loss may offer a menu of contracts instead of a single policy. Customers choose the combination of premium and retained risk that best suits their circumstances. The resulting choices can convey information, although the insurer must be careful not to interpret every preference for extensive coverage as evidence of a high underlying loss probability.
+
+Consider two annual contracts with identical coverage limits. Contract A charges a premium of $300 and has a deductible of $1,000. Contract B charges $650 and has a deductible of $100. Assume at most one covered loss occurs during the year and that every covered loss exceeds both deductibles. For a risk-neutral customer with loss probability p, expected annual expenditure under A is 300 + 1000p and under B is 650 + 100p. Equating these expressions gives p = 350/900, approximately 0.3889. Customers below this threshold prefer A and customers above it prefer B, provided they purchase one of the two policies.
+
+| Annual loss probability | Expected cost A | Expected cost B |
+| ---: | ---: | ---: |
+| 10% | $400 | $660 |
+| 40% | $700 | $690 |
+| 70% | $1,000 | $720 |
+
+The comparison is not sufficient to establish a viable insurance market. Customers must also prefer their chosen contract to remaining uninsured or purchasing coverage elsewhere. Economists call this requirement a participation constraint. The requirement that each intended customer type prefer its designated contract to the alternative is an incentive compatibility constraint. Both must be considered alongside the insurer's expected claims and operating costs.
+
+Risk aversion complicates the interpretation of contract choices. Two households with identical loss probabilities may choose different deductibles because one has less savings available to absorb a sudden expense. A household may rationally pay a higher expected annual cost in exchange for a smaller maximum financial loss. Observed choices therefore reflect wealth, liquidity, preferences and risk, rather than risk alone. A pricing system that ignores these distinctions can produce inaccurate classifications.
+
+Contract menus are also used outside insurance. A service provider might offer a low monthly subscription with a high usage charge and a higher subscription with a lower usage charge. Customers expecting intensive use tend to prefer the second arrangement. The provider need not observe future usage perfectly before offering the contracts. Nevertheless, the menu may alter usage itself: once the marginal charge falls, customers may consume more. The analyst must distinguish selection into the contract from behavioral responses to its terms.
+
+These distinctions matter for empirical research. If customers selecting generous coverage subsequently make more claims, the difference could arise because they were initially riskier, because coverage changed their behavior, or because both mechanisms operated. Comparing raw claim rates alone does not identify the causal effect of insurance. Researchers need a credible comparison that accounts for preexisting differences, such as appropriately designed randomized variation or a defensible natural experiment.
 
