@@ -4311,6 +4311,35 @@ Suppose annual revenue is $300,000 and explicit expenses are $210,000. The owner
 
 Zero economic profit does not mean that an enterprise generates no income for its owner. It means that the measured receipts cover all economic costs, including the owner's normal compensation. Positive economic profit may attract entry, but entry requires access to resources, knowledge and customers. Patents, reputation, contractual restrictions or scarce locations can limit the speed of competitive adjustment. Conversely, an innovative firm may earn temporary profits even when entry is relatively easy, because competitors need time to learn and implement its methods.
 
+## 14.6 — Credit constraints and collateral
+
+A profitable investment need not be financially feasible. A firm may have a project whose discounted benefits exceed its costs but lack the cash necessary to begin production. Borrowing can bridge the gap, yet lenders face the possibility that promised repayments will not occur. A lender cannot ordinarily seize the full social or productive value of an unfinished project. Collateral, such as equipment or property pledged against a loan, provides a more enforceable claim. This distinction helps explain why two enterprises with identical production opportunities may receive different financing offers.
+
+Consider a workshop with $20,000 of available funds and a project requiring $80,000 today. The project produces a certain $96,000 after one year in a simplified model. At a benchmark discount rate of 10 percent, its net present value is 96000/1.10 − 80000 = $7,272.73. Suppose a lender will advance no more than 60 percent of the $80,000 purchase price because the equipment has limited resale value. The maximum loan is $48,000. Together with its own funds, the workshop can raise only $68,000, leaving a $12,000 financing gap. Positive net present value does not eliminate this gap.
+
+An established competitor with additional collateral could undertake the same project. The difference in investment may reflect access to finance rather than superior management or technology. If the workshop can save additional funds, obtain an equity partner, negotiate supplier credit or lease the equipment, the constraint may be relaxed. Each alternative has costs. An equity partner receives a share of future returns and may acquire decision rights. Supplier credit can increase the effective purchase price. Leasing can impose restrictions on equipment use. A complete comparison must include these contractual consequences.
+
+Credit rationing can occur even when borrowers offer to pay higher interest rates. If higher rates attract riskier applicants or encourage borrowers to choose riskier projects, the lender's expected receipts need not rise in proportion to the contractual rate. A lender may therefore limit loan quantities rather than increase prices until every applicant receives the requested amount. This is not a prediction that every rejected loan would have been productive; it is an explanation of why a loan market may fail to allocate funds solely according to willingness to pay.
+
+Public credit guarantees can reduce lenders' exposure to default and potentially support projects that otherwise would not receive financing. However, a guarantee transfers some risk to the guarantor and may weaken screening incentives. Evaluating such a program requires estimating additional investment attributable to the guarantee, expected losses, administrative costs and the opportunity cost of public funds. Counting every guaranteed loan as newly created investment would exaggerate the effect if some borrowers would have obtained financing without assistance.
+
+## 14.7 — Land rents and capitalization
+
+A buyer of land acquires a claim to future benefits associated with a location. In a simplified model with constant annual net rent R, received at each year-end forever, and a constant positive discount rate r, the present value is R/r. The expression follows from summing a geometric series of discounted payments. It is not a universal appraisal formula: finite leases, changing rents, taxes, uncertain ownership rights and maintenance obligations can require a different model.
+
+Suppose a vacant commercial parcel produces $12,000 in annual net ground rent. At a four percent discount rate its modeled value is $300,000. At six percent the value falls to $200,000. Neither the physical area nor current rental income has changed. The change reflects the return buyers require on alternative uses of their funds.
+
+| Discount rate | Modeled land value |
+| --- | ---: |
+| 3% | $400,000 |
+| 4% | $300,000 |
+| 6% | $200,000 |
+| 8% | $150,000 |
+
+A new railway station might raise the net rent of a nearby parcel by reducing travel costs. If annual net rent increases permanently from $12,000 to $15,000 at an unchanged five percent discount rate, the modeled value increases by $60,000. The increase represents capitalization of an anticipated income stream, not an additional annual payment of $60,000. Analysts should avoid counting both the entire asset appreciation and the same underlying future rents as independent benefits in a social cost-benefit calculation.
+
+The distribution of benefits depends on timing and contractual arrangements. An owner who holds the parcel before the improvement is anticipated may receive a capital gain. A buyer who purchases after the improvement is fully reflected in the price pays for the expected advantage. A tenant with a fixed long-term lease may temporarily retain some benefits through lower effective occupancy costs relative to comparable locations. When the lease expires, renegotiation may shift some of those benefits to the owner. Thus the person who uses an improved location need not be the person who captures its full economic value.
+
 # Chapter 15 — Risk, uncertainty and information
 
 ## 15.1 — Outcomes, probabilities and expected value
@@ -4354,4 +4383,34 @@ A deductible is the portion of a covered loss retained by the policyholder befor
 A deductible can preserve incentives to prevent losses because policyholders continue to bear some consequences of their actions. It can also reduce administrative costs by eliminating claims below the deductible. However, a large deductible can expose households with limited liquid resources to financial hardship. Expected cost alone does not measure the welfare consequences of such exposure.
 
 Moral hazard is not synonymous with fraud. It refers to changes in behavior or incentives when an agreement changes who bears the consequences of an action. An insured household might rationally spend less on prevention even without making a false claim. Contract design must balance the benefit of risk transfer against the cost of weakened incentives. Monitoring, deductibles and experience-based premiums are possible responses, but each can impose costs or reduce protection for people whose losses are outside their control.
+
+## 15.6 — Diversification and covariance
+
+Diversification is the combination of exposures whose outcomes do not move perfectly together. It is useful to distinguish the expected value of a combined activity from the variability of its outcomes. Expected values add regardless of dependence, but variances do not generally add unless covariance is zero. For two random monetary outcomes X and Y, the variance of their sum is Var(X) + Var(Y) + 2Cov(X,Y). Covariance measures whether deviations from the respective means tend to have the same or opposite signs.
+
+Consider two business divisions, each earning either $10,000 or $30,000 with equal probability. Each has expected profit of $20,000 and a standard deviation of $10,000. If the outcomes are independent, the combined profit distribution has three possible values. The middle outcome occurs in two of the four equally likely combinations.
+
+| Combined profit | Independent probability | Perfect positive dependence |
+| --- | ---: | ---: |
+| $20,000 | 25% | 50% |
+| $40,000 | 50% | 0% |
+| $60,000 | 25% | 50% |
+
+Expected combined profit is $40,000 in both cases. Under independence the variance is 200,000,000 dollars squared and the standard deviation is approximately $14,142.14. Under perfect positive dependence the standard deviation is $20,000. If the outcomes were perfectly negatively dependent, one division would always earn $30,000 when the other earned $10,000, and total profit would be constant at $40,000.
+
+These results do not imply that diversification is costless. Operating unrelated divisions may require different managerial expertise, additional equipment and more complex reporting systems. A household may diversify income sources by having two earners in different industries, but the available jobs may involve different wages, commuting costs and schedules. The benefit of lower exposure must be compared with the costs of arranging the combination.
+
+Common shocks limit diversification. A regional power outage can affect many businesses at once. A nationwide recession can reduce demand across otherwise unrelated industries. Correlations estimated during stable periods may not describe relationships during crises. A risk model should therefore examine plausible joint outcomes, rather than assuming that all exposures are independent merely because they have different names.
+
+## 15.7 — Hidden action and the design of incentives
+
+A principal delegates a task to an agent when the agent has expertise, time or information the principal lacks. The principal may be unable to observe the agent's effort directly. Compensation linked to observable outcomes can encourage effort, but those outcomes may also reflect circumstances beyond the agent's control. This creates a trade-off between incentives and risk sharing.
+
+Consider a hypothetical repair service whose technician can choose ordinary or intensive diagnostic effort. Ordinary effort produces a successful repair with probability 0.7; intensive effort raises the probability to 0.9. Intensive effort imposes an additional personal cost equivalent to $30. Suppose the technician is risk neutral and receives a fixed payment plus a bonus B for a successful repair. The expected additional bonus from intensive effort is 0.2B. Intensive effort is strictly preferred when 0.2B exceeds $30, or when B exceeds $150. At exactly $150 the technician is indifferent under the assumptions.
+
+If a successful repair creates $250 more value than a failed repair, intensive effort increases expected gross value by $50. After the $30 effort cost, the incremental expected surplus is $20. A contract can potentially align incentives with this efficient choice. However, the bonus is a transfer between the parties, not itself an additional resource cost. The fixed payment may need adjustment to satisfy the technician's participation constraint, and legal wage requirements or limited liability may restrict the feasible contract.
+
+If the technician is risk averse, a larger performance bonus exposes the technician to additional income variability. A fixed wage provides insurance but may weaken incentives when effort cannot be monitored. A mixed contract can balance these considerations. The appropriate design depends on how informative the performance measure is, how costly monitoring is, and how much risk each party can bear.
+
+Performance measures can also redirect effort toward the wrong activity. Rewarding a technician solely for the number of completed repairs may encourage rushed diagnoses or avoidance of difficult cases. Measuring customer satisfaction may help, but customers may not immediately observe whether a repair is durable. Multiple measures, random quality inspections and delayed warranty-based evaluation can reduce some distortions while introducing administrative costs. The economic question is not whether monitoring or bonuses are inherently desirable, but whether their incremental benefits exceed their costs in the particular institutional setting.
 
