@@ -4354,6 +4354,24 @@ Public infrastructure can create similar interactions. A road connecting a remot
 
 A practical capital-budgeting procedure is to identify the feasible combinations, estimate cash flows for each combination against a common baseline, and discount them consistently. If funds are limited, the firm must compare feasible portfolios rather than automatically accepting every positive-value project. A project with the largest standalone return may crowd out a more valuable combination of smaller investments. The decision therefore depends on both the production technology and the constraints under which capital is allocated.
 
+## 14.9 — Depreciation, replacement and productive capacity
+
+A capital stock is a collection of durable productive assets measured at a particular date, whereas investment is a flow measured over an interval. Confusing these concepts can lead to mistaken interpretations of business expansion. A factory purchasing equipment worth one million dollars during a year may be replacing worn machinery rather than expanding its productive capacity. Gross investment records additions before depreciation; net investment deducts the consumption of existing capital. In a simplified constant-price model, the closing stock equals the opening stock plus gross investment minus depreciation.
+
+Suppose a regional manufacturer begins the year with productive assets valued at $2 million at constant prices. Assume economic depreciation is eight percent of the opening stock and new investment occurs at year-end. Depreciation is $160,000. If gross investment is $120,000, net investment is negative $40,000 and the closing stock is $1,960,000. If gross investment is $240,000 instead, net investment is $80,000 and the closing stock is $2,080,000. The second scenario represents four percent growth in the measured stock, not twelve percent growth, even though gross investment equals twelve percent of the opening stock.
+
+| Gross investment | Net investment | Closing stock |
+| ---: | ---: | ---: |
+| $120,000 | −$40,000 | $1,960,000 |
+| $160,000 | $0 | $2,000,000 |
+| $240,000 | $80,000 | $2,080,000 |
+
+Economic depreciation measures the decline in asset value attributable to aging, wear and obsolescence, rather than merely the accounting expense assigned under a particular reporting convention. A machine can remain physically functional while becoming less valuable because a competing technology reduces operating costs. Conversely, a carefully maintained machine may remain useful long after its accounting book value reaches zero. Maintenance and replacement decisions should therefore use expected future services and avoidable costs rather than treating book value as a measure of productive usefulness.
+
+Capital stock measurement also requires separating price changes from changes in quantities and quality. If the price of identical equipment doubles while the number of machines remains unchanged, the current replacement cost of the stock doubles without a corresponding doubling of physical productive capacity. Statistical agencies use price adjustments and estimates of asset service lives to construct measures that are more informative about real accumulation. Such estimates remain sensitive to assumptions about retirement patterns and technological change.
+
+An applied example is a municipal bus fleet. Replacing ten unreliable buses with ten efficient buses leaves the vehicle count unchanged, yet may increase the number of reliable passenger trips and reduce fuel consumption. The relevant output is transportation service, not simply the number of vehicles. Evaluating the investment requires accounting for operating expenses, passenger time, service reliability and the opportunity cost of public funds. A narrow comparison of vehicle counts would miss these changes. Similarly, a rising measured capital stock does not guarantee improved welfare if assets are poorly located, underused or costly to operate.
+
 # Chapter 15 — Risk, uncertainty and information
 
 ## 15.1 — Outcomes, probabilities and expected value
@@ -4447,4 +4465,23 @@ Risk aversion complicates the interpretation of contract choices. Two households
 Contract menus are also used outside insurance. A service provider might offer a low monthly subscription with a high usage charge and a higher subscription with a lower usage charge. Customers expecting intensive use tend to prefer the second arrangement. The provider need not observe future usage perfectly before offering the contracts. Nevertheless, the menu may alter usage itself: once the marginal charge falls, customers may consume more. The analyst must distinguish selection into the contract from behavioral responses to its terms.
 
 These distinctions matter for empirical research. If customers selecting generous coverage subsequently make more claims, the difference could arise because they were initially riskier, because coverage changed their behavior, or because both mechanisms operated. Comparing raw claim rates alone does not identify the causal effect of insurance. Researchers need a credible comparison that accounts for preexisting differences, such as appropriately designed randomized variation or a defensible natural experiment.
+
+## 15.9 — Common shocks and the limits of risk pooling
+
+Pooling independent risks makes average losses more predictable, but it does not eliminate the underlying expected loss. Suppose each member of a cooperative independently faces a ten percent probability of a $1,000 loss during the year. The expected individual loss is $100 and the variance is 0.1 × 0.9 × 1000² = 90,000 dollars squared. For one hundred independent members the expected total loss is $10,000 and its standard deviation is $3,000. Dividing by the number of members gives a standard deviation of average loss of $30.
+
+Now suppose all members instead face the same common shock: with probability 0.1 everyone loses $1,000, and otherwise nobody loses anything. Expected total loss remains $10,000, but the standard deviation of total loss becomes $30,000 and the standard deviation of average loss becomes $300. Increasing membership does not reduce this common component of uncertainty. The cooperative cannot treat a shared hazard as though it were a collection of independent events.
+
+| Dependence assumption | Expected average loss | Standard deviation of average loss |
+| --- | ---: | ---: |
+| Independent, 100 members | $100 | $30 |
+| Perfectly correlated, 100 members | $100 | $300 |
+
+For equally distributed losses with variance σ² and a common pairwise correlation ρ, the variance of the average of n losses is σ²[1/n + ρ(n−1)/n]. When correlation is positive and fixed, the variance approaches ρσ² as membership increases. The formula follows by adding n individual variances and n(n−1) ordered covariance terms, then dividing by n². It assumes the specified correlation structure is feasible and does not change with membership. For example, with correlation 0.2 and one hundred members, average loss variance is 90,000 × 0.208 = 18,720, giving a standard deviation of approximately $136.82.
+
+An agricultural insurance cooperative illustrates the practical significance. Individual equipment failures may be relatively independent, while drought can damage crops across an entire region. A cooperative concentrated in one region may face simultaneous claims precisely when local households have the least ability to provide additional funding. Geographic diversification can reduce some exposure, but widespread weather patterns or common input-price shocks can still affect distant producers together.
+
+Reinsurance transfers part of an insurer's contractual exposure to another institution in exchange for a premium. It can distribute risk across a wider capital base, although it cannot eliminate the real resource losses caused by a disaster. Reserves, contingent financing and contractual coverage limits are other ways of managing the timing and magnitude of payments. Each has costs: holding reserves ties up resources, financing may be expensive during crises, and coverage limits leave some losses with households or businesses.
+
+A useful risk assessment therefore examines both the expected claim and the distribution of aggregate claims. Two portfolios with identical expected losses can require very different financial buffers. Analysts should test scenarios involving simultaneous losses rather than extrapolating exclusively from ordinary years. The objective is to design institutions that can honor obligations when protection is most valuable, not merely to minimize average expenses in normal conditions.
 
