@@ -4451,6 +4451,25 @@ Inventory reductions create similar trade-offs. Holding fewer components release
 
 Seasonality makes average balances particularly misleading. A toy producer may build inventory months before holiday sales. Its annual average working capital can be modest even though its peak borrowing requirement is substantial. A monthly cash budget reveals whether available cash and committed credit can cover those peaks. Profitability, liquidity and solvency are related but distinct: a positive expected return does not guarantee that obligations can be paid when due. The economic role of financial institutions includes bridging these timing differences, subject to the costs of screening borrowers and enforcing repayment.
 
+## 14.14 — Investment indivisibility and capital rationing
+
+Capital projects are often indivisible. A firm cannot necessarily purchase half a warehouse or install half a functioning refrigeration system. When finance is limited, choosing projects independently according to their individual net present values can therefore produce an inferior portfolio. The relevant opportunity cost of a project includes the value of other feasible projects displaced by its financing requirement.
+
+Suppose a cooperative has a fixed investment budget of $100,000 and three independent projects. All future net receipts have already been discounted at the same appropriate rate. Project A costs $70,000 and has a present value of receipts of $100,000. Projects B and C each cost $50,000 and each has a present value of receipts of $72,000. Their respective net present values are $30,000, $22,000 and $22,000.
+
+Selecting the project with the largest individual net present value would leave the cooperative with $30,000 of unused budget and no feasible additional project. Selecting B and C instead uses the entire budget and generates $44,000 of net present value. The difference of $14,000 is the economic cost of using the individual ranking rule in this example.
+
+| Portfolio | Investment | Net present value |
+|---|---:|---:|
+| A | $70,000 | $30,000 |
+| B | $50,000 | $22,000 |
+| C | $50,000 | $22,000 |
+| B and C | $100,000 | $44,000 |
+
+The example assumes that unused funds earn the discount rate, so leaving money uninvested contributes zero incremental net present value. If projects interact, their combined value must be estimated separately rather than obtained by adding standalone values. Two machines might compete for the same skilled workers, for example, or jointly permit a production process that neither could support alone.
+
+A budget constraint can arise from lender restrictions, internal governance or limited managerial capacity. Relaxing it may create value, but only if the incremental benefits exceed the costs of doing so. In this example an additional $20,000 permits the combination of A and B, whose combined net present value is $52,000. Relative to the original optimum, the increase is $8,000 before any additional financing costs not already captured in the discount rate. Because the projects are indivisible, an extra dollar of budget need not produce any immediate benefit. The value of relaxing the constraint can change abruptly when a new combination becomes feasible.
+
 # Chapter 15 — Risk, uncertainty and information
 
 ## 15.1 — Outcomes, probabilities and expected value
@@ -4666,3 +4685,25 @@ The population composition also matters. System A misses 10 percent of defective
 An applied decision should include inspection fees, delays, rework opportunities and the possibility of severe losses that cannot be adequately represented by a single average cost. If defects threaten human safety, regulatory and engineering constraints may rule out an option regardless of its modeled monetary return. The cost comparison is a tool for evaluating feasible alternatives, not a substitute for those constraints.
 
 Finally, the estimated error rates themselves are uncertain. A test conducted on a small or unrepresentative sample may give misleading estimates of future performance. Managers can evaluate plausible ranges of error rates and defect prevalence, collect additional evidence, and examine whether their preferred inspection policy remains economically attractive. This connects the analysis of information errors to the broader problem of decision robustness.
+
+## 15.14 — Risk exposure, liquidity and the timing of losses
+
+Expected monetary value can conceal important differences in the timing of cash flows. A firm may be able to absorb a loss after customers have paid their invoices but unable to absorb the same loss before those payments arrive. A liquidity constraint makes the sequence of events economically relevant even when the total undiscounted receipts and expenditures are identical.
+
+Consider a small wholesaler with $25,000 in available cash and no unused credit facility. A delivery contract requires an immediate payment of $20,000 and provides a certain customer payment of $32,000 at the end of the month. There is also a ten percent probability that an unexpected handling expense of $10,000 becomes payable before the customer payment. Assume that failure to pay the expense prevents completion of the contract.
+
+The expected operating surplus, ignoring the financing constraint, is $32,000 minus $20,000 minus the expected handling expense of $1,000, or $11,000. Yet the firm has only $5,000 remaining after the initial payment. In the adverse state it cannot meet the handling expense, despite the positive expected operating surplus. This distinction between economic profitability and the ability to make payments is central to understanding financial distress.
+
+Suppose a contingent credit arrangement costs $400 regardless of whether it is used and permits the firm to borrow the required amount when the expense occurs. For simplicity assume that the lender permits borrowing of $5,400, that repayment occurs immediately after the customer pays, and that the charge on an actual draw is $100. The fixed fee reduces available cash to $4,600 after the initial payment, which explains why the required borrowing is $5,400 rather than $5,000.
+
+| Outcome | Probability | Net surplus with facility |
+|---|---:|---:|
+| No handling expense | 90% | $11,600 |
+| Handling expense | 10% | $1,500 |
+
+The expected surplus with the facility is $10,590. The difference of $410 from the unconstrained expected surplus consists of the fixed fee and the expected draw charge. This comparison is not an estimate of the value of the facility relative to operating without it, because the unconstrained benchmark assumes that the firm can complete the contract in both states. To evaluate the facility against the actual constrained alternative, the analyst must estimate the consequences of noncompletion, including recoverable inventory, contractual penalties and any loss of future business.
+
+Liquidity reserves and contingent financing can thus act as complements to productive investment. They do not necessarily reduce the probability of a physical disruption, but they may reduce the probability that a disruption causes a much larger economic loss. Holding reserves also has an opportunity cost, since resources kept available cannot simultaneously be committed to other activities. An appropriate reserve policy balances that cost against the consequences of insufficient liquidity.
+
+The timing of uncertain expenses matters for households as well. A household with stable annual income may still face difficulties if an urgent expense occurs before its next paycheck. Annual income statistics alone cannot reveal the household's ability to absorb a short-term shock. Researchers and policymakers should distinguish measures of income, wealth, liquid assets and access to affordable credit when studying economic vulnerability.
+
