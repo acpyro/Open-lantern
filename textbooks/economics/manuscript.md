@@ -4428,6 +4428,29 @@ A planning authority must also compare realistic alternatives. A prohibition on 
 
 Under the numerical assumptions, the annuity factor is 11.469921, private NPV is $58796.85, and social NPV is −$55902.36. The annual external-cost threshold is $5126.18. These values use the unrounded annuity factor.
 
+## 14.13 — Working capital and the timing of production
+
+A production plan that is profitable on paper may be impossible to implement without sufficient liquid resources. A furniture producer pays for timber and wages before a retailer pays for the finished furniture. During the intervening period, funds are committed to inventory and customer receivables. Supplier credit can offset part of this commitment. The resulting financing requirement is distinct from the expenditure on durable machinery. An enterprise may have ample productive equipment but insufficient cash to operate it at capacity.
+
+Operating working capital is commonly approximated by inventory plus trade receivables minus trade payables. This is narrower than accounting net working capital, which includes all current assets and current liabilities. The narrower measure helps isolate the resources tied up in ordinary trading activities. A positive balance does not mean that the business has that amount of cash available; rather, it indicates a net investment in operating assets. Nor does a negative balance necessarily indicate distress. A retailer that receives cash from customers immediately and pays suppliers later may operate successfully with negative operating working capital.
+
+Consider a hypothetical manufacturer with annual sales of $1,200,000 and annual cost of goods sold of $720,000. Assume a steady flow of transactions throughout a 365-day year, all sales on credit, and purchases equal to cost of goods sold. The average inventory holding period is 45 days, customers pay after 30 days, and suppliers are paid after 20 days. Inventory is valued at cost, whereas receivables reflect selling prices. Using the same daily revenue figure for both would overstate inventory investment.
+
+| Component | Calculation | Approximate dollars |
+| --- | --- | ---: |
+| Inventory | 720000 × 45 / 365 | 88,767 |
+| Receivables | 1200000 × 30 / 365 | 98,630 |
+| Payables | 720000 × 20 / 365 | 39,452 |
+| Operating working capital | Inventory + receivables − payables | 147,945 |
+
+The cash conversion cycle is 45 + 30 − 20 = 55 days. This time measure is useful for comparing operating policies, but multiplying it by daily sales does not generally yield the dollar investment because different components use different valuation bases. At an annual financing opportunity cost of 8 percent, the estimated annual cost of maintaining the calculated balance is $11,836. This is an economic cost even when the owner uses personal funds instead of borrowing: those funds could have earned a return elsewhere.
+
+Suppose the manufacturer offers shorter credit terms, reducing the collection period to 20 days. At unchanged sales, receivables fall by $32,877 and annual financing costs decline by about $2,630. The released principal is a one-time reduction in required investment, not a recurring annual profit. If the stricter policy also reduces sales, the calculation must be revised. A loss of $20,000 in annual sales at a contribution margin of 30 percent initially implies $6,000 in lost contribution. Other working capital balances may also decline as activity falls, so a complete comparison would incorporate those changes rather than treating the initial financing estimate as exact.
+
+Inventory reductions create similar trade-offs. Holding fewer components releases funds and reduces storage expenses, but it may increase the probability of interrupted production. Extending supplier payment periods can reduce financing needs, yet suppliers may respond by raising prices, withdrawing discounts or refusing future credit. A manager should compare incremental benefits and costs across the whole enterprise rather than minimize a single balance sheet item.
+
+Seasonality makes average balances particularly misleading. A toy producer may build inventory months before holiday sales. Its annual average working capital can be modest even though its peak borrowing requirement is substantial. A monthly cash budget reveals whether available cash and committed credit can cover those peaks. Profitability, liquidity and solvency are related but distinct: a positive expected return does not guarantee that obligations can be paid when due. The economic role of financial institutions includes bridging these timing differences, subject to the costs of screening borrowers and enforcing repayment.
+
 # Chapter 15 — Risk, uncertainty and information
 
 ## 15.1 — Outcomes, probabilities and expected value
@@ -4614,3 +4637,32 @@ These comparisons show that disagreement about the preferred action can reflect 
 
 Scenario construction should also consider whether demand and costs move together. A high-demand state might involve overtime premiums and expensive emergency supplies, reducing the profitability of large orders. A downturn might lower input prices but increase customer defaults. Changing only demand while holding every other variable fixed is useful for isolating a mechanism, but a realistic stress test may require several variables to change jointly. The analyst should explain which assumptions are varied and why, and should avoid treating the number of scenarios in a table as evidence of their relative likelihood.
 
+## 15.13 — The economic cost of information errors
+
+A statistical forecast can be evaluated by its accuracy, but an economic decision requires evaluating the consequences of acting on it. Two forecasting systems with different error rates may rank differently when the losses associated with their mistakes are unequal. For instance, rejecting a satisfactory component wastes usable material, while accepting a defective component may cause warranty expenses. The relative importance of these mistakes depends on the product and the contractual obligations of the manufacturer.
+
+Consider two hypothetical inspection systems applied to the same population of 10,000 components, of which 500 are defective. System A accepts 50 defective components and rejects 950 satisfactory components. System B accepts 100 defective components and rejects 190 satisfactory components. The remaining components are classified correctly. The two systems therefore have overall accuracy rates of 90 percent and 97.1 percent respectively. Accuracy alone would favor System B.
+
+| Outcome | System A | System B |
+| --- | ---: | ---: |
+| Defective components accepted | 50 | 100 |
+| Defective components rejected | 450 | 400 |
+| Satisfactory components rejected | 950 | 190 |
+| Satisfactory components accepted | 8550 | 9310 |
+
+Assume rejecting a satisfactory component costs $10 and accepting a defective component costs c dollars. The costs of correctly classifying components are identical between systems, as are inspection fees. Expected aggregate error costs for the specified population are then 50c + 9500 for System A and 100c + 1900 for System B. Equating the two expressions yields c = 152. When the cost of an accepted defect exceeds $152, System A is preferable despite its lower overall accuracy. Below that threshold System B is preferable. At the threshold the two systems have identical modeled costs.
+
+| Cost per accepted defect | System A total error cost | System B total error cost |
+| ---: | ---: | ---: |
+| $0 | $9,500 | $1,900 |
+| $100 | $14,500 | $11,900 |
+| $152 | $17,100 | $17,100 |
+| $200 | $19,500 | $21,900 |
+
+These values define two straight lines on a graph with cost per accepted defect on the horizontal axis and total error cost on the vertical axis. The intercepts are 9500 and 1900, and the slopes are 50 and 100. The lines intersect at (152, 17100). A graph must use a common numerical scale for both lines to communicate the economic threshold accurately.
+
+The population composition also matters. System A misses 10 percent of defective components and incorrectly rejects 10 percent of satisfactory components. System B misses 20 percent of defective components and incorrectly rejects 2 percent of satisfactory components. If the defect prevalence falls from 5 percent to 1 percent while these conditional error rates remain constant, the expected number of missed defects becomes 10 for A and 20 for B in a population of 10,000. Expected unnecessary rejections become 990 and 198. The new break-even defect cost is $792. A change in prevalence can therefore reverse the preferred system even when its conditional performance has not changed.
+
+An applied decision should include inspection fees, delays, rework opportunities and the possibility of severe losses that cannot be adequately represented by a single average cost. If defects threaten human safety, regulatory and engineering constraints may rule out an option regardless of its modeled monetary return. The cost comparison is a tool for evaluating feasible alternatives, not a substitute for those constraints.
+
+Finally, the estimated error rates themselves are uncertain. A test conducted on a small or unrepresentative sample may give misleading estimates of future performance. Managers can evaluate plausible ranges of error rates and defect prevalence, collect additional evidence, and examine whether their preferred inspection policy remains economically attractive. This connects the analysis of information errors to the broader problem of decision robustness.
