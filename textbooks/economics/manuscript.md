@@ -4471,6 +4471,10 @@ The example assumes that unused funds earn the discount rate, so leaving money u
 A budget constraint can arise from lender restrictions, internal governance or limited managerial capacity. Relaxing it may create value, but only if the incremental benefits exceed the costs of doing so. In this example an additional $20,000 permits the combination of A and B, whose combined net present value is $52,000. Relative to the original optimum, the increase is $8,000 before any additional financing costs not already captured in the discount rate. Because the projects are indivisible, an extra dollar of budget need not produce any immediate benefit. The value of relaxing the constraint can change abruptly when a new combination becomes feasible.
 
 
+## Chapter 14 — References and further study
+
+Greenlaw, S. A., Shapiro, D., & MacDonald, D. (2022). *Principles of Economics 3e*. OpenStax. [Financial Markets](https://openstax.org/books/principles-economics-3e/pages/17-introduction-to-financial-markets). External further reading; no source text or illustrations reproduced. Link checked December 12, 2026.
+
 ## Chapter 14 — Summary
 
 Capital allocation depends on incremental discounted returns, alternative uses, financing constraints and the interaction of productive assets. Land rents reflect scarcity and location; private returns can diverge from social returns. Entrepreneurs must account for implicit costs, liquidity and indivisible investment opportunities.
@@ -4793,6 +4797,10 @@ Liquidity reserves and contingent financing can thus act as complements to produ
 
 The timing of uncertain expenses matters for households as well. A household with stable annual income may still face difficulties if an urgent expense occurs before its next paycheck. Annual income statistics alone cannot reveal the household's ability to absorb a short-term shock. Researchers and policymakers should distinguish measures of income, wealth, liquid assets and access to affordable credit when studying economic vulnerability.
 
+
+## Chapter 15 — References and further study
+
+Greenlaw, S. A., Shapiro, D., & MacDonald, D. (2022). *Principles of Economics 3e*. OpenStax. [Information, Risk, and Insurance](https://openstax.org/books/principles-economics-3e/pages/16-introduction-to-information-risk-and-insurance). External further reading; no source text or illustrations reproduced. Link checked December 12, 2026.
 
 ## Chapter 15 — Summary
 
