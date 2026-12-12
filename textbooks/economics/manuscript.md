@@ -4470,6 +4470,92 @@ The example assumes that unused funds earn the discount rate, so leaving money u
 
 A budget constraint can arise from lender restrictions, internal governance or limited managerial capacity. Relaxing it may create value, but only if the incremental benefits exceed the costs of doing so. In this example an additional $20,000 permits the combination of A and B, whose combined net present value is $52,000. Relative to the original optimum, the increase is $8,000 before any additional financing costs not already captured in the discount rate. Because the projects are indivisible, an extra dollar of budget need not produce any immediate benefit. The value of relaxing the constraint can change abruptly when a new combination becomes feasible.
 
+
+## Chapter 14 — Summary
+
+Capital allocation depends on incremental discounted returns, alternative uses, financing constraints and the interaction of productive assets. Land rents reflect scarcity and location; private returns can diverge from social returns. Entrepreneurs must account for implicit costs, liquidity and indivisible investment opportunities.
+
+## Chapter 14 — Formal assessment
+
+**Case (20 points):** A cooperative has $60,000 available. Two independent projects each cost $30,000 and yield NPV $11,000; a third costs $50,000 and yields NPV $19,000. A separate mandatory cash reserve of $10,000 must be maintained from the budget. Compare the optimal portfolio with and without the reserve, and explain why the reserve may have economic value. **Marking guide:** without reserve choose both small projects ($22,000 NPV; 5 points); with reserve choose the third ($19,000; 5 points); identify $3,000 forgone NPV (5 points); explain liquidity protection and distinguish it from project profitability (5 points).
+
+## Chapter 14 — Practice questions and solutions
+
+1. A machine costs $90,000 and yields $33,000 at each of three year-ends. Find NPV at 5%.
+   **Solution:** $-132.82; discount each receipt before subtracting the initial cost.
+
+2. A perpetual land rent is $12,000 annually, first paid in one year. Find value at 4%.
+   **Solution:** $300,000 = 12,000/0.04.
+
+3. What happens to that value at 6%?
+   **Solution:** It falls to $200,000; the higher discount rate lowers capitalization.
+
+4. A firm has inventory of $60,000, receivables of $40,000 and trade payables of $25,000. Find operating working capital.
+   **Solution:** $75,000.
+
+5. What annual financing cost does that capital imply at 8%?
+   **Solution:** $6,000.
+
+6. Inventory lasts 40 days, collection takes 25 days and suppliers allow 30 days. Find the cash conversion cycle.
+   **Solution:** 35 days.
+
+7. Annual credit sales are $730,000. Collection accelerates by five days. Estimate cash released using 365 days.
+   **Solution:** $10,000, assuming unchanged sales.
+
+8. Explain why cash released is not annual profit.
+   **Solution:** It is a one-time reduction in funds tied up; only avoided recurring financing costs and other operating effects enter annual profit.
+
+9. Accounting profit is $80,000; forgone salary is $55,000 and forgone investment return is $9,000. Find economic profit.
+   **Solution:** $16,000 if there are no other implicit costs.
+
+10. A machine originally cost $50,000 and can be sold today for $12,000. Which amount matters for the opportunity cost of retaining it?
+   **Solution:** $12,000, the current forgone sale proceeds.
+
+11. A replacement costs $70,000, old equipment sells for $10,000, and annual savings are $25,000 for three years. Find NPV at 10%, with equal terminal values.
+   **Solution:** $2171.30.
+
+12. Capacity is 800 units and output is 600. Find utilization.
+   **Solution:** 75%.
+
+13. A facility has fixed cost $24,000 and produces 600 units. Find average fixed cost.
+   **Solution:** $40 per unit.
+
+14. A project generates private NPV $40,000 and external damage with present value $55,000. Find social NPV absent other effects.
+   **Solution:** −$15,000.
+
+15. Why might a tax payment differ from a social resource cost?
+   **Solution:** A tax can transfer purchasing power rather than consume resources; administrative costs and behavioral distortions must be considered separately.
+
+16. A budget is $80,000. Project A costs $60,000 with NPV $25,000; B and C each cost $40,000 with NPV $18,000. Select the best feasible independent portfolio.
+   **Solution:** B and C, combined NPV $36,000.
+
+17. Why can ranking projects by individual NPV fail under a binding budget?
+   **Solution:** Indivisibility can leave unused funds and exclude a combination with greater total NPV.
+
+18. A specialized asset yields $30,000 in its current use and $18,000 in its next best use, in present value terms. Find the difference.
+   **Solution:** $12,000 of value specific to the current use.
+
+19. Explain how complementary equipment can affect investment returns.
+   **Solution:** One asset may be unproductive without another; evaluate joint incremental cash flows rather than assuming independent returns.
+
+20. A lender advances at most 70% of collateral worth $100,000. Find maximum loan.
+   **Solution:** $70,000.
+
+21. Why might a positive-NPV project remain unfunded?
+   **Solution:** Collateral, information problems, liquidity or borrowing limits can prevent access to capital.
+
+22. A firm pays $4,000 for an option to delay an irreversible project. What must its flexibility be worth to justify the fee?
+   **Solution:** At least $4,000 in present value relative to the best alternative.
+
+23. A plot earns $20,000 in farming or $27,000 in commercial use, net of other inputs. Find incremental private annual return from conversion.
+   **Solution:** $7,000 before conversion costs.
+
+24. If conversion also causes $9,000 annual external damage, find incremental annual social return.
+   **Solution:** −$2,000 before conversion costs and other effects.
+
+25. Why should a seasonal business avoid estimating peak liquidity needs from annual averages alone?
+   **Solution:** Cash outflows and receipts cluster in time; a positive annual balance can conceal a temporary funding shortfall.
+
 # Chapter 15 — Risk, uncertainty and information
 
 ## 15.1 — Outcomes, probabilities and expected value
@@ -4706,4 +4792,90 @@ The expected surplus with the facility is $10,590. The difference of $410 from t
 Liquidity reserves and contingent financing can thus act as complements to productive investment. They do not necessarily reduce the probability of a physical disruption, but they may reduce the probability that a disruption causes a much larger economic loss. Holding reserves also has an opportunity cost, since resources kept available cannot simultaneously be committed to other activities. An appropriate reserve policy balances that cost against the consequences of insufficient liquidity.
 
 The timing of uncertain expenses matters for households as well. A household with stable annual income may still face difficulties if an urgent expense occurs before its next paycheck. Annual income statistics alone cannot reveal the household's ability to absorb a short-term shock. Researchers and policymakers should distinguish measures of income, wealth, liquid assets and access to affordable credit when studying economic vulnerability.
+
+
+## Chapter 15 — Summary
+
+Expected value, risk preferences and the timing of losses shape decisions under uncertainty. Insurance and diversification can reduce exposure, but incentives and common shocks limit their effectiveness. Information is valuable when it improves decisions enough to justify its cost; classification errors must be weighted by their economic consequences.
+
+## Chapter 15 — Formal assessment
+
+**Case (20 points):** A supplier fails with probability 0.2, imposing $20,000 loss. Switching eliminates failure for $5,000. A test flags 80% of failures and 10% of reliable suppliers. Find the optimal policy before and after testing and the maximum test fee. **Marking guide:** retain before testing ($4,000 expected loss; 4 points); warning probability 0.24 and posterior failure probability 2/3 (4 points); favorable posterior 0.04/0.76 ≈ 5.26% (4 points); switch only after warning, expected cost $1,200 + $800 = $2,000 (4 points); maximum fee $2,000 (4 points).
+
+## Chapter 15 — Practice questions and solutions
+
+1. A project earns $40,000 with probability 0.6 and loses $10,000 otherwise. Find expected payoff.
+   **Solution:** $20,000.
+
+2. A loss of $80,000 has probability 0.025. Find the actuarially fair full coverage premium.
+   **Solution:** $2,000 before expenses and risk loading.
+
+3. Two independent suppliers each fail with probability 0.15. Find probability both fail.
+   **Solution:** 2.25%.
+
+4. If the failures are perfectly positively dependent with identical probabilities, find probability both fail.
+   **Solution:** 15%.
+
+5. A warning flags 60 actual failures and 140 nonfailures. Find conditional failure probability.
+   **Solution:** 30%.
+
+6. A test detects 90 of 100 failures. Find sensitivity.
+   **Solution:** 90%.
+
+7. A test correctly clears 720 of 900 reliable suppliers. Find specificity.
+   **Solution:** 80%.
+
+8. A failure costs $24,000 and switching eliminates it for $6,000. Find the risk-neutral switching threshold.
+   **Solution:** 25% failure probability; indifferent at equality.
+
+9. Without information minimum expected cost is $5,000; with information it is $3,200 before fees. Find gross value of information.
+   **Solution:** $1,800.
+
+10. If the information costs $2,000, should a risk-neutral firm buy it under those assumptions?
+   **Solution:** No; net expected benefit is −$200.
+
+11. A forecast assigns 20% probability to each of 500 comparable events. How many occurrences are expected?
+   **Solution:** 100; realized frequency can differ.
+
+12. Why does good calibration not guarantee useful decisions?
+   **Solution:** A forecast may be calibrated yet fail to distinguish cases requiring different actions.
+
+13. A policy pays losses above a $500 deductible. Find payout for a covered $2,300 loss, ignoring limits.
+   **Solution:** $1,800.
+
+14. Why might a deductible reduce moral hazard?
+   **Solution:** It leaves the insured bearing part of the marginal loss, though it also reduces protection.
+
+15. Distinguish adverse selection from moral hazard.
+   **Solution:** Adverse selection concerns hidden characteristics before contracting; moral hazard concerns hidden actions or changed incentives after contracting.
+
+16. A project pays 10 or 50 with equal probability. Find variance in squared payoff units.
+   **Solution:** 400: mean 30 and both squared deviations equal 400.
+
+17. Find its standard deviation.
+   **Solution:** 20 payoff units.
+
+18. Two equally weighted independent risks each have variance 100. Find portfolio variance.
+   **Solution:** 50 = 0.25(100)+0.25(100).
+
+19. Repeat with covariance 100.
+   **Solution:** 100; perfect positive correlation removes the diversification benefit.
+
+20. Strategy A pays 20 or 40; B pays 5 or 70. Choose by maximin.
+   **Solution:** A, because its minimum payoff is 20 rather than 5.
+
+21. Using those same outcomes as two common states, choose by minimax regret.
+   **Solution:** B: maximum regret is 15 versus A's 30.
+
+22. A firm has $8,000 cash and a $12,000 urgent bill. Find immediate funding gap.
+   **Solution:** $4,000.
+
+23. A standby credit line costs $300 plus $200 when drawn, with draw probability 0.1. Find expected fee.
+   **Solution:** $320.
+
+24. Why can a profitable contract still cause insolvency?
+   **Solution:** Receipts may arrive after mandatory payments; inability to finance the gap can prevent completion.
+
+25. A classifier accepts 40 defective items at $100 each and rejects 120 good items at $15 each. Find total error cost.
+   **Solution:** $5,800; compare systems using error costs, not accuracy alone.
 
