@@ -4911,3 +4911,51 @@ Expected value, risk preferences and the timing of losses shape decisions under 
 25. A classifier accepts 40 defective items at $100 each and rejects 120 good items at $15 each. Find total error cost.
    **Solution:** $5,800; compare systems using error costs, not accuracy alone.
 
+# Chapter 16 — Externalities and environmental economics
+
+## 16.1 — Private decisions and social consequences
+
+An externality occurs when an action affects another person's welfare or production possibilities without that effect being fully reflected in the terms of the transaction. A bakery purchases flour and pays its employees; these payments are ordinary private costs. If its delivery vehicles create noise that interrupts nearby residents' sleep, the resulting harm may be absent from the bakery's accounts. The distinction is not whether the activity is commercial, but whether the decision maker faces the relevant incremental consequences.
+
+A negative externality can arise in production or consumption. A positive externality arises when an activity creates benefits for others that the decision maker cannot fully capture. For example, a landowner who restores a wetland may reduce downstream flood exposure. The private return from restoration may be smaller than the total social return. Neither example implies that the efficient quantity is necessarily zero or unlimited. The relevant question is how the additional benefit of another unit compares with its additional cost.
+
+Not every effect on another person is a technological externality. A new bakery may reduce an incumbent bakery's sales by offering better bread. This effect operates through market prices and competition. In a competitive economy without other distortions, such pecuniary effects generally help redistribute resources toward more valued uses. By contrast, damage to a neighbor's property from an unpriced discharge represents a direct change in feasible consumption or production. Real markets may contain both effects, and identifying the mechanism matters for policy.
+
+The analyst must define the affected population, the physical unit of activity and the time horizon before estimating social costs. A ton of emissions is not interchangeable with a ton of output. Damage may depend on the location, timing and composition of emissions as well as the exposure of affected people. A model that assumes constant damage per unit can clarify incentives, but should not be mistaken for an empirical estimate. Distribution also matters: a small aggregate cost can be concentrated on households with few alternatives.
+
+## 16.2 — Marginal social cost and the efficient quantity
+
+Consider a hypothetical competitive market in which quantity Q is measured in units per day and prices in dollars per unit. Marginal private benefit is 100 − Q, marginal private cost is 20 + Q, and each unit causes an additional external damage of $20. Assume no other distortions and that all relevant effects can be expressed in monetary units. Marginal social cost is therefore 40 + Q.
+
+Without intervention, buyers and sellers equate marginal private benefit with marginal private cost. Solving 100 − Q = 20 + Q gives Q = 40 and a price of $60. The efficient quantity instead solves 100 − Q = 40 + Q, giving Q = 30. At that quantity marginal benefit and social cost both equal $70. The producer's marginal private cost is $50, so a $20 per-unit charge can align private and social incentives in this simplified model.
+
+The welfare loss from the unregulated outcome is the integral of marginal social cost minus marginal benefit between 30 and 40. The gap grows linearly from zero to $20, yielding a triangle with area $100 per day. This is not the total environmental damage: at 40 units the assumed damage is $800 per day. The welfare loss measures the net gain forgone by producing beyond the efficient quantity, after accounting for the benefits those extra units generate.
+
+A charge of $20 reduces output to 30 and raises $600 per day in revenue. Buyers pay $70 and sellers retain $50 per unit. Revenue is a transfer in the basic welfare accounting, not automatically a resource cost or a social benefit of the same magnitude. Administrative costs, the use of revenue and interactions with existing taxes require separate analysis. The equal division of the price change here follows from the equal slopes of supply and demand, not from a general rule that buyers and sellers always share taxes equally.
+
+If damages rise with output, the appropriate corrective charge in a first-best model equals marginal external damage at the efficient quantity, rather than average damage at the original quantity. If damage varies across locations, a uniform charge may not reproduce the efficient allocation. The assumptions behind the calculation are therefore as important as the arithmetic.
+
+# Chapter 17 — Public goods and common resources
+
+## 17.1 — Rivalry, exclusion and institutional design
+
+Economists classify goods using two distinct questions. Does one person's use reduce the amount or quality available to others? Can access be restricted at a reasonable cost? Rivalry describes the first property and excludability the second. A sandwich is normally rival and excludable. An uncongested subscription database is approximately nonrival in use but excludable. A fish stock in open waters is rival in extraction and may be difficult to exclude users from. A freely accessible warning signal can be approximately nonrival and nonexcludable within its coverage area.
+
+These classifications depend on technology and institutions. A road may be nearly nonrival at low traffic volumes but strongly rival during congestion. Electronic tolling can make exclusion feasible even when a physical tollbooth would be costly. Digital educational material can be copied at low marginal cost, but editing, hosting and accessibility still require resources. Nonrivalry does not mean that producing the first usable version is free.
+
+A public good in the economic sense need not be supplied by government. Conversely, a publicly funded service need not be a public good. A publicly funded medical appointment uses a clinician's time that cannot simultaneously be devoted to another patient. The distinction helps identify the problem that a financing or access arrangement must solve, rather than prescribing a particular ownership model.
+
+The free-rider problem arises when people can benefit from provision without paying and therefore have an incentive to understate their willingness to contribute. This does not imply that voluntary contributions are impossible. Social norms, repeated interaction, charitable motives and bundled benefits can support provision. The question is whether the resulting quantity and financing arrangement adequately reflect the benefits and costs for the relevant community. A common resource presents a different problem: users may have incentives to extract too much because the depletion cost is shared. Policies appropriate to underprovision need not be appropriate to overuse.
+
+## 17.2 — Adding marginal benefits vertically
+
+For a nonrival public good, each beneficiary experiences the same provided quantity. To calculate aggregate marginal willingness to pay, add individual marginal benefits at that quantity rather than adding individual quantities at a common price as in an ordinary private-good market.
+
+Suppose two households benefit from a shared flood-warning service. Let Q denote a continuous index of service coverage, and let their marginal willingness to pay in dollars per coverage unit be max(0, 60 − 2Q) and max(0, 40 − Q). The marginal resource cost is $40 per unit. For quantities below 30, aggregate marginal benefit is 100 − 3Q. Equating this with marginal cost yields Q = 20. At this quantity the first household's marginal benefit is $20 and the second's is also $20.
+
+If the first household had to finance the entire marginal cost alone, its preferred quantity would be 10. The second household would choose zero under the same assumptions. A voluntary contribution arrangement in which each household treats the other's contribution as given can therefore underprovide the service. In this example a total quantity of 10 financed by the first household is a Nash equilibrium: the second household's marginal benefit at 10 is $30, below the $40 cost of adding a unit, while the first household is already at its private optimum.
+
+The efficient quantity creates total gross benefits of $1,400: the first household receives the area under its marginal benefit curve from zero to 20, equal to $800, and the second receives $600. Resource costs are $800, leaving net benefits of $600. At quantity 10, gross benefits are $850 and resource costs are $400, leaving $450. The underprovision loss is therefore $150.
+
+A financing arrangement that charges each household $20 per additional coverage unit would make both privately prefer quantity 20 in this example. Such personalized prices illustrate the Lindahl idea, but implementing them requires information about individual valuations and a mechanism for eliciting those valuations. People may strategically misreport benefits if their payments depend on their reports. The numerical example demonstrates the efficiency condition, not a claim that a practical institution can always discover or enforce the necessary prices.
+
