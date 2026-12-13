@@ -4043,6 +4043,18 @@ These calculations assume risk neutrality and that competitors do not change the
 
 Strategic analysis links each participant's best response to the actions and information of others. Nash equilibrium describes mutually consistent best responses, while backward induction evaluates sequential choices. Repeated interaction, bargaining rules, private information and institutional design can change incentives. Equilibrium predictions must be distinguished from welfare judgments and tested against evidence.
 
+## Chapter 12 — Formal assessment
+
+Applied assessment (20 points). Two independent organizations choose a compatible technology standard. Payoffs for (X,X) are (90,60), for (X,Y) are (15,15), for (Y,X) are (20,20), and for (Y,Y) are (60,90). All values are hypothetical net benefits.
+
+Tasks (5 points each): identify pure Nash equilibria; determine whether either player has a dominant strategy; compare total benefits across all four outcomes; explain one institutional method of reducing coordination failure and its limitations.
+
+Solutions: (X,X) and (Y,Y) are equilibria. Neither player has a dominant strategy because each prefers matching the other. Combined benefits are 150, 30, 40 and 150 respectively. A voluntary interoperability standard can reduce uncertainty, but negotiation and implementation costs matter. Award credit for a justified alternative.
+
+## Chapter 12 — References and further study
+
+Greenlaw, S. A., Shapiro, D., and MacDonald, D. (2022). Principles of Economics 3e. OpenStax. Monopolistic Competition and Oligopoly. [External reading](https://openstax.org/books/principles-economics-3e/pages/10-introduction-to-monopolistic-competition-and-oligopoly).
+
 ## Chapter 12 — Practice questions and solutions
 
 1. A project pays 80 if demand is high and loses 20 otherwise. High demand has probability 0.4. Find expected profit. **Solution:** 0.4 × 80 − 0.6 × 20 = 20.
@@ -4237,6 +4249,18 @@ The comparison is not a general recommendation to use overtime. Fatigue may lowe
 ## Chapter 13 — Summary
 
 Labor demand is derived from the value of output produced by workers. Labor supply reflects compensation, time constraints and alternatives. Employer market power, search frictions, taxes, amenities and human capital affect wages and employment. Productivity and compensation must be measured consistently, and observed wage differences alone do not identify their causes.
+
+## Chapter 13 — Formal assessment
+
+Applied assessment (20 points). A firm pays $4,000 for training that raises hourly output from eight to ten units. Each extra unit contributes $5 before additional wages. Hourly wages rise by $3 and annual hours are 1,600. Assume all extra output is sold and ignore discounting.
+
+Tasks (5 points each): calculate additional annual productive contribution; calculate additional annual compensation and employer operating surplus; calculate break-even hours and first-year net benefit; explain how turnover and uncertain demand alter the result.
+
+Solutions: 2 × $5 × 1,600 = $16,000. Additional compensation is $4,800, leaving $11,200 before training cost. Break-even hours are $4,000 / $7 = 571.43 (572 whole hours); first-year net benefit is $7,200. Early departure or lower sales may prevent recovery of the training expenditure. Award credit for explaining the assumptions.
+
+## Chapter 13 — References and further study
+
+Greenlaw, S. A., Shapiro, D., and MacDonald, D. (2022). Principles of Economics 3e. OpenStax. Labor Markets and Income. [External reading](https://openstax.org/books/principles-economics-3e/pages/14-introduction-to-labor-markets-and-income).
 
 ## Chapter 13 — Practice questions and solutions
 
