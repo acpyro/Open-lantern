@@ -5078,6 +5078,110 @@ Consider a hypothetical industrial district where a proposed regulation prevents
 
 Analysts should report physical outcomes alongside monetary valuations. A reduction in hospital admissions, for example, provides information that is not captured by a single aggregate dollar estimate. Valuation methods based on willingness to pay can also reflect differences in ability to pay. Reporting outcomes by neighborhood and income group makes these limitations visible. Distributional weights can be used in a supplementary analysis, but their ethical assumptions must be stated explicitly rather than concealed inside a supposedly neutral calculation. The policy comparison should include feasible alternatives and explain whether the same environmental improvement could be achieved with fewer resources or less concentrated hardship.
 
+
+
+## Chapter 16 — Practice questions and solutions
+
+1. A unit yields $90 in benefits, costs $65 privately and causes $30 damage. Produce it?
+
+   **Solution:** No; net social benefit is −$5.
+
+2. Marginal external damage at efficient output is $18. Find the corrective tax.
+
+   **Solution:** $18 per unit under competitive assumptions.
+
+3. Demand is P = 100 − Q, private marginal cost 20 + Q, external damage $20. Find market and efficient quantities.
+
+   **Solution:** 40 and 30 units respectively.
+
+4. Find deadweight loss in the preceding example.
+
+   **Solution:** 0.5 × 10 × 20 = $100.
+
+5. Abatement costs $35 at the margin and a permit costs $50. Which is cheaper?
+
+   **Solution:** Abatement, by $15 per ton.
+
+6. Compare $300 tax on $30,000 income with $600 on $120,000.
+
+   **Solution:** 1% versus 0.5%.
+
+7. Why might countries underinvest in global mitigation?
+
+   **Solution:** They capture only part of global benefits.
+
+8. Cancel 4,000 permits from an 80,000-ton cap. New cap?
+
+   **Solution:** 76,000 tons absent offsetting changes.
+
+9. Violation saves $4,000; detection probability 25%, fine $12,000. Expected penalty?
+
+   **Solution:** $3,000; insufficient to deter a risk-neutral firm on these assumptions.
+
+10. Spend $10,000 now to avoid $11,000 damage next year at 5%. NPV?
+
+   **Solution:** $476.19.
+
+11. Training provides $400 private and $150 external benefits at $480 cost. Net social benefit?
+
+   **Solution:** $70.
+
+12. Equipment costs $50,000 and avoids $12,000 annually for five years. Undiscounted net benefit?
+
+   **Solution:** $10,000.
+
+13. Violation saves $6,000; detection probability 30%. Break-even fine?
+
+   **Solution:** $20,000 assuming collection and risk neutrality.
+
+14. Auction 20,000 permits at $35. Revenue?
+
+   **Solution:** $700,000; a transfer, not automatically net social benefit.
+
+15. Why can equal emissions reductions produce unequal health gains?
+
+   **Solution:** Exposure, vulnerability and atmospheric conditions differ.
+
+16. MAC = 15 + 2Q; tax $55. Find abatement.
+
+   **Solution:** 20 tons, assuming feasible interior solution.
+
+17. Find total abatement cost in the preceding problem.
+
+   **Solution:** 15 × 20 + 20² = $700.
+
+18. Why might bargaining fail with thousands of affected households?
+
+   **Solution:** Coordination, information and strategic behavior raise transaction costs.
+
+19. Private marginal benefit $45, external benefit $15, social marginal cost $55. Expand consumption?
+
+   **Solution:** Yes; marginal net social benefit is $5.
+
+20. Discount $121,000 of avoided damage in two years at 10%.
+
+   **Solution:** $100,000.
+
+21. MAC₁ = 10 + Q₁; MAC₂ = 20 + Q₂; total abatement 70. Least-cost allocation?
+
+   **Solution:** 40 and 30 tons; both marginal costs $50.
+
+22. Compare tax and cap under uncertain abatement costs.
+
+   **Solution:** A fixed tax fixes the marginal emissions price; a binding cap fixes permitted aggregate quantity.
+
+23. Research costs $200,000; private benefits $160,000; nonoverlapping spillovers $90,000. Net benefit?
+
+   **Solution:** $50,000.
+
+24. Domestic emissions fall 12,000 tons and foreign emissions rise 3,000. Global reduction and leakage?
+
+   **Solution:** 9,000 tons; 25% leakage.
+
+25. Benefits $500,000 and costs $350,000. Is everyone better off?
+
+   **Solution:** Not necessarily; $150,000 aggregate surplus does not establish actual compensation.
+
 # Chapter 17 — Public goods and common resources
 
 ## 17.1 — Rivalry, exclusion and institutional design
@@ -5243,3 +5347,107 @@ Consider a hypothetical public flood warning program that costs $75,000 annually
 Estimating avoided losses requires distinguishing the effects of warning from the effects of other protective measures. A household that would have evacuated regardless of the warning cannot automatically be counted as an additional beneficiary of the program. Similarly, insurance payments should not be added to avoided property damage as if they were separate physical losses. Insurance changes who bears the financial consequences of damage; it does not recreate destroyed property.
 
 A complete evaluation should also consider people who cannot readily respond to warnings, including residents without reliable communications or transportation. Alternative delivery channels may increase both coverage and costs. The relevant choice is therefore not merely whether to fund a warning system, but which design produces the greatest feasible improvement in safety and access relative to its opportunity cost. Unquantified consequences should be disclosed rather than treated as zero.
+
+
+## Chapter 17 — Practice questions and solutions
+
+1. Why does congestion change the classification of a freely accessible park?
+
+   **Solution:** Additional visitors can reduce others’ enjoyment, introducing rivalry.
+
+2. Three residents value a shared improvement at $40, $60 and $90; cost $170. Net benefit?
+
+   **Solution:** $20.
+
+3. Why may voluntary contributions underfund public goods?
+
+   **Solution:** Noncontributors may still receive benefits.
+
+4. Fishery grows 80 tons and harvest is 110. Stock change?
+
+   **Solution:** −30 tons.
+
+5. Fixed annual cost $60,000 and 300 members. Fixed cost per member?
+
+   **Solution:** $200.
+
+6. Failure probability falls from 8% to 3%; loss $400,000. Expected avoided loss?
+
+   **Solution:** $20,000 annually.
+
+7. Backup in preceding question costs $14,000 annually. Net benefit?
+
+   **Solution:** $6,000.
+
+8. Spend $100,000 now for $110,000 next year at 5%. NPV?
+
+   **Solution:** $4,761.90.
+
+9. Why can free digital textbook access be efficient but financially difficult?
+
+   **Solution:** Marginal distribution costs may be negligible while development requires funding.
+
+10. Library costs $180,000 and benefits $270,000 annually. Net benefit and ratio?
+
+   **Solution:** $90,000; 1.5.
+
+11. Individual marginal benefits $25, $35 and $50; marginal cost $100. Expand provision?
+
+   **Solution:** Yes; marginal net benefit $10.
+
+12. Fixed cost $120,000 plus $5 per visit; 10,000 visits. Average cost?
+
+   **Solution:** $17.
+
+13. A road user imposes $3.50 in delays. Corrective charge?
+
+   **Solution:** $3.50 at that traffic level, absent other externalities.
+
+14. Logistic growth with stock 500, capacity 1,000, growth parameter 0.4. Growth?
+
+   **Solution:** 100 tons per year.
+
+15. Discounted benefits $750,000 and costs $600,000. NPV and ratio?
+
+   **Solution:** $150,000; 1.25.
+
+16. Facility costs $2 million, lasts 20 years, zero residual. Straight-line depreciation?
+
+   **Solution:** $100,000 annually.
+
+17. Why can average-cost pricing exclude efficient digital access?
+
+   **Solution:** Some users value access above marginal cost but below average cost.
+
+18. How can community monitoring and graduated sanctions help?
+
+   **Solution:** They improve detection and encourage proportionate compliance.
+
+19. MB₁ = 60 − Q, MB₂ = 40 − Q, MC = 50. Efficient quantity?
+
+   **Solution:** 25 units; both individual marginal benefits remain positive.
+
+20. Stock 400 tons, growth 60, harvest 90. Next stock?
+
+   **Solution:** 370 tons.
+
+21. Fixed cost $90,000, variable $3 per visit, 15,000 visits. Break-even admission?
+
+   **Solution:** $9 at that attendance; demand response may alter recovery.
+
+22. Initial cost $200,000, net benefits $110,000 at each of next two year ends, discount 5%. NPV?
+
+   **Solution:** $4535.15.
+
+23. A protective system reduces damaging-event probability from 12% to 4%; loss $600,000. Expected avoided losses?
+
+   **Solution:** $48,000 annually if the reduction is causal.
+
+24. Does public financing require public production?
+
+   **Solution:** No; public agencies, contractors or nonprofits may deliver services.
+
+25. Digital library costs $80,000, serves 20,000 learners with $6 estimated benefit each. Net benefit and ratio?
+
+   **Solution:** $40,000; 1.5, conditional on reliable benefit estimates.
+
