@@ -5080,6 +5080,16 @@ Analysts should report physical outcomes alongside monetary valuations. A reduct
 
 
 
+## Chapter 16 — Summary
+
+Externalities separate private incentives from social costs and benefits. Efficient output equates marginal social benefit and marginal social cost, subject to feasibility. Taxes, permits, bargaining and regulation differ in information requirements, enforcement costs and distributional effects. Policy evaluation requires a credible counterfactual and must distinguish resource costs from transfers. Innovation spillovers and uncertainty can justify complementary instruments, but overlapping policies need not deliver additional emissions reductions.
+
+## Chapter 16 — Formal assessment (20 points)
+
+An industry must reduce annual emissions by 300 tons. Its aggregate marginal abatement cost is MAC = 20 + 0.1Q dollars per ton, where Q is tons abated. (5 points) Find the emissions tax that achieves the target. (5 points) Calculate total abatement resource cost. (5 points) Explain what happens under the fixed tax if marginal costs rise by $15 at every quantity. (5 points) Identify two distributional considerations.
+
+**Solution and scoring:** The tax is $50 per ton. Integrating marginal cost from zero to 300 gives 20 × 300 + 0.05 × 300² = $10,500. With the upward shift, 35 + 0.1Q = 50 implies 150 tons of abatement, assuming an interior solution. Distributional analysis should examine exposure to pollution and who ultimately bears compliance costs. Award five points per correct component, with partial credit for sound reasoning.
+
 ## Chapter 16 — Practice questions and solutions
 
 1. A unit yields $90 in benefits, costs $65 privately and causes $30 damage. Produce it?
@@ -5348,6 +5358,16 @@ Estimating avoided losses requires distinguishing the effects of warning from th
 
 A complete evaluation should also consider people who cannot readily respond to warnings, including residents without reliable communications or transportation. Alternative delivery channels may increase both coverage and costs. The relevant choice is therefore not merely whether to fund a warning system, but which design produces the greatest feasible improvement in safety and access relative to its opportunity cost. Unquantified consequences should be disclosed rather than treated as zero.
 
+
+## Chapter 17 — Summary
+
+Rivalry and excludability distinguish private goods, public goods, club goods and common resources. Efficient public-good provision aggregates individual marginal willingness to pay vertically. Free riding can undermine voluntary financing, while congestion and depletion arise when users disregard costs imposed on others. Institutional design can combine access rules, collective financing, monitoring and pricing. Public investment appraisal compares discounted social benefits and resource costs, accounting for reliability, uncertainty and alternative uses of funds.
+
+## Chapter 17 — Formal assessment (20 points)
+
+A shared educational facility costs $300,000 initially and produces $80,000 in annual net social benefits at each of the next five year ends, with no residual value. The discount rate is 5%. (8 points) Calculate NPV. (4 points) Find the constant annual net benefit needed to break even. (4 points) Explain why positive social NPV does not imply financial profitability. (4 points) Describe a sensitivity test for uncertain attendance.
+
+**Solution and scoring:** The five-year annuity factor is 4.32947667. Present value is $346,358.13 and NPV is $46,358.13. Break-even annual net benefit is $69,292.44 (rounded). Social benefits can include nonmarket gains that do not generate revenue. A sensitivity test should vary attendance and recalculate benefits, variable costs and NPV, allowing for congestion if relevant. Award points by component as indicated.
 
 ## Chapter 17 — Practice questions and solutions
 
