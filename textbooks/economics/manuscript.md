@@ -5080,6 +5080,14 @@ Analysts should report physical outcomes alongside monetary valuations. A reduct
 
 
 
+## Chapter 16 — References and further study
+
+[US Environmental Protection Agency — Environmental Economics](https://www.epa.gov/environmental-economics)
+
+[Greenlaw, Shapiro and MacDonald (2022), Principles of Economics 3e, chapter 12](https://openstax.org/books/principles-economics-3e/pages/12-introduction-to-environmental-protection-and-negative-externalities)
+
+External further reading only; no source text or illustrations reproduced. Links checked December 15, 2026.
+
 ## Chapter 16 — Summary
 
 Externalities separate private incentives from social costs and benefits. Efficient output equates marginal social benefit and marginal social cost, subject to feasibility. Taxes, permits, bargaining and regulation differ in information requirements, enforcement costs and distributional effects. Policy evaluation requires a credible counterfactual and must distinguish resource costs from transfers. Innovation spillovers and uncertainty can justify complementary instruments, but overlapping policies need not deliver additional emissions reductions.
@@ -5358,6 +5366,12 @@ Estimating avoided losses requires distinguishing the effects of warning from th
 
 A complete evaluation should also consider people who cannot readily respond to warnings, including residents without reliable communications or transportation. Alternative delivery channels may increase both coverage and costs. The relevant choice is therefore not merely whether to fund a warning system, but which design produces the greatest feasible improvement in safety and access relative to its opportunity cost. Unquantified consequences should be disclosed rather than treated as zero.
 
+
+## Chapter 17 — References and further study
+
+[Greenlaw, Shapiro and MacDonald (2022), Principles of Economics 3e, chapter 13](https://openstax.org/books/principles-economics-3e/pages/13-introduction-to-positive-externalities-and-public-goods)
+
+External further reading only; no source text or illustrations reproduced. Links checked December 15, 2026.
 
 ## Chapter 17 — Summary
 
