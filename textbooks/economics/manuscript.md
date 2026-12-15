@@ -597,6 +597,16 @@ The cumulative expenditure ceiling is $300 at the end of April and $800 at the e
 
 The same reasoning applies to inventories, staff hours and equipment reservations. A surplus of staff hours next week cannot necessarily repair a missed deadline today. When analyzing a production frontier, specify whether inputs can be stored, whether unused capacity expires and whether commitments can be rescheduled. A planner who ignores these distinctions may recommend an allocation that appears efficient in an annual spreadsheet but cannot actually be implemented.
 
+## 2.14 — Capacity reservations and the cost of flexibility
+
+A resource allocation made before demand is known can restrict the choices available after demand becomes known. Consider a community workshop that must reserve machine time a week in advance. A reservation is not the same as actual production: it purchases the right to use capacity if orders arrive. The workshop must compare the cost of unused reservations with the cost of turning away orders. This distinction is important because a plan based only on average demand may be infeasible in individual states of the world.
+
+Suppose demand is either 40 or 80 machine hours, with equal probability. Reserved capacity costs $6 per hour whether used or not, and emergency capacity costs $16 per hour actually purchased. Assume emergency capacity is always available and unused reservations have no resale value. Reserving 40 hours costs $240 in either state, with an additional $640 in the high-demand state. Expected total cost is therefore $560. Reserving 80 hours costs $480 in either state. The larger reservation saves $80 in expected cost even though half the time 40 hours are unused.
+
+For any reservation between 40 and 80 hours, an extra reserved hour costs $6 with certainty and avoids $16 of emergency expenditure with probability one-half. Its expected avoided cost is $8, so increasing the reservation reduces expected cost by $2 per hour. Beyond 80 hours, extra capacity has no benefit under the stated assumptions. If the probability of high demand were only one-quarter, the expected avoided cost would be $4, and the smaller reservation would be preferred. The threshold probability is 6 divided by 16, or 37.5 percent.
+
+The result illustrates why observed idle capacity need not indicate waste. Capacity can be valuable because it protects future feasible choices. However, the conclusion depends on the availability and price of emergency capacity, the probability distribution of demand, and the ability to revise reservations. A workshop that can cancel reservations without charge faces a different feasible set. An analyst should distinguish commitments that must be made now from decisions that can be postponed until information arrives.
+
 ## Chapter summary
 
 Feasible sets describe resource limits; objectives rank feasible choices. Relative prices and transformation rates quantify tradeoffs, while shadow values describe local changes in optimized outcomes. Indivisibility and uncertainty can make continuous or average-resource solutions infeasible.
@@ -934,6 +944,16 @@ Suppose workshop A sacrifices two repair jobs for every training kit it produces
 The combined gain from ten kits is thirty repair job equivalents before dispatch costs and twenty-four afterward. The agreed exchange rate determines how that gain is divided; it does not change the combined gain for a fixed shipment. At four kits the combined gain is still positive, but the proposed division leaves A worse off. A different exchange rate or a shared contribution toward dispatch could make both parties better off. This distinction between aggregate gains and individual participation constraints is essential when designing voluntary exchange arrangements.
 
 Fixed costs can explain why small producers pool shipments, use intermediaries or establish recurring delivery schedules. Pooling is not automatically efficient: coordination requires time, and waiting for a larger shipment can delay consumption. An analyst should compare the avoided dispatch expenses with the cost of delay, storage and coordination. The underlying comparative advantage remains relevant, but it is not sufficient on its own to establish whether a particular transaction is feasible or beneficial.
+
+## 3.15 — Joint production and the limits of a single opportunity-cost ratio
+
+The familiar two-good model assumes that producers can shift resources between outputs. Some production processes instead generate multiple outputs together. A sawmill produces lumber and sawdust from the same logs; a dairy processor may produce cream and skim milk from the same input. In these settings, the opportunity cost of an output depends on the available production methods and on whether the accompanying output has economic value. Dividing total input costs by the quantity of just one output can give a misleading comparison.
+
+Consider two hypothetical processing methods, each requiring one hour of labor. Method A yields four units of a primary product and two units of a byproduct. Method B yields three units of the primary product and five units of the byproduct. Moving one hour from A to B sacrifices one unit of the primary product but gains three units of the byproduct. If both products can be sold at fixed prices of $10 and $2 respectively, A generates $44 per hour and B generates $40. If the byproduct price rises to $4, A generates $48 and B generates $50. The preferred method changes even though physical productivity has not changed.
+
+The switching price for the byproduct is one-third of the primary product price: the three additional byproduct units must compensate for the lost primary unit. At a primary price of $10, the threshold is approximately $3.33. This calculation assumes identical input costs and no limits on sales. If the market can absorb only a small quantity of byproduct, its marginal value may decline as production expands. Disposal costs could even make its marginal value negative.
+
+Joint production complicates specialization because the relevant tradeoff concerns a bundle of outputs rather than a single isolated good. When comparing producers, specify which production methods are feasible and which outputs are valued at the margin. A producer may have an advantage in supplying a particular combination of goods without having an advantage in every individual good. This is not a contradiction of comparative advantage; it is a reminder that opportunity costs must be derived from the actual feasible alternatives.
 
 ## Chapter summary
 
