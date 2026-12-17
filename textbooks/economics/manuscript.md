@@ -4842,6 +4842,18 @@ Liquidity reserves and contingent financing can thus act as complements to produ
 The timing of uncertain expenses matters for households as well. A household with stable annual income may still face difficulties if an urgent expense occurs before its next paycheck. Annual income statistics alone cannot reveal the household's ability to absorb a short-term shock. Researchers and policymakers should distinguish measures of income, wealth, liquid assets and access to affordable credit when studying economic vulnerability.
 
 
+## 15.15 — Model risk and decisions at a probability threshold
+
+A decision based on expected cost may be sensitive to the probability estimate used in the calculation. Rather than treating a forecast as a known physical constant, an analyst can identify the probability at which the preferred action changes. This separates the economic consequences of a decision from the statistical evidence needed to support it.
+
+Consider a warehouse deciding whether to install a backup refrigeration system. Its annualized resource cost is $9,000. A refrigeration failure would destroy inventory worth $150,000 in net economic value. Assume the backup eliminates that loss, has no other benefits and that the decision maker is risk neutral. If p denotes the annual probability of failure, the expected avoided loss is $150,000 times p. The break-even probability is 9,000 divided by 150,000, or 6 percent. At a probability of 4 percent the expected net benefit is negative $3,000; at 8 percent it is positive $3,000.
+
+Suppose the engineering team estimates the probability to lie between 4 and 8 percent, without assigning probabilities to values inside that interval. The interval alone does not justify using its midpoint as an expected probability. It establishes that the decision is sensitive to unresolved uncertainty. A manager might seek evidence about equipment of the same age and operating conditions, or negotiate a less expensive backup arrangement. If the annualized cost falls to $6,000, the break-even probability falls to 4 percent, making installation weakly preferable throughout the stated interval.
+
+The distinction matters when evaluating a forecast: a more precise estimate is valuable only insofar as it improves the decision. A study that narrows the probability interval to 7–8 percent could resolve the original choice, whereas one that narrows it to 5–7 percent would leave the threshold inside the interval. Neither result by itself measures the monetary value of the study. That calculation requires a model of possible study outcomes and the actions taken in response.
+
+Finally, the risk-neutral comparison does not capture all relevant consequences. A warehouse with limited cash reserves may be unable to survive a large loss even when the expected cost of remaining uninsured is lower. The probability threshold is therefore a transparent benchmark, not a universal prescription. Analysts should report the assumptions that determine the threshold and distinguish uncertainty about the probability from uncertainty about the size of the loss.
+
 ## Chapter 15 — References and further study
 
 Greenlaw, S. A., Shapiro, D., & MacDonald, D. (2022). *Principles of Economics 3e*. OpenStax. [Information, Risk, and Insurance](https://openstax.org/books/principles-economics-3e/pages/16-introduction-to-information-risk-and-insurance). External further reading; no source text or illustrations reproduced. Link checked December 12, 2026.
@@ -5099,6 +5111,20 @@ Consider a hypothetical industrial district where a proposed regulation prevents
 Analysts should report physical outcomes alongside monetary valuations. A reduction in hospital admissions, for example, provides information that is not captured by a single aggregate dollar estimate. Valuation methods based on willingness to pay can also reflect differences in ability to pay. Reporting outcomes by neighborhood and income group makes these limitations visible. Distributional weights can be used in a supplementary analysis, but their ethical assumptions must be stated explicitly rather than concealed inside a supposedly neutral calculation. The policy comparison should include feasible alternatives and explain whether the same environmental improvement could be achieved with fewer resources or less concentrated hardship.
 
 
+
+## 16.14 — Spatially differentiated pollution and exposure
+
+A ton of emissions does not necessarily impose the same damage wherever it is released. For pollutants whose concentrations vary across locations, the relationship between emissions and exposure depends on atmospheric transport, population density and the vulnerability of exposed people. A policy that minimizes the cost of reducing total emissions may therefore differ from one that maximizes net social benefits.
+
+Consider two facilities that emit the same local air pollutant. In a deliberately simplified model, reducing emissions at facility A avoids $90 in marginal damage per ton, while reducing emissions at facility B avoids $30 per ton. Their marginal abatement costs, in dollars per ton, are 10 plus twice the number of tons reduced at A, and 10 plus the number of tons reduced at B. Assume constant marginal damages, independent effects, continuous quantities and sufficient baseline emissions at both facilities.
+
+With no binding aggregate reduction target, the efficient interior reductions equate each facility's marginal abatement cost to its own marginal avoided damage. Facility A reduces 40 tons and facility B reduces 20 tons. Total avoided damage is $4,200. Integrating the marginal cost schedules gives costs of $2,000 at A and $400 at B, leaving net benefits of $1,800.
+
+Now suppose a uniform emissions price is selected to achieve the same total reduction of 60 tons. Equal marginal abatement costs imply that B reduces twice as much as A. Facility A therefore reduces 20 tons and B reduces 40 tons, at a common marginal cost of $50 per ton. Total abatement cost falls to $1,800, but avoided damage also falls to $3,000. Net benefits are only $1,200. The uniform price minimizes abatement cost for the specified tonnage target, yet produces $600 less net benefit than the differentiated allocation.
+
+This example distinguishes cost effectiveness from allocative efficiency. Cost effectiveness takes an environmental target as given; allocative efficiency evaluates both the benefits and costs of the resulting environmental changes. When a pollutant is uniformly mixed and each additional ton has the same marginal damage, uniform pricing has a stronger efficiency rationale. For local pollutants, differentiated charges, location-specific standards or restrictions on permit trading may improve outcomes, although they introduce additional information and enforcement requirements.
+
+The hypothetical damage estimates should not be mistaken for measured health impacts. Empirical evaluation requires evidence linking emissions to concentrations, concentrations to exposure, and exposure to outcomes. Analysts should also report who receives the benefits, because aggregate monetary estimates can obscure unequal exposure and differences in the ability to avoid pollution.
 
 ## Chapter 16 — References and further study
 
