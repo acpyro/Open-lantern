@@ -5531,3 +5531,93 @@ A shared educational facility costs $300,000 initially and produces $80,000 in a
 
    **Solution:** $40,000; 1.5, conditional on reliable benefit estimates.
 
+
+
+# Chapter 18 — Taxes, subsidies and economic incidence
+
+Draft — expansion required; independent review pending.
+
+## 18.1 — The wedge between buyer and seller prices
+
+A tax on exchange changes the relationship between the amount a buyer pays and the amount a seller retains. The legal obligation to remit the tax does not establish its ultimate economic burden. In a competitive market with flexible prices, buyers and sellers adjust their plans until the quantity demanded at the buyer price equals the quantity supplied at the seller price. The difference between these two prices is the tax wedge. This distinction matters because a policy described as a tax on businesses may reduce household purchasing power, while a tax collected from consumers may reduce the revenue received by producers.
+
+Consider a fictional market for replacement filters. Demand is Qd = 180 − 3Pb and supply is Qs = 20 + 5Ps, where quantities are filters per week and prices are dollars per filter. Without a tax, both prices equal 20 and quantity equals 120. A specific tax of eight dollars per filter requires Pb = Ps + 8. Substituting into demand gives 156 − 3Ps = 20 + 5Ps, so the seller price is 17, the buyer price is 25 and quantity is 105. Buyers pay five dollars more and sellers receive three dollars less than before. The government collects 840 dollars each week. These calculations assume that every transaction is taxable and that compliance is complete.
+
+The buyer share of the price wedge is five eighths, or 62.5 percent. This does not mean that buyers bear exactly that fraction of every welfare consequence. Some buyers leave the market entirely, and some sellers cease production. The price changes measure incidence on continuing transactions, while changes in consumer and producer surplus also capture the lost opportunities of marginal participants. The distinction becomes important when a tax is large enough to cause substantial changes in quantity.
+
+In the linear model, the loss of mutually beneficial transactions is fifteen filters. The deadweight loss is half the product of the tax wedge and the quantity reduction, or 60 dollars per week. Tax revenue is not itself deadweight loss: it is a transfer from private participants to the public budget. Whether the public use of that revenue creates additional benefits is a separate question. If the original market generates external harm, the reduction in transactions may instead improve social welfare; the triangle alone cannot settle the policy question.
+
+## 18.2 — Subsidies and the fiscal cost of marginal incentives
+
+A per-unit subsidy reverses the direction of the tax wedge. Sellers receive more than buyers pay, with the difference financed by a third party, usually government. A subsidy may encourage activities with benefits beyond the immediate purchaser, but it may also finance purchases that would have occurred without assistance. Evaluating the policy requires separating its effect on marginal decisions from transfers to existing participants.
+
+Using the same filter market, introduce a subsidy of eight dollars per unit instead of a tax. The seller price equals the buyer price plus eight. Equating demand and supply yields 180 − 3Pb = 60 + 5Pb, so the buyer price is 15, the seller price is 23 and quantity is 135. Public expenditure is 1,080 dollars per week. The subsidy increases sales by fifteen units, meaning the expenditure per additional unit is 72 dollars, even though the statutory subsidy is only eight dollars per unit. The two numbers answer different questions. The statutory rate describes the incentive at the margin; expenditure per additional unit describes the fiscal cost relative to the estimated change in behavior.
+
+Suppose the filters create an external benefit of eight dollars per unit through reduced pollution. If that benefit is constant and the original competitive curves reflect all private benefits and costs, the subsidy aligns private incentives with social marginal benefits. In this special case the additional fifteen units create a net social gain of 60 dollars relative to the unsubsidized equilibrium, before administrative costs and the cost of raising public funds. Without the external benefit, the same expansion would generate a deadweight loss of 60 dollars. A subsidy is therefore not inherently efficient or inefficient; the appropriate benchmark depends on the market failure and the available policy alternatives.
+
+A targeted subsidy can reduce spending on participants who would have purchased anyway, but targeting requires information. Eligibility rules may exclude people whose behavior would respond strongly or impose application costs that discourage participation. Analysts should compare realistic alternatives rather than comparing an imperfect universal subsidy with an imaginary targeting system that operates without cost or error.
+
+## Chapter 18 — Practice questions and solutions
+
+1. Calculate the tax revenue in the filter example.
+
+   **Solution:** 8 × 105 = 840 dollars per week.
+
+2. What fraction of the tax wedge is reflected in the buyer price?
+
+   **Solution:** 5/8 = 62.5 percent.
+
+3. Calculate the subsidy expenditure per additional filter.
+
+   **Solution:** 1,080/15 = 72 dollars.
+
+4. Why is tax revenue not automatically deadweight loss?
+
+   **Solution:** It is a transfer; deadweight loss measures lost net gains from exchange.
+
+
+# Chapter 19 — Regulation and competition policy
+
+Draft — expansion required; independent review pending.
+
+## 19.1 — Diagnosing the problem before choosing a rule
+
+Regulation changes the constraints under which households and firms make decisions. Competition policy addresses conduct and market structures that may weaken competitive pressure. Neither field begins with the assumption that every large firm is harmful or that every market outcome is desirable. The analytical starting point is to identify a mechanism that produces a gap between private incentives and a defensible social objective.
+
+A safety standard may address information that consumers cannot reliably obtain before purchase. An emissions limit may address harm imposed on people who are not parties to a transaction. A rule against collusive price fixing may protect the competitive process itself. These mechanisms are distinct. A disclosure requirement might improve a market with hidden product quality but do little to resolve an agreement among sellers to restrict output. Conversely, breaking up a supplier would not necessarily make a technically complex product easier for customers to evaluate.
+
+A useful policy comparison includes the baseline without intervention, the proposed rule, plausible alternatives and the costs of implementation. Compliance requires resources, and enforcement agencies face information constraints. A rule that is inexpensive for a large incumbent may be costly for a small entrant because the latter spreads fixed compliance expenses across fewer sales. This possibility does not establish that the rule is unjustified, but it identifies an effect that should be included in the analysis.
+
+Consider a fictional equipment certification requirement costing each supplier 12,000 dollars annually. A supplier selling 1,000 units incurs an average certification cost of 12 dollars per unit; one selling 10,000 units incurs 1.20 dollars per unit. If the certification prevents serious defects, the benefits may justify these costs. However, a shared testing facility or a certification fee proportional to the number of product variants might achieve similar safety outcomes with a smaller barrier to entry. The correct comparison depends on whether those alternatives preserve testing quality and enforcement reliability.
+
+Regulatory evaluation should distinguish resource costs from transfers. A fee paid to an agency is not necessarily a net social cost equal to its face value, because the agency receives the money. The labor and equipment used to administer the program are resource costs. Time spent preparing documentation is also a resource cost, even if no invoice is issued. Avoiding double counting is essential when adding these effects.
+
+## 19.2 — Market concentration and its limitations
+
+Market concentration summarizes how sales or other measures of economic activity are distributed across firms. One commonly used statistic is the Herfindahl–Hirschman Index, or HHI, calculated by summing squared market shares. When shares are expressed as percentages, the index ranges up to 10,000 for a single supplier. Squaring gives greater weight to larger firms. The statistic is a screening tool, not a complete diagnosis of market power.
+
+Suppose four suppliers have shares of 40, 30, 20 and 10 percent. Their HHI is 1,600 + 900 + 400 + 100 = 3,000. If the two smallest suppliers merge and all shares remain unchanged immediately afterward, the new shares are 40, 30 and 30 percent. The index becomes 3,400, an increase of 400. In general, merging firms with percentage shares a and b increases the index by 2ab if other shares remain unchanged. This identity follows from expanding the square of their combined share.
+
+The calculation depends critically on the market definition. A supplier might account for a large share of sales in one town but face strong competition from delivery services located elsewhere. Products that look similar may not be close substitutes for buyers with specialized requirements. Conversely, products that look different may compete strongly because they satisfy the same underlying need. Analysts must investigate substitution patterns, transport costs, switching costs and the time required for new suppliers to enter.
+
+Concentration is not identical to market power. A firm may have a large share because it offers a superior product or has lower costs. A concentrated market may still face credible entry, while a market with many sellers may exhibit coordinated conduct or substantial switching barriers. Evidence about prices, margins, quality, innovation and entry conditions can complement the concentration statistic. Each measure has limitations: a high margin might reflect recovery of fixed research costs rather than a simple restriction of output.
+
+Merger analysis is forward looking. The relevant comparison is between likely outcomes with and without the transaction, not merely between historical and current market shares. A merger may reduce costs, but the extent to which those savings benefit consumers depends on competitive conditions. It may also remove a particularly close competitor even when the merging firms have modest shares. A defensible analysis states the assumptions behind its predictions and distinguishes demonstrated facts from uncertain forecasts.
+
+## Chapter 19 — Practice questions and solutions
+
+1. Calculate average certification cost at 2,000 units.
+
+   **Solution:** 12,000/2,000 = 6 dollars per unit.
+
+2. Calculate HHI for four equal firms.
+
+   **Solution:** 4 × 25² = 2,500.
+
+3. What is the HHI increase when firms with 20 and 10 percent shares merge?
+
+   **Solution:** 2 × 20 × 10 = 400.
+
+4. Why does concentration alone not establish market power?
+
+   **Solution:** Substitution, entry, costs and conduct also affect competitive pressure.
