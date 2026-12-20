@@ -5557,6 +5557,16 @@ Suppose the filters create an external benefit of eight dollars per unit through
 
 A targeted subsidy can reduce spending on participants who would have purchased anyway, but targeting requires information. Eligibility rules may exclude people whose behavior would respond strongly or impose application costs that discourage participation. Analysts should compare realistic alternatives rather than comparing an imperfect universal subsidy with an imaginary targeting system that operates without cost or error.
 
+## 18.3 — Tax administration, timing and investment
+
+The burden of a tax includes more than the statutory payment. A business that must employ an accountant to comply with a complicated reporting requirement uses labor that could otherwise produce goods or services. The government likewise uses resources to process returns and resolve disputes. These costs are distinct from the transfer of purchasing power represented by the tax itself. A reform that preserves revenue while reducing unnecessary reporting can therefore improve welfare even if no statutory rate changes. However, eliminating reporting that helps detect errors can undermine revenue collection, so the relevant comparison includes enforcement outcomes.
+
+Consider 5,000 firms spending twelve hours each year on compliance at an opportunity cost of $35 per hour. Private compliance costs total $2,100,000. If public administration costs $600,000, combined costs are $2,700,000. A reform reducing private compliance to five hours and public administration to $450,000 lowers combined costs to $1,325,000. Annual resource savings are $1,375,000. These figures are hypothetical; an empirical study would need to distinguish time actually freed for other uses from reported time savings and avoid double counting payments to accountants and the labor those payments purchase.
+
+Timing matters as well. Suppose equipment costing $100,000 qualifies for five equal annual deductions of $20,000. At a constant tax rate of 25 percent, each deduction saves $5,000, assuming the firm has sufficient taxable income. With an eight percent discount rate and deductions at year end, the present value of those savings is $19963.55. Immediate expensing at acquisition instead saves $25,000 at time zero. The nominal deductions are identical, but the earlier savings reduce the present value of the investment cost. A loss-making firm may not obtain the same advantage if deductions must be carried forward.
+
+A policy evaluation must distinguish additional investment from investment that would have happened anyway. If a $2,000 credit is paid on 1,000 purchases and only 200 purchases are caused by the credit, the fiscal cost per additional purchase is $10,000. This is not the social cost per purchase: the credit is a transfer, while equipment production uses resources and may generate productivity or environmental benefits. A credible counterfactual is essential because changes in energy prices, technology and demand may also affect purchases. The appropriate benchmark is the outcome without the policy, not simply last year's observed purchases.
+
 ## Chapter 18 — Practice questions and solutions
 
 1. Calculate the tax revenue in the filter example.
@@ -5575,6 +5585,29 @@ A targeted subsidy can reduce spending on participants who would have purchased 
 
    **Solution:** It is a transfer; deadweight loss measures lost net gains from exchange.
 
+5. Calculate original private compliance cost.
+
+   **Solution:** 5,000 × 12 × 35 = $2,100,000.
+
+6. Calculate annual resource savings.
+
+   **Solution:** $2,700,000 − $1,325,000 = $1,375,000.
+
+7. Why is a tax payment distinct from compliance cost?
+
+   **Solution:** The payment transfers purchasing power; compliance uses real resources.
+
+8. Calculate annual depreciation tax savings.
+
+   **Solution:** $20,000 × 0.25 = $5,000.
+
+9. Why does immediate expensing have greater present value?
+
+   **Solution:** It brings tax savings forward in time.
+
+10. Calculate fiscal cost per additional purchase.
+
+   **Solution:** $2,000 × 1,000 / 200 = $10,000.
 
 # Chapter 19 — Regulation and competition policy
 
@@ -5604,6 +5637,18 @@ Concentration is not identical to market power. A firm may have a large share be
 
 Merger analysis is forward looking. The relevant comparison is between likely outcomes with and without the transaction, not merely between historical and current market shares. A merger may reduce costs, but the extent to which those savings benefit consumers depends on competitive conditions. It may also remove a particularly close competitor even when the merging firms have modest shares. A defensible analysis states the assumptions behind its predictions and distinguishes demonstrated facts from uncertain forecasts.
 
+## 19.3 — Switching costs and retrospective evaluation
+
+A market with several suppliers may still exhibit weak competition when customers cannot readily change providers. Switching costs include learning a new interface, transferring records, replacing incompatible equipment and arranging new contracts. Some costs are unavoidable consequences of specialized products; others can be reduced through technical standards or clearer contractual terms. The presence of a switching cost alone does not establish anticompetitive conduct. A policy analysis should identify its origin, its effect on customer mobility and the cost of reducing it.
+
+Consider a business paying $120 monthly for software. An equivalent competitor charges $90, but migration and training cost $240. Ignoring discounting, the $30 monthly saving recovers the initial cost after eight months. After twelve months the net saving is $120. If an interoperability standard reduces migration costs to $60, the break-even period falls to two months and twelve-month net savings rise to $300. These calculations assume equivalent service quality and constant prices. If the new supplier is less reliable or the business expects to close in six months, the original switch may not be worthwhile.
+
+Regulation should also be evaluated after implementation. Suppose annual injuries per 10,000 products fall from 24 to 15 in a regulated region and from 20 to 17 in a comparison region. The difference-in-differences estimate is (15 − 24) − (17 − 20) = −6 injuries per 10,000 products. At annual sales of 500,000 products, this corresponds to 300 prevented injuries under the identifying assumptions. If each avoided injury is valued at $4,000 and annual compliance consumes $800,000 in resources, the simplified annual net social benefit is $400,000.
+
+The key identifying assumption is that, absent regulation, injury rates in the two regions would have followed parallel trends. The two observations cannot establish this assumption. Researchers should inspect earlier trends, product composition, changes in reporting and simultaneous policies. A comparison region may also be affected indirectly if manufacturers adopt the new standard nationally. Such spillovers can invalidate the comparison. A credible evaluation reports uncertainty and tests alternative explanations rather than treating a numerical estimate as conclusive proof.
+
+Retrospective analysis can reveal whether a regulation achieves its intended purpose or merely changes measured outcomes. A reduction in reported injuries might reflect safer products, but it could also reflect a change in reporting incentives. Administrative records, independent surveys and inspection evidence can help distinguish these mechanisms. When the evidence is inconclusive, a regulator may retain a rule provisionally, revise its implementation or collect additional information. The decision should account for the costs of delay as well as the risks of premature action.
+
 ## Chapter 19 — Practice questions and solutions
 
 1. Calculate average certification cost at 2,000 units.
@@ -5621,3 +5666,28 @@ Merger analysis is forward looking. The relevant comparison is between likely ou
 4. Why does concentration alone not establish market power?
 
    **Solution:** Substitution, entry, costs and conduct also affect competitive pressure.
+
+5. Calculate the original switching break-even period.
+
+   **Solution:** $240 / $30 = 8 months.
+
+6. Calculate net savings after twelve months with reduced migration costs.
+
+   **Solution:** 12 × $30 − $60 = $300.
+
+7. Does a switching cost establish unlawful conduct?
+
+   **Solution:** No; its origin and competitive effects require evidence.
+
+8. Calculate the difference-in-differences estimate.
+
+   **Solution:** −9 − (−3) = −6 injuries per 10,000.
+
+9. Calculate estimated annual injuries prevented.
+
+   **Solution:** 500,000 / 10,000 × 6 = 300.
+
+10. Calculate simplified annual net social benefit.
+
+   **Solution:** 300 × $4,000 − $800,000 = $400,000.
+
