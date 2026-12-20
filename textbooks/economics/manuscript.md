@@ -5567,6 +5567,40 @@ Timing matters as well. Suppose equipment costing $100,000 qualifies for five eq
 
 A policy evaluation must distinguish additional investment from investment that would have happened anyway. If a $2,000 credit is paid on 1,000 purchases and only 200 purchases are caused by the credit, the fiscal cost per additional purchase is $10,000. This is not the social cost per purchase: the credit is a transfer, while equipment production uses resources and may generate productivity or environmental benefits. A credible counterfactual is essential because changes in energy prices, technology and demand may also affect purchases. The appropriate benchmark is the outcome without the policy, not simply last year's observed purchases.
 
+## 18.4 — Progressive taxation and benefit withdrawal
+
+A progressive income tax applies higher marginal rates to successive portions of taxable income. It does not normally apply the highest applicable rate to every dollar earned. Distinguishing marginal from average rates is essential for interpreting both household budgets and incentives. The average rate measures the fraction of income transferred to government; the marginal rate measures the tax on an additional dollar. Neither alone describes the distribution of public services financed by taxation.
+
+Consider a hypothetical schedule with zero tax on the first $15,000, ten percent on the next $25,000, twenty percent on the next $40,000 and thirty percent above $80,000. At $60,000 of taxable income, liability is $2,500 plus $4,000, or $6,500. The average rate is 10.83 percent and the marginal rate is twenty percent. Earning an additional $1,000 within the same bracket raises liability by $200 rather than causing all previous earnings to be taxed at twenty percent.
+
+Means-tested assistance changes the calculation. If a household loses thirty cents of benefits for each additional dollar earned and pays ten cents in additional tax, its disposable income rises by sixty cents. Its effective marginal tax rate is forty percent. This measure includes benefit withdrawal even though the lost assistance is not recorded as a tax payment. Multiple overlapping programs may create a much larger combined withdrawal rate than any individual program suggests.
+
+An abrupt eligibility threshold can produce a benefit cliff. Suppose a household receives $4,800 annually until earnings exceed $30,000. A raise from $30,000 to $31,000, subject to a ten percent marginal tax, increases after-tax earnings by $900 but eliminates $4,800 of assistance. Disposable resources decline by $3,900. If instead assistance declines by twenty cents per additional dollar above the threshold, the raise increases disposable resources by $700. This alternative extends eligibility further up the income distribution and may increase fiscal expenditure. The comparison requires information about participation, household composition and the value recipients attach to noncash benefits.
+
+The behavioral response cannot be inferred from the withdrawal rate alone. Some workers cannot vary their hours, while others value future promotion opportunities more than current earnings. A household may accept a short-term decline in disposable resources to acquire experience or obtain more stable employment. Researchers therefore distinguish the intensive margin, changes in hours among employed people, from the extensive margin, decisions about whether to enter employment. Policies with identical effective marginal rates can affect these margins differently if they change the resources available to people who do not work.
+
+An applied evaluation would calculate disposable resources at several earnings levels for representative household types, including childcare and transport costs when relevant. It would then compare predicted incentives with observed employment changes and distinguish changes in eligibility from changes in take-up. A program that looks generous on paper may reach few eligible households if application procedures are costly or confusing.
+
+## 18.5 — Capitalization and the timing of tax burdens
+
+A recurring tax on an asset may reduce the price buyers are willing to pay for it. This process is called capitalization. Consider a property generating $24,000 in annual net rent before property taxation. Under the simplifying assumptions of constant perpetual income and a six percent discount rate, its value is $400,000. An unexpected permanent annual tax of $3,000 reduces net income to $21,000 and modeled value to $350,000. The owner at the time of the announcement experiences a capital loss of $50,000. A subsequent purchaser pays less for the property and, under these assumptions, earns the same percentage return on the lower purchase price.
+
+The legal obligation to pay the tax therefore differs from the timing of its economic burden. If the tax was anticipated before the original purchase, some capitalization may already have occurred. If it is temporary, its present value is smaller than the value of a perpetual tax. If the discount rate changes simultaneously, the observed price movement cannot be attributed entirely to taxation. These qualifications are important when using property transactions to estimate the effect of a policy.
+
+Property taxes can also finance services that increase the desirability of a location. Suppose the same $3,000 tax finances improvements that raise annual net rental income by $1,800. The modeled property value becomes $380,000, and the capital loss is only $20,000. Public benefits and tax liabilities should be assessed jointly, without assuming that every dollar spent on services creates an equal dollar of rental income.
+
+A useful empirical design compares changes in transaction prices across otherwise similar properties exposed to different tax changes. The analyst must consider whether households anticipate reforms, whether local services change at the same time, and whether the properties sold before and after the reform differ in quality. A simple comparison of average prices may confuse changes in the composition of sales with changes in the value of individual assets.
+
+## 18.6 — Nominal and real investment returns
+
+Inflation complicates taxation of investment income because an increase in monetary wealth does not necessarily represent an equivalent increase in purchasing power. Consider $20,000 invested for one year at seven percent nominal interest, with a twenty-five percent tax on interest and four percent inflation. Nominal interest is $1,400 and tax is $350. Final nominal wealth is $21,050. Dividing by 1.04 gives real wealth of $20,240.38, an increase of approximately 1.202 percent.
+
+A hypothetical inflation-adjusted tax base could deduct the $800 needed to preserve the purchasing power of the original principal. Taxable interest would then be $600 and liability $150. Final nominal wealth would be $21,250 and real wealth $20,432.69. The two systems have identical statutory tax rates but different definitions of taxable income. This illustrates why a comparison of statutory rates is insufficient for understanding investment incentives.
+
+Indexing raises practical questions. A broad consumer price index may not reflect the particular goods an investor intends to purchase. A system must specify how negative real returns are treated and whether losses can offset other income. It must also coordinate the treatment of borrowers and lenders, since nominal interest received by one party may be paid by another. Partial indexing can create new differences in tax treatment across assets and financing methods.
+
+The example assumes fixed nominal interest and inflation, no default risk, and immediate payment of tax. In actual markets, nominal interest rates may respond to expected inflation. Unexpected inflation can redistribute wealth between borrowers and lenders even before taxes are considered. An empirical analysis must separate these channels rather than attributing all changes in real returns to the tax system.
+
 ## Chapter 18 — Practice questions and solutions
 
 1. Calculate the tax revenue in the filter example.
@@ -5609,6 +5643,66 @@ A policy evaluation must distinguish additional investment from investment that 
 
    **Solution:** $2,000 × 1,000 / 200 = $10,000.
 
+11. Calculate tax liability at $60,000.
+
+   **Solution:** $2,500 + $4,000 = $6,500.
+
+12. Calculate the average tax rate.
+
+   **Solution:** $6,500 / $60,000 = 10.83 percent.
+
+13. Calculate the effective marginal rate with ten percent tax and thirty percent withdrawal.
+
+   **Solution:** Forty percent.
+
+14. Calculate the disposable income change at the benefit cliff.
+
+   **Solution:** $900 − $4,800 = −$3,900.
+
+15. Calculate the gain with gradual withdrawal.
+
+   **Solution:** $1,000 − $100 − $200 = $700.
+
+16. Calculate the original property value.
+
+   **Solution:** $24,000 / 0.06 = $400,000.
+
+17. Calculate the capitalized loss from the permanent tax.
+
+   **Solution:** $3,000 / 0.06 = $50,000.
+
+18. Calculate property value including the public benefit.
+
+   **Solution:** ($24,000 + $1,800 − $3,000) / 0.06 = $380,000.
+
+19. Calculate nominal interest tax.
+
+   **Solution:** $20,000 × 0.07 × 0.25 = $350.
+
+20. Calculate real final wealth under nominal taxation.
+
+   **Solution:** $21,050 / 1.04 = $20,240.38.
+
+21. Calculate inflation-adjusted taxable interest.
+
+   **Solution:** $1,400 − $800 = $600.
+
+22. Explain the extensive margin.
+
+   **Solution:** The decision whether to participate in employment.
+
+23. Why might a benefit taper cost more?
+
+   **Solution:** It can extend eligibility to higher earnings.
+
+24. Why does anticipation matter for capitalization?
+
+   **Solution:** Expected future taxes may already be reflected in purchase prices.
+
+25. Why is statutory tax rate alone insufficient?
+
+   **Solution:** Tax base, timing and benefit interactions also affect incentives.
+
 # Chapter 19 — Regulation and competition policy
 
 Draft — expansion required; independent review pending.
@@ -5648,6 +5742,40 @@ Regulation should also be evaluated after implementation. Suppose annual injurie
 The key identifying assumption is that, absent regulation, injury rates in the two regions would have followed parallel trends. The two observations cannot establish this assumption. Researchers should inspect earlier trends, product composition, changes in reporting and simultaneous policies. A comparison region may also be affected indirectly if manufacturers adopt the new standard nationally. Such spillovers can invalidate the comparison. A credible evaluation reports uncertainty and tests alternative explanations rather than treating a numerical estimate as conclusive proof.
 
 Retrospective analysis can reveal whether a regulation achieves its intended purpose or merely changes measured outcomes. A reduction in reported injuries might reflect safer products, but it could also reflect a change in reporting incentives. Administrative records, independent surveys and inspection evidence can help distinguish these mechanisms. When the evidence is inconclusive, a regulator may retain a rule provisionally, revise its implementation or collect additional information. The decision should account for the costs of delay as well as the risks of premature action.
+
+## 19.4 — Natural monopoly and infrastructure pricing
+
+A natural monopoly exists over a relevant output range when one supplier can serve demand at lower total cost than multiple suppliers. Infrastructure networks may exhibit this characteristic because duplicating pipes, cables or other fixed facilities consumes resources. The concept concerns the cost of supplying the market, not merely the observed number of firms. Technological change can alter the relevant cost structure and make previously uneconomic competition feasible.
+
+Consider a hypothetical utility with monthly total cost equal to $50,000 plus $2 per service unit. Marginal cost is $2 and average cost is $2 plus $50,000 divided by output. At 10,000 units, average cost is $7; at 20,000 units it is $4.50. Marginal-cost pricing at 10,000 units produces revenue of $20,000 against total cost of $70,000. The resulting deficit is $50,000. Efficient usage pricing and financial sustainability therefore need not coincide.
+
+A two-part tariff can recover fixed costs through an access charge while setting the usage price equal to marginal cost. With 1,000 participating households, a $50 monthly access charge covers the fixed cost. However, participation is not necessarily fixed. A household that values access at less than $50 plus its usage expenditure may disconnect. If participation declines, the remaining households must pay a higher access charge or the utility must obtain revenue elsewhere. A tariff that is efficient conditional on participation may be inefficient when participation itself responds to price.
+
+An alternative is average-cost pricing, which recovers total cost through a uniform usage price. Its disadvantage is that customers face a price above marginal cost and may forgo consumption whose benefit exceeds the resource cost of supplying it. Public subsidies can finance the fixed cost, but raising public funds may itself create distortions. A regulator should compare these alternatives using demand responsiveness, household affordability, service quality and the opportunity cost of public funds.
+
+Price-cap regulation provides another approach to controlling monopoly pricing. An illustrative annual cap equals the previous price multiplied by one plus inflation minus a productivity adjustment. With an initial price of $100, four percent inflation and a two percent productivity adjustment, the new cap is $102. A supplier that reduces costs faster than anticipated may retain the gains during the regulatory period. This can encourage efficiency, but it can also encourage reductions in maintenance or service quality if those outcomes are not monitored. Quality standards and periodic review are therefore complements to the pricing rule rather than incidental administrative details.
+
+A practical evaluation would separate the cost of the network from the cost of services supplied over it. Competition may be feasible in retail services even when duplicating the underlying network is inefficient. Shared access arrangements require rules about capacity allocation, maintenance responsibilities and access prices. Setting access prices too high can deter entry; setting them too low can weaken incentives to maintain or expand infrastructure. The appropriate arrangement depends on the technical and economic characteristics of the network.
+
+## 19.5 — Merger efficiencies and welfare benchmarks
+
+A merger can reduce production costs while weakening competitive pressure. Evaluating the transaction requires examining both mechanisms and specifying the welfare benchmark. Consider inverse demand P = 100 − Q and an initial competitive market with constant marginal cost of $40. Competitive output is sixty units and price is $40. Consumer surplus is half of sixty times sixty, or $1,800. Producer surplus is zero in this simplified constant-cost model without fixed costs.
+
+Suppose a merger creates a monopoly and reduces marginal cost to $20. Marginal revenue is 100 − 2Q. Equating marginal revenue and marginal cost yields output of forty units and price of $60. Consumer surplus is $800 and producer surplus is $1,600. Total surplus rises from $1,800 to $2,400 even though consumers lose $1,000. A total-surplus criterion and a consumer-welfare criterion can therefore yield different assessments of the same hypothetical transaction.
+
+The relevant counterfactual may not be the unchanged market. If the same cost reduction could be achieved while preserving competition, price would be $20, output eighty units and total surplus $3,200. Comparing the merger with this alternative changes the interpretation of the efficiency claim. Analysts should examine whether the savings are specific to the merger, whether they are achievable, and whether implementation costs offset them.
+
+The model deliberately excludes product differentiation, entry, fixed costs and innovation. In a differentiated market, the loss of competition between close substitutes may matter more than the combined market share suggests. In a market with large fixed costs, cost savings may affect whether products remain viable. Evidence about customer substitution, internal cost estimates and feasible alternatives is necessary to assess these mechanisms. The numerical example is an illustration of competing economic effects, not a prediction about any actual merger or a statement of the legal standard in a particular jurisdiction.
+
+## 19.6 — Regulatory proportionality and incremental evaluation
+
+A regulatory objective can often be achieved through several institutional arrangements. Consider a hypothetical market experiencing 1,000 preventable safety incidents annually. Information disclosure prevents 300 incidents at a resource cost of $120,000; independent certification prevents 600 at a cost of $360,000; a mandatory standard prevents 850 at a cost of $850,000. If each prevented incident generates $1,500 in social benefits, net benefits are respectively $330,000, $540,000 and $425,000.
+
+The mandatory standard prevents the most incidents, but certification produces the highest estimated net benefit. Moving from certification to the standard prevents another 250 incidents at an incremental cost of $490,000, or $1,960 per additional incident. The standard becomes preferable to certification if the value of each additional prevented incident exceeds that amount, holding other assumptions constant. The comparison illustrates why average cost-effectiveness and incremental cost-effectiveness answer different questions.
+
+Not every benefit can be measured with equal confidence. Incident severity may vary, and the people protected by one policy may differ from those protected by another. A policy that prevents fewer incidents may nevertheless prevent more serious harm. Analysts should report the distribution of outcomes and test how conclusions change when valuations and effectiveness estimates vary. A single net-benefit figure is a useful summary only when its underlying assumptions remain visible.
+
+Implementation capacity also matters. Disclosure requires information that consumers can understand and use. Certification requires competent and independent testing. Mandatory standards require monitoring and enforcement. A theoretically attractive instrument may perform poorly when the institutions needed to operate it are absent. Comparing feasible alternatives means accounting for those constraints rather than assuming perfect implementation.
 
 ## Chapter 19 — Practice questions and solutions
 
@@ -5690,4 +5818,64 @@ Retrospective analysis can reveal whether a regulation achieves its intended pur
 10. Calculate simplified annual net social benefit.
 
    **Solution:** 300 × $4,000 − $800,000 = $400,000.
+
+11. Calculate utility average cost at 10,000 units.
+
+   **Solution:** $50,000 / 10,000 + $2 = $7.
+
+12. Calculate the marginal-cost pricing deficit.
+
+   **Solution:** $50,000.
+
+13. Calculate the access charge for 1,000 households.
+
+   **Solution:** $50.
+
+14. Why might access charges reduce participation?
+
+   **Solution:** Some households value access below the total tariff.
+
+15. Calculate the illustrative price cap.
+
+   **Solution:** $100 × 1.02 = $102.
+
+16. Why monitor service quality?
+
+   **Solution:** Cost reductions may come from reduced maintenance.
+
+17. Calculate original competitive output.
+
+   **Solution:** 100 − 40 = 60.
+
+18. Calculate monopoly output.
+
+   **Solution:** (100 − 20) / 2 = 40.
+
+19. Calculate monopoly price.
+
+   **Solution:** 100 − 40 = $60.
+
+20. Calculate the change in consumer surplus.
+
+   **Solution:** $800 − $1,800 = −$1,000.
+
+21. Calculate the change in total surplus.
+
+   **Solution:** $2,400 − $1,800 = $600.
+
+22. Calculate competitive surplus at the lower cost.
+
+   **Solution:** 0.5 × 80 × 80 = $3,200.
+
+23. Calculate certification net benefit.
+
+   **Solution:** 600 × $1,500 − $360,000 = $540,000.
+
+24. Calculate incremental cost per incident prevented.
+
+   **Solution:** $490,000 / 250 = $1,960.
+
+25. Why consider implementation capacity?
+
+   **Solution:** A policy cannot achieve modeled benefits without effective institutions.
 
